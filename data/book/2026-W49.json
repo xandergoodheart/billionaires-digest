@@ -3,7 +3,7 @@
   "start": "2026-11-30",
   "end": "2026-12-04",
   "locksAt": "2026-11-30T14:30:00.000Z",
-  "generated": "2026-11-27T19:07:06.335Z",
+  "generated": "2026-11-28T17:42:23.683Z",
   "asOf": "2026-11-29",
   "method": "Each person's daily fantasy points are modeled as a normal distribution. The average is the bonus they tend to earn: 10 points per story over the last 20 editions (divided by 20) plus 25 points per insider-buy day (Form 4, code P) over the last 90 days (divided by 63 trading days). Price moves average zero. The spread is 100 x the daily volatility of their holdings: measured from our price history when there are at least 15 daily closes (blended with a sector default until 60), otherwise the sector default (AI & tech 2.2%, Aerospace and Autos 3.0%, Finance 1.3%, Luxury & retail 1.5%, Health and Real estate 1.6%, others 1.8%). The week is the sum of 5 days. People move together: correlation 0.6 in the same sector, 0.3 otherwise, 1.0 when they share a main holding (those pairs never meet head-to-head). Matchups, spreads and over/unders use the normal formula; top scorer and top sector use 20,000 simulated weeks (seeded, so the same data gives the same odds); the insider-buy prop uses the daily buy rate (Poisson). Two-way prices carry a 4.5% house margin (-110 both sides at 50/50), many-way prices 20%. Odds are rounded to the nearest 5 (25 above +1000, 100 above +5000). Price markets (biggest gainer and loser boards, move ladders and ranges, rank races, dollar duels) follow each person's holdings basket (the fantasy weights): its change is modeled as a normal distribution centred on zero with the same daily volatility, times the square root of the trading days for a week, with the same correlations. Dollar markets multiply by tracked stock wealth: share counts from SEC filings times the share price, or, where a family stake is not split in filings, the published net worth moved by that stock. Boards and races use 20,000 simulated outcomes (seeded); ladders, ranges and duels use the normal formula. Ladder rungs and duel lines carry a 4.5% margin each, ranges 12%, boards 20%. Measured from the opening price on the first day to the closing price on the last day; betting closes at the opening bell (9:30 AM New York). Weekly markets run from Monday's open to Friday's close (races compare tracked wealth at Friday's close), daily boards from that day's open to its close. A missing opening or closing price (market holiday or data gap) makes the market void (stake back). Stakes: up to 500 coins; 150 when the combined odds pay 6x or more (decimal 6.0, +500); 50 when they pay 21x or more (decimal 21.0, +2000). Play money only; not a forecast and not advice.",
   "limits": {
@@ -28,8 +28,8 @@
       "name": "Alice Walton",
       "sector": "Luxury & retail",
       "mu": 0,
-      "sigma": 150.9375,
-      "vol": 1.5094,
+      "sigma": 150.9257,
+      "vol": 1.5093,
       "closes": 47,
       "stories": 1,
       "buyDays": 0,
@@ -44,7 +44,7 @@
         "worth": 118600000000,
         "ticker": "WMT",
         "refDate": "2026-11-27",
-        "refClose": 133.16
+        "refClose": 133.13
       },
       "value0": 118600000000,
       "value0Date": "2026-11-27",
@@ -55,9 +55,9 @@
       "name": "Amancio Ortega",
       "sector": "Luxury & retail",
       "mu": 0,
-      "sigma": 159.7568,
-      "vol": 1.5976,
-      "closes": 45,
+      "sigma": 158.7967,
+      "vol": 1.588,
+      "closes": 46,
       "stories": 1,
       "buyDays": 0,
       "basket": [
@@ -71,10 +71,10 @@
       "name": "Andreas von Bechtolsheim",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 339.1966,
-      "vol": 3.392,
+      "sigma": 339.1586,
+      "vol": 3.3916,
       "closes": 47,
-      "stories": 6,
+      "stories": 5,
       "buyDays": 0,
       "basket": [
         {
@@ -92,15 +92,15 @@
           "ANET": 183799896
         }
       },
-      "value0": 32120869825,
+      "value0": 32115355828,
       "value0Date": "2026-11-27"
     },
     "andy-jassy": {
       "name": "Andy Jassy",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 236.5681,
-      "vol": 2.3657,
+      "sigma": 236.5266,
+      "vol": 2.3653,
       "closes": 47,
       "stories": 0,
       "buyDays": 0,
@@ -115,9 +115,9 @@
       "name": "Bernard Arnault",
       "sector": "Luxury & retail",
       "mu": 0,
-      "sigma": 169.8575,
-      "vol": 1.6986,
-      "closes": 45,
+      "sigma": 169.1536,
+      "vol": 1.6915,
+      "closes": 46,
       "stories": 0,
       "buyDays": 0,
       "basket": [
@@ -135,8 +135,8 @@
       "name": "Bill Gates",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 170.0164,
-      "vol": 1.7002,
+      "sigma": 170.0119,
+      "vol": 1.7001,
       "closes": 46,
       "stories": 1,
       "buyDays": 0,
@@ -201,17 +201,17 @@
           "MXF": 647198
         }
       },
-      "value0": 63488029882,
+      "value0": 63478511869,
       "value0Date": "2026-11-27"
     },
     "brian-chesky": {
       "name": "Brian Chesky",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 259.1763,
-      "vol": 2.5918,
+      "sigma": 259.1415,
+      "vol": 2.5914,
       "closes": 43,
-      "stories": 2,
+      "stories": 3,
       "buyDays": 0,
       "basket": [
         {
@@ -224,10 +224,10 @@
       "name": "Carlos Slim Helu",
       "sector": "Media",
       "mu": 0,
-      "sigma": 156.4527,
-      "vol": 1.5645,
+      "sigma": 156.465,
+      "vol": 1.5646,
       "closes": 47,
-      "stories": 4,
+      "stories": 3,
       "buyDays": 0,
       "basket": [
         {
@@ -252,8 +252,8 @@
       "name": "Changpeng Zhao",
       "sector": "Finance",
       "mu": 0,
-      "sigma": 443.7337,
-      "vol": 4.4373,
+      "sigma": 443.0794,
+      "vol": 4.4308,
       "closes": 47,
       "stories": 3,
       "buyDays": 0,
@@ -268,10 +268,10 @@
       "name": "Charles Koch",
       "sector": "Industrials",
       "mu": 0,
-      "sigma": 219.7284,
-      "vol": 2.1973,
-      "closes": 45,
-      "stories": 4,
+      "sigma": 221.8185,
+      "vol": 2.2182,
+      "closes": 46,
+      "stories": 3,
       "buyDays": 0,
       "basket": [
         {
@@ -308,8 +308,8 @@
       "name": "Colin Huang",
       "sector": "Luxury & retail",
       "mu": 0,
-      "sigma": 215.3371,
-      "vol": 2.1534,
+      "sigma": 215.3237,
+      "vol": 2.1532,
       "closes": 47,
       "stories": 1,
       "buyDays": 0,
@@ -324,7 +324,7 @@
       "name": "Daniel Ek",
       "sector": "Media",
       "mu": 0,
-      "sigma": 243.3386,
+      "sigma": 243.3384,
       "vol": 2.4334,
       "closes": 43,
       "stories": 0,
@@ -340,8 +340,8 @@
       "name": "Dara Khosrowshahi",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 205.4864,
-      "vol": 2.0549,
+      "sigma": 205.4745,
+      "vol": 2.0547,
       "closes": 43,
       "stories": 3,
       "buyDays": 0,
@@ -356,8 +356,8 @@
       "name": "David Tepper",
       "sector": "Finance",
       "mu": 0,
-      "sigma": 194.3172,
-      "vol": 1.9432,
+      "sigma": 194.2999,
+      "vol": 1.943,
       "closes": 47,
       "stories": 1,
       "buyDays": 0,
@@ -376,8 +376,8 @@
       "name": "Dilip Shanghvi",
       "sector": "Health",
       "mu": 0,
-      "sigma": 60.4561,
-      "vol": 0.6046,
+      "sigma": 60.4879,
+      "vol": 0.6049,
       "closes": 47,
       "stories": 0,
       "buyDays": 0,
@@ -392,8 +392,8 @@
       "name": "Eduardo Saverin",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 305.7841,
-      "vol": 3.0578,
+      "sigma": 305.8816,
+      "vol": 3.0588,
       "closes": 47,
       "stories": 0,
       "buyDays": 0,
@@ -412,8 +412,8 @@
       "name": "Elon Musk",
       "sector": "Aerospace",
       "mu": 0,
-      "sigma": 356.6846,
-      "vol": 3.5668,
+      "sigma": 356.6421,
+      "vol": 3.5664,
       "closes": 47,
       "stories": 10,
       "buyDays": 0,
@@ -434,15 +434,15 @@
           "SPCX": 6418547515
         }
       },
-      "value0": 1137506654990,
+      "value0": 1137286115329,
       "value0Date": "2026-11-27"
     },
     "eric-schmidt": {
       "name": "Eric Schmidt",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 249.0046,
-      "vol": 2.49,
+      "sigma": 248.9948,
+      "vol": 2.4899,
       "closes": 47,
       "stories": 3,
       "buyDays": 0,
@@ -457,7 +457,7 @@
       "name": "Eyal Ofer",
       "sector": "Real estate",
       "mu": 0,
-      "sigma": 251.7704,
+      "sigma": 251.7726,
       "vol": 2.5177,
       "closes": 47,
       "stories": 0,
@@ -473,9 +473,9 @@
       "name": "François Pinault",
       "sector": "Luxury & retail",
       "mu": 0,
-      "sigma": 254.3001,
-      "vol": 2.543,
-      "closes": 45,
+      "sigma": 255.364,
+      "vol": 2.5536,
+      "closes": 46,
       "stories": 0,
       "buyDays": 0,
       "basket": [
@@ -489,9 +489,9 @@
       "name": "Francoise Bettencourt Meyers",
       "sector": "Luxury & retail",
       "mu": 0,
-      "sigma": 164.5222,
-      "vol": 1.6452,
-      "closes": 45,
+      "sigma": 163.9043,
+      "vol": 1.639,
+      "closes": 46,
       "stories": 0,
       "buyDays": 0,
       "basket": [
@@ -505,8 +505,8 @@
       "name": "Germán Larrea Mota Velasco",
       "sector": "Industrials",
       "mu": 0,
-      "sigma": 286.5591,
-      "vol": 2.8656,
+      "sigma": 286.5092,
+      "vol": 2.8651,
       "closes": 47,
       "stories": 0,
       "buyDays": 0,
@@ -521,10 +521,10 @@
       "name": "Giancarlo Devasini",
       "sector": "Finance",
       "mu": 1.5873,
-      "sigma": 344.3981,
-      "vol": 3.444,
+      "sigma": 343.1081,
+      "vol": 3.4311,
       "closes": 47,
-      "stories": 3,
+      "stories": 5,
       "buyDays": 4,
       "basket": [
         {
@@ -541,8 +541,8 @@
       "name": "Gina Rinehart",
       "sector": "Industrials",
       "mu": 0,
-      "sigma": 282.8725,
-      "vol": 2.8287,
+      "sigma": 282.7923,
+      "vol": 2.8279,
       "closes": 46,
       "stories": 1,
       "buyDays": 0,
@@ -573,8 +573,8 @@
       "name": "Henry Samueli",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 345.1619,
-      "vol": 3.4516,
+      "sigma": 345.1411,
+      "vol": 3.4514,
       "closes": 46,
       "stories": 3,
       "buyDays": 0,
@@ -590,15 +590,15 @@
           "AVGO": 85559569
         }
       },
-      "value0": 26727098164,
+      "value0": 26723675781,
       "value0Date": "2026-11-27"
     },
     "hock-tan": {
       "name": "Hock Tan",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 345.1619,
-      "vol": 3.4516,
+      "sigma": 345.1411,
+      "vol": 3.4514,
       "closes": 46,
       "stories": 3,
       "buyDays": 0,
@@ -613,8 +613,8 @@
       "name": "Idan Ofer",
       "sector": "Industrials",
       "mu": 0,
-      "sigma": 193.2618,
-      "vol": 1.9326,
+      "sigma": 193.0803,
+      "vol": 1.9308,
       "closes": 47,
       "stories": 0,
       "buyDays": 0,
@@ -633,8 +633,8 @@
       "name": "Iris Fontbona",
       "sector": "Industrials",
       "mu": 0,
-      "sigma": 168.7269,
-      "vol": 1.6873,
+      "sigma": 168.6109,
+      "vol": 1.6861,
       "closes": 47,
       "stories": 0,
       "buyDays": 0,
@@ -653,8 +653,8 @@
       "name": "Jack Ma",
       "sector": "Luxury & retail",
       "mu": 0,
-      "sigma": 231.7248,
-      "vol": 2.3172,
+      "sigma": 231.6639,
+      "vol": 2.3166,
       "closes": 47,
       "stories": 1,
       "buyDays": 0,
@@ -669,8 +669,8 @@
       "name": "Jamie Dimon",
       "sector": "Finance",
       "mu": 0,
-      "sigma": 144.4394,
-      "vol": 1.4444,
+      "sigma": 144.4138,
+      "vol": 1.4441,
       "closes": 43,
       "stories": 1,
       "buyDays": 0,
@@ -685,8 +685,8 @@
       "name": "Jane Fraser",
       "sector": "Finance",
       "mu": 0,
-      "sigma": 167.5932,
-      "vol": 1.6759,
+      "sigma": 167.545,
+      "vol": 1.6755,
       "closes": 43,
       "stories": 0,
       "buyDays": 0,
@@ -701,8 +701,8 @@
       "name": "Jean-Louis van der Velde",
       "sector": "Finance",
       "mu": 1.5873,
-      "sigma": 298.323,
-      "vol": 2.9832,
+      "sigma": 297.7038,
+      "vol": 2.977,
       "closes": 47,
       "stories": 3,
       "buyDays": 4,
@@ -721,8 +721,8 @@
       "name": "Jeff Bezos",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 236.5681,
-      "vol": 2.3657,
+      "sigma": 236.5266,
+      "vol": 2.3653,
       "closes": 47,
       "stories": 2,
       "buyDays": 0,
@@ -738,17 +738,17 @@
           "AMZN": 950434581
         }
       },
-      "value0": 241562453107,
+      "value0": 241524435724,
       "value0Date": "2026-11-27"
     },
     "jensen-huang": {
       "name": "Jensen Huang",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 478.5939,
+      "sigma": 478.5856,
       "vol": 4.7859,
       "closes": 47,
-      "stories": 18,
+      "stories": 19,
       "buyDays": 0,
       "basket": [
         {
@@ -761,8 +761,8 @@
       "name": "Jim Walton",
       "sector": "Luxury & retail",
       "mu": 0,
-      "sigma": 150.9375,
-      "vol": 1.5094,
+      "sigma": 150.9257,
+      "vol": 1.5093,
       "closes": 47,
       "stories": 1,
       "buyDays": 0,
@@ -777,7 +777,7 @@
         "worth": 128800000000,
         "ticker": "WMT",
         "refDate": "2026-11-27",
-        "refClose": 133.16
+        "refClose": 133.13
       },
       "value0": 128800000000,
       "value0Date": "2026-11-27",
@@ -788,8 +788,8 @@
       "name": "Lakshmi Mittal",
       "sector": "Industrials",
       "mu": 0,
-      "sigma": 232.1168,
-      "vol": 2.3212,
+      "sigma": 232.0708,
+      "vol": 2.3207,
       "closes": 47,
       "stories": 1,
       "buyDays": 0,
@@ -809,16 +809,16 @@
           "MT": 340152563
         }
       },
-      "value0": 20225471396,
+      "value0": 20218668345,
       "value0Date": "2026-11-27"
     },
     "larry-ellison": {
       "name": "Larry Ellison",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 341.7919,
-      "vol": 3.4179,
-      "closes": 46,
+      "sigma": 344.2865,
+      "vol": 3.4429,
+      "closes": 47,
       "stories": 4,
       "buyDays": 0,
       "basket": [
@@ -837,15 +837,15 @@
           "ORCL": 1152982353
         }
       },
-      "value0": 123553588947,
+      "value0": 123518999477,
       "value0Date": "2026-11-27"
     },
     "larry-page": {
       "name": "Larry Page",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 249.0046,
-      "vol": 2.49,
+      "sigma": 248.9948,
+      "vol": 2.4899,
       "closes": 47,
       "stories": 3,
       "buyDays": 0,
@@ -860,8 +860,8 @@
       "name": "Len Blavatnik",
       "sector": "Media",
       "mu": 0,
-      "sigma": 149.9214,
-      "vol": 1.4992,
+      "sigma": 149.7408,
+      "vol": 1.4974,
       "closes": 47,
       "stories": 0,
       "buyDays": 0,
@@ -916,15 +916,15 @@
           "OPEN": 17638714
         }
       },
-      "value0": 19629109747,
+      "value0": 19618861027,
       "value0Date": "2026-11-27"
     },
     "li-ka-shing": {
       "name": "Li Ka-shing",
       "sector": "Other",
       "mu": 0,
-      "sigma": 195.9741,
-      "vol": 1.9597,
+      "sigma": 195.8084,
+      "vol": 1.9581,
       "closes": 47,
       "stories": 0,
       "buyDays": 0,
@@ -951,8 +951,8 @@
       "name": "Lisa Su",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 475.4085,
-      "vol": 4.7541,
+      "sigma": 475.3962,
+      "vol": 4.754,
       "closes": 43,
       "stories": 11,
       "buyDays": 0,
@@ -967,8 +967,8 @@
       "name": "Lukas Walton",
       "sector": "Luxury & retail",
       "mu": 0,
-      "sigma": 150.9375,
-      "vol": 1.5094,
+      "sigma": 150.9257,
+      "vol": 1.5093,
       "closes": 47,
       "stories": 1,
       "buyDays": 0,
@@ -983,8 +983,8 @@
       "name": "Lyndal Stephens Greth",
       "sector": "Energy",
       "mu": 0,
-      "sigma": 199.8878,
-      "vol": 1.9989,
+      "sigma": 199.8727,
+      "vol": 1.9987,
       "closes": 47,
       "stories": 0,
       "buyDays": 0,
@@ -1000,17 +1000,17 @@
           "FANG": 64957047
         }
       },
-      "value0": 11841020098,
+      "value0": 11839071386,
       "value0Date": "2026-11-27"
     },
     "ma-huateng": {
       "name": "Ma Huateng",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 214.3902,
-      "vol": 2.1439,
-      "closes": 45,
-      "stories": 2,
+      "sigma": 220.0768,
+      "vol": 2.2008,
+      "closes": 46,
+      "stories": 1,
       "buyDays": 0,
       "basket": [
         {
@@ -1031,8 +1031,8 @@
       "name": "Marc Benioff",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 244.6369,
-      "vol": 2.4464,
+      "sigma": 244.63,
+      "vol": 2.4463,
       "closes": 43,
       "stories": 1,
       "buyDays": 0,
@@ -1047,8 +1047,8 @@
       "name": "Mark Zuckerberg",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 266.545,
-      "vol": 2.6655,
+      "sigma": 266.5325,
+      "vol": 2.6653,
       "closes": 47,
       "stories": 1,
       "buyDays": 0,
@@ -1064,15 +1064,15 @@
           "META": 341823978
         }
       },
-      "value0": 215007282162,
+      "value0": 214993609203,
       "value0Date": "2026-11-27"
     },
     "mary-barra": {
       "name": "Mary Barra",
       "sector": "Autos",
       "mu": 0,
-      "sigma": 279.4253,
-      "vol": 2.7943,
+      "sigma": 279.408,
+      "vol": 2.7941,
       "closes": 43,
       "stories": 3,
       "buyDays": 0,
@@ -1087,9 +1087,9 @@
       "name": "Masayoshi Son",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 409.0239,
-      "vol": 4.0902,
-      "closes": 45,
+      "sigma": 419.6991,
+      "vol": 4.197,
+      "closes": 46,
       "stories": 9,
       "buyDays": 0,
       "basket": [
@@ -1139,7 +1139,7 @@
       "name": "Melinda French Gates",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 150.9997,
+      "sigma": 150.9975,
       "vol": 1.51,
       "closes": 47,
       "stories": 0,
@@ -1159,8 +1159,8 @@
       "name": "Michael Dell",
       "sector": "AI & tech",
       "mu": 0.3968,
-      "sigma": 415.9137,
-      "vol": 4.1591,
+      "sigma": 415.8568,
+      "vol": 4.1586,
       "closes": 47,
       "stories": 5,
       "buyDays": 1,
@@ -1183,8 +1183,8 @@
       "name": "Miriam Adelson",
       "sector": "Real estate",
       "mu": 0,
-      "sigma": 180.082,
-      "vol": 1.8008,
+      "sigma": 180.0105,
+      "vol": 1.8001,
       "closes": 47,
       "stories": 1,
       "buyDays": 0,
@@ -1199,8 +1199,8 @@
       "name": "Paolo Ardoino",
       "sector": "Finance",
       "mu": 1.5873,
-      "sigma": 298.323,
-      "vol": 2.9832,
+      "sigma": 297.7038,
+      "vol": 2.977,
       "closes": 47,
       "stories": 4,
       "buyDays": 4,
@@ -1219,8 +1219,8 @@
       "name": "Peter Thiel",
       "sector": "AI & tech",
       "mu": 0.3968,
-      "sigma": 1004.7191,
-      "vol": 10.0472,
+      "sigma": 1004.7073,
+      "vol": 10.0471,
       "closes": 47,
       "stories": 3,
       "buyDays": 1,
@@ -1247,8 +1247,8 @@
       "name": "Pham Nhat Vuong",
       "sector": "Other",
       "mu": 0,
-      "sigma": 276.7104,
-      "vol": 2.7671,
+      "sigma": 277.3711,
+      "vol": 2.7737,
       "closes": 47,
       "stories": 0,
       "buyDays": 0,
@@ -1263,8 +1263,8 @@
       "name": "Rob Walton",
       "sector": "Luxury & retail",
       "mu": 0,
-      "sigma": 150.9375,
-      "vol": 1.5094,
+      "sigma": 150.9257,
+      "vol": 1.5093,
       "closes": 47,
       "stories": 1,
       "buyDays": 0,
@@ -1279,7 +1279,7 @@
         "worth": 132000000000,
         "ticker": "WMT",
         "refDate": "2026-11-27",
-        "refClose": 133.16
+        "refClose": 133.13
       },
       "value0": 132000000000,
       "value0Date": "2026-11-27",
@@ -1290,7 +1290,7 @@
       "name": "Robert Pera",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 398.6236,
+      "sigma": 398.6181,
       "vol": 3.9862,
       "closes": 47,
       "stories": 3,
@@ -1306,7 +1306,7 @@
       "name": "Satya Nadella",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 198.8113,
+      "sigma": 198.8072,
       "vol": 1.9881,
       "closes": 47,
       "stories": 1,
@@ -1322,10 +1322,10 @@
       "name": "Sergey Brin",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 249.0046,
-      "vol": 2.49,
+      "sigma": 248.9948,
+      "vol": 2.4899,
       "closes": 47,
-      "stories": 3,
+      "stories": 2,
       "buyDays": 0,
       "basket": [
         {
@@ -1340,15 +1340,15 @@
           "GOOG": 359159912
         }
       },
-      "value0": 196572386772,
+      "value0": 196543662776,
       "value0Date": "2026-11-27"
     },
     "shantanu-narayen": {
       "name": "Shantanu Narayen",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 229.8469,
-      "vol": 2.2985,
+      "sigma": 229.838,
+      "vol": 2.2984,
       "closes": 43,
       "stories": 0,
       "buyDays": 0,
@@ -1363,8 +1363,8 @@
       "name": "Stephen Schwarzman",
       "sector": "Finance",
       "mu": 1.1905,
-      "sigma": 209.8687,
-      "vol": 2.0987,
+      "sigma": 209.7983,
+      "vol": 2.098,
       "closes": 46,
       "stories": 3,
       "buyDays": 3,
@@ -1399,8 +1399,8 @@
       "name": "Steve Ballmer",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 281.8603,
-      "vol": 2.8186,
+      "sigma": 282.1269,
+      "vol": 2.8213,
       "closes": 47,
       "stories": 0,
       "buyDays": 0,
@@ -1415,8 +1415,8 @@
       "name": "Sundar Pichai",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 249.0046,
-      "vol": 2.49,
+      "sigma": 248.9948,
+      "vol": 2.4899,
       "closes": 47,
       "stories": 1,
       "buyDays": 0,
@@ -1431,9 +1431,9 @@
       "name": "Tadashi Yanai",
       "sector": "Luxury & retail",
       "mu": 0,
-      "sigma": 185.8595,
-      "vol": 1.8586,
-      "closes": 45,
+      "sigma": 187.6099,
+      "vol": 1.8761,
+      "closes": 46,
       "stories": 1,
       "buyDays": 0,
       "basket": [
@@ -1447,8 +1447,8 @@
       "name": "Thomas Frist Jr",
       "sector": "Health",
       "mu": 0,
-      "sigma": 215.0806,
-      "vol": 2.1508,
+      "sigma": 215.0715,
+      "vol": 2.1507,
       "closes": 46,
       "stories": 0,
       "buyDays": 0,
@@ -1463,8 +1463,8 @@
       "name": "Thomas Peterffy",
       "sector": "Finance",
       "mu": 0,
-      "sigma": 262.4954,
-      "vol": 2.625,
+      "sigma": 262.3539,
+      "vol": 2.6235,
       "closes": 47,
       "stories": 3,
       "buyDays": 0,
@@ -1483,8 +1483,8 @@
       "name": "Tim Cook",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 163.6003,
-      "vol": 1.636,
+      "sigma": 163.5915,
+      "vol": 1.6359,
       "closes": 47,
       "stories": 0,
       "buyDays": 0,
@@ -1499,10 +1499,10 @@
       "name": "Tobias Lütke",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 317.3412,
-      "vol": 3.1734,
+      "sigma": 317.2838,
+      "vol": 3.1728,
       "closes": 43,
-      "stories": 3,
+      "stories": 2,
       "buyDays": 0,
       "basket": [
         {
@@ -1515,8 +1515,8 @@
       "name": "Vicky Safra",
       "sector": "Finance",
       "mu": 0,
-      "sigma": 179.8886,
-      "vol": 1.7989,
+      "sigma": 179.8759,
+      "vol": 1.7988,
       "closes": 47,
       "stories": 0,
       "buyDays": 0,
@@ -1530,12 +1530,12 @@
     "warren-buffett": {
       "name": "Warren Buffett",
       "sector": "Finance",
-      "mu": 2.381,
-      "sigma": 108.7772,
+      "mu": 1.9841,
+      "sigma": 108.7752,
       "vol": 1.0878,
       "closes": 46,
-      "stories": 8,
-      "buyDays": 6,
+      "stories": 6,
+      "buyDays": 5,
       "basket": [
         {
           "ticker": "BRK.B",
@@ -1657,14 +1657,14 @@
           "BRK.B": 1162
         }
       },
-      "value0": 164338311556,
+      "value0": 164338303978,
       "value0Date": "2026-11-27"
     },
     "william-ding": {
       "name": "William Ding",
       "sector": "AI & tech",
       "mu": 0,
-      "sigma": 222.3893,
+      "sigma": 222.3882,
       "vol": 2.2239,
       "closes": 47,
       "stories": 1,
@@ -1700,7 +1700,7 @@
           "person": "warren-buffett",
           "americanOdds": -115,
           "decimalOdds": 1.8696,
-          "fairProb": 0.5093,
+          "fairProb": 0.5077,
           "sort": 0
         },
         {
@@ -1710,15 +1710,15 @@
           "person": "jeff-bezos",
           "americanOdds": -105,
           "decimalOdds": 1.9524,
-          "fairProb": 0.4907,
+          "fairProb": 0.4923,
           "sort": 1
         },
         {
           "id": "2026-W49:h2h:warren-buffett:jeff-bezos:sp:warren-buffett",
-          "label": "Warren Buffett −11.5",
+          "label": "Warren Buffett −9.5",
           "market": "spread",
           "person": "warren-buffett",
-          "line": -11.5,
+          "line": -9.5,
           "americanOdds": -110,
           "decimalOdds": 1.9091,
           "fairProb": 0.5003,
@@ -1726,10 +1726,10 @@
         },
         {
           "id": "2026-W49:h2h:warren-buffett:jeff-bezos:sp:jeff-bezos",
-          "label": "Jeff Bezos +11.5",
+          "label": "Jeff Bezos +9.5",
           "market": "spread",
           "person": "jeff-bezos",
-          "line": 11.5,
+          "line": 9.5,
           "americanOdds": -110,
           "decimalOdds": 1.9091,
           "fairProb": 0.4997,
@@ -2148,110 +2148,110 @@
       },
       "selections": [
         {
-          "id": "2026-W49:ou:warren-buffett:o:-192.5",
-          "label": "Over -192.5",
+          "id": "2026-W49:ou:warren-buffett:o:-194.5",
+          "label": "Over -194.5",
           "market": "over",
           "person": "warren-buffett",
-          "line": -192.5,
+          "line": -194.5,
           "americanOdds": -510,
           "decimalOdds": 1.1961,
-          "fairProb": 0.7996,
+          "fairProb": 0.7997,
           "sort": 0
         },
         {
-          "id": "2026-W49:ou:warren-buffett:u:-192.5",
-          "label": "Under -192.5",
+          "id": "2026-W49:ou:warren-buffett:u:-194.5",
+          "label": "Under -194.5",
           "market": "under",
           "person": "warren-buffett",
-          "line": -192.5,
+          "line": -194.5,
           "americanOdds": 380,
           "decimalOdds": 4.8,
-          "fairProb": 0.2004,
+          "fairProb": 0.2003,
           "sort": 1
         },
         {
-          "id": "2026-W49:ou:warren-buffett:o:-81.5",
-          "label": "Over -81.5",
+          "id": "2026-W49:ou:warren-buffett:o:-83.5",
+          "label": "Over -83.5",
           "market": "over",
           "person": "warren-buffett",
-          "line": -81.5,
+          "line": -83.5,
           "americanOdds": -210,
           "decimalOdds": 1.4762,
           "fairProb": 0.6495,
           "sort": 2
         },
         {
-          "id": "2026-W49:ou:warren-buffett:u:-81.5",
-          "label": "Under -81.5",
+          "id": "2026-W49:ou:warren-buffett:u:-83.5",
+          "label": "Under -83.5",
           "market": "under",
           "person": "warren-buffett",
-          "line": -81.5,
+          "line": -83.5,
           "americanOdds": 175,
           "decimalOdds": 2.75,
           "fairProb": 0.3505,
           "sort": 3
         },
         {
-          "id": "2026-W49:ou:warren-buffett:o:11.5",
-          "label": "Over 11.5",
+          "id": "2026-W49:ou:warren-buffett:o:9.5",
+          "label": "Over 9.5",
           "market": "over",
           "person": "warren-buffett",
-          "line": 11.5,
+          "line": 9.5,
           "americanOdds": -110,
           "decimalOdds": 1.9091,
           "fairProb": 0.5007,
           "sort": 4
         },
         {
-          "id": "2026-W49:ou:warren-buffett:u:11.5",
-          "label": "Under 11.5",
+          "id": "2026-W49:ou:warren-buffett:u:9.5",
+          "label": "Under 9.5",
           "market": "under",
           "person": "warren-buffett",
-          "line": 11.5,
+          "line": 9.5,
           "americanOdds": -110,
           "decimalOdds": 1.9091,
           "fairProb": 0.4993,
           "sort": 5
         },
         {
-          "id": "2026-W49:ou:warren-buffett:o:105.5",
-          "label": "Over 105.5",
+          "id": "2026-W49:ou:warren-buffett:o:103.5",
+          "label": "Over 103.5",
           "market": "over",
           "person": "warren-buffett",
-          "line": 105.5,
+          "line": 103.5,
           "americanOdds": 175,
           "decimalOdds": 2.75,
           "fairProb": 0.3502,
           "sort": 6
         },
         {
-          "id": "2026-W49:ou:warren-buffett:u:105.5",
-          "label": "Under 105.5",
+          "id": "2026-W49:ou:warren-buffett:u:103.5",
+          "label": "Under 103.5",
           "market": "under",
           "person": "warren-buffett",
-          "line": 105.5,
+          "line": 103.5,
           "americanOdds": -210,
           "decimalOdds": 1.4762,
           "fairProb": 0.6498,
           "sort": 7
         },
         {
-          "id": "2026-W49:ou:warren-buffett:o:216.5",
-          "label": "Over 216.5",
+          "id": "2026-W49:ou:warren-buffett:o:214.5",
+          "label": "Over 214.5",
           "market": "over",
           "person": "warren-buffett",
-          "line": 216.5,
+          "line": 214.5,
           "americanOdds": 380,
           "decimalOdds": 4.8,
           "fairProb": 0.2001,
           "sort": 8
         },
         {
-          "id": "2026-W49:ou:warren-buffett:u:216.5",
-          "label": "Under 216.5",
+          "id": "2026-W49:ou:warren-buffett:u:214.5",
+          "label": "Under 214.5",
           "market": "under",
           "person": "warren-buffett",
-          "line": 216.5,
+          "line": 214.5,
           "americanOdds": -510,
           "decimalOdds": 1.1961,
           "fairProb": 0.7999,
@@ -2524,7 +2524,7 @@
           "line": -501.5,
           "americanOdds": -510,
           "decimalOdds": 1.1961,
-          "fairProb": 0.7999,
+          "fairProb": 0.8,
           "sort": 0
         },
         {
@@ -2535,7 +2535,7 @@
           "line": -501.5,
           "americanOdds": 380,
           "decimalOdds": 4.8,
-          "fairProb": 0.2001,
+          "fairProb": 0.2,
           "sort": 1
         },
         {
@@ -2612,7 +2612,7 @@
           "line": 501.5,
           "americanOdds": 380,
           "decimalOdds": 4.8,
-          "fairProb": 0.2001,
+          "fairProb": 0.2,
           "sort": 8
         },
         {
@@ -2623,7 +2623,7 @@
           "line": 501.5,
           "americanOdds": -510,
           "decimalOdds": 1.1961,
-          "fairProb": 0.7999,
+          "fairProb": 0.8,
           "sort": 9
         }
       ],
@@ -2647,7 +2647,7 @@
           "line": -468.5,
           "americanOdds": -510,
           "decimalOdds": 1.1961,
-          "fairProb": 0.7999,
+          "fairProb": 0.8,
           "sort": 0
         },
         {
@@ -2658,7 +2658,7 @@
           "line": -468.5,
           "americanOdds": 380,
           "decimalOdds": 4.8,
-          "fairProb": 0.2001,
+          "fairProb": 0.2,
           "sort": 1
         },
         {
@@ -2735,7 +2735,7 @@
           "line": 468.5,
           "americanOdds": 380,
           "decimalOdds": 4.8,
-          "fairProb": 0.2001,
+          "fairProb": 0.2,
           "sort": 8
         },
         {
@@ -2746,7 +2746,7 @@
           "line": 468.5,
           "americanOdds": -510,
           "decimalOdds": 1.1961,
-          "fairProb": 0.7999,
+          "fairProb": 0.8,
           "sort": 9
         }
       ],
@@ -3262,7 +3262,7 @@
           "line": -294.5,
           "americanOdds": -510,
           "decimalOdds": 1.1961,
-          "fairProb": 0.8001,
+          "fairProb": 0.8,
           "sort": 0
         },
         {
@@ -3273,7 +3273,7 @@
           "line": -294.5,
           "americanOdds": 380,
           "decimalOdds": 4.8,
-          "fairProb": 0.1999,
+          "fairProb": 0.2,
           "sort": 1
         },
         {
@@ -3350,7 +3350,7 @@
           "line": 294.5,
           "americanOdds": 380,
           "decimalOdds": 4.8,
-          "fairProb": 0.1999,
+          "fairProb": 0.2,
           "sort": 8
         },
         {
@@ -3361,7 +3361,7 @@
           "line": 294.5,
           "americanOdds": -510,
           "decimalOdds": 1.1961,
-          "fairProb": 0.8001,
+          "fairProb": 0.8,
           "sort": 9
         }
       ],
@@ -3378,47 +3378,47 @@
       },
       "selections": [
         {
-          "id": "2026-W49:ou:larry-ellison:o:-643.5",
-          "label": "Over -643.5",
+          "id": "2026-W49:ou:larry-ellison:o:-647.5",
+          "label": "Over -647.5",
           "market": "over",
           "person": "larry-ellison",
-          "line": -643.5,
+          "line": -647.5,
           "americanOdds": -510,
           "decimalOdds": 1.1961,
-          "fairProb": 0.8001,
+          "fairProb": 0.7998,
           "sort": 0
         },
         {
-          "id": "2026-W49:ou:larry-ellison:u:-643.5",
-          "label": "Under -643.5",
+          "id": "2026-W49:ou:larry-ellison:u:-647.5",
+          "label": "Under -647.5",
           "market": "under",
           "person": "larry-ellison",
-          "line": -643.5,
+          "line": -647.5,
           "americanOdds": 380,
           "decimalOdds": 4.8,
-          "fairProb": 0.1999,
+          "fairProb": 0.2002,
           "sort": 1
         },
         {
-          "id": "2026-W49:ou:larry-ellison:o:-294.5",
-          "label": "Over -294.5",
+          "id": "2026-W49:ou:larry-ellison:o:-296.5",
+          "label": "Over -296.5",
           "market": "over",
           "person": "larry-ellison",
-          "line": -294.5,
+          "line": -296.5,
           "americanOdds": -210,
           "decimalOdds": 1.4762,
-          "fairProb": 0.65,
+          "fairProb": 0.6499,
           "sort": 2
         },
         {
-          "id": "2026-W49:ou:larry-ellison:u:-294.5",
-          "label": "Under -294.5",
+          "id": "2026-W49:ou:larry-ellison:u:-296.5",
+          "label": "Under -296.5",
           "market": "under",
           "person": "larry-ellison",
-          "line": -294.5,
+          "line": -296.5,
           "americanOdds": 175,
           "decimalOdds": 2.75,
-          "fairProb": 0.35,
+          "fairProb": 0.3501,
           "sort": 3
         },
         {
@@ -3444,47 +3444,47 @@
           "sort": 5
         },
         {
-          "id": "2026-W49:ou:larry-ellison:o:294.5",
-          "label": "Over 294.5",
+          "id": "2026-W49:ou:larry-ellison:o:296.5",
+          "label": "Over 296.5",
           "market": "over",
           "person": "larry-ellison",
-          "line": 294.5,
+          "line": 296.5,
           "americanOdds": 175,
           "decimalOdds": 2.75,
-          "fairProb": 0.35,
+          "fairProb": 0.3501,
           "sort": 6
         },
         {
-          "id": "2026-W49:ou:larry-ellison:u:294.5",
-          "label": "Under 294.5",
+          "id": "2026-W49:ou:larry-ellison:u:296.5",
+          "label": "Under 296.5",
           "market": "under",
           "person": "larry-ellison",
-          "line": 294.5,
+          "line": 296.5,
           "americanOdds": -210,
           "decimalOdds": 1.4762,
-          "fairProb": 0.65,
+          "fairProb": 0.6499,
           "sort": 7
         },
         {
-          "id": "2026-W49:ou:larry-ellison:o:643.5",
-          "label": "Over 643.5",
+          "id": "2026-W49:ou:larry-ellison:o:647.5",
+          "label": "Over 647.5",
           "market": "over",
           "person": "larry-ellison",
-          "line": 643.5,
+          "line": 647.5,
           "americanOdds": 380,
           "decimalOdds": 4.8,
-          "fairProb": 0.1999,
+          "fairProb": 0.2002,
           "sort": 8
         },
         {
-          "id": "2026-W49:ou:larry-ellison:u:643.5",
-          "label": "Under 643.5",
+          "id": "2026-W49:ou:larry-ellison:u:647.5",
+          "label": "Under 647.5",
           "market": "under",
           "person": "larry-ellison",
-          "line": 643.5,
+          "line": 647.5,
           "americanOdds": -510,
           "decimalOdds": 1.1961,
-          "fairProb": 0.8001,
+          "fairProb": 0.7998,
           "sort": 9
         }
       ],
@@ -3501,25 +3501,25 @@
       },
       "selections": [
         {
-          "id": "2026-W49:ou:len-blavatnik:o:-282.5",
-          "label": "Over -282.5",
+          "id": "2026-W49:ou:len-blavatnik:o:-281.5",
+          "label": "Over -281.5",
           "market": "over",
           "person": "len-blavatnik",
-          "line": -282.5,
+          "line": -281.5,
           "americanOdds": -510,
           "decimalOdds": 1.1961,
-          "fairProb": 0.8003,
+          "fairProb": 0.7997,
           "sort": 0
         },
         {
-          "id": "2026-W49:ou:len-blavatnik:u:-282.5",
-          "label": "Under -282.5",
+          "id": "2026-W49:ou:len-blavatnik:u:-281.5",
+          "label": "Under -281.5",
           "market": "under",
           "person": "len-blavatnik",
-          "line": -282.5,
+          "line": -281.5,
           "americanOdds": 380,
           "decimalOdds": 4.8,
-          "fairProb": 0.1997,
+          "fairProb": 0.2003,
           "sort": 1
         },
         {
@@ -3530,7 +3530,7 @@
           "line": -129.5,
           "americanOdds": -210,
           "decimalOdds": 1.4762,
-          "fairProb": 0.6504,
+          "fairProb": 0.6505,
           "sort": 2
         },
         {
@@ -3541,7 +3541,7 @@
           "line": -129.5,
           "americanOdds": 175,
           "decimalOdds": 2.75,
-          "fairProb": 0.3496,
+          "fairProb": 0.3495,
           "sort": 3
         },
         {
@@ -3574,7 +3574,7 @@
           "line": 129.5,
           "americanOdds": 175,
           "decimalOdds": 2.75,
-          "fairProb": 0.3496,
+          "fairProb": 0.3495,
           "sort": 6
         },
         {
@@ -3585,29 +3585,29 @@
           "line": 129.5,
           "americanOdds": -210,
           "decimalOdds": 1.4762,
-          "fairProb": 0.6504,
+          "fairProb": 0.6505,
           "sort": 7
         },
         {
-          "id": "2026-W49:ou:len-blavatnik:o:282.5",
-          "label": "Over 282.5",
+          "id": "2026-W49:ou:len-blavatnik:o:281.5",
+          "label": "Over 281.5",
           "market": "over",
           "person": "len-blavatnik",
-          "line": 282.5,
+          "line": 281.5,
           "americanOdds": 380,
           "decimalOdds": 4.8,
-          "fairProb": 0.1997,
+          "fairProb": 0.2003,
           "sort": 8
         },
         {
-          "id": "2026-W49:ou:len-blavatnik:u:282.5",
-          "label": "Under 282.5",
+          "id": "2026-W49:ou:len-blavatnik:u:281.5",
+          "label": "Under 281.5",
           "market": "under",
           "person": "len-blavatnik",
-          "line": 282.5,
+          "line": 281.5,
           "americanOdds": -510,
           "decimalOdds": 1.1961,
-          "fairProb": 0.8003,
+          "fairProb": 0.7997,
           "sort": 9
         }
       ],
@@ -3754,7 +3754,7 @@
           "line": -436.5,
           "americanOdds": -510,
           "decimalOdds": 1.1961,
-          "fairProb": 0.7998,
+          "fairProb": 0.7999,
           "sort": 0
         },
         {
@@ -3765,7 +3765,7 @@
           "line": -436.5,
           "americanOdds": 380,
           "decimalOdds": 4.8,
-          "fairProb": 0.2002,
+          "fairProb": 0.2001,
           "sort": 1
         },
         {
@@ -3776,7 +3776,7 @@
           "line": -199.5,
           "americanOdds": -210,
           "decimalOdds": 1.4762,
-          "fairProb": 0.6496,
+          "fairProb": 0.6497,
           "sort": 2
         },
         {
@@ -3787,7 +3787,7 @@
           "line": -199.5,
           "americanOdds": 175,
           "decimalOdds": 2.75,
-          "fairProb": 0.3504,
+          "fairProb": 0.3503,
           "sort": 3
         },
         {
@@ -3820,7 +3820,7 @@
           "line": 199.5,
           "americanOdds": 175,
           "decimalOdds": 2.75,
-          "fairProb": 0.3504,
+          "fairProb": 0.3503,
           "sort": 6
         },
         {
@@ -3831,7 +3831,7 @@
           "line": 199.5,
           "americanOdds": -210,
           "decimalOdds": 1.4762,
-          "fairProb": 0.6496,
+          "fairProb": 0.6497,
           "sort": 7
         },
         {
@@ -3842,7 +3842,7 @@
           "line": 436.5,
           "americanOdds": 380,
           "decimalOdds": 4.8,
-          "fairProb": 0.2002,
+          "fairProb": 0.2001,
           "sort": 8
         },
         {
@@ -3853,7 +3853,7 @@
           "line": 436.5,
           "americanOdds": -510,
           "decimalOdds": 1.1961,
-          "fairProb": 0.7998,
+          "fairProb": 0.7999,
           "sort": 9
         }
       ],
@@ -3877,7 +3877,7 @@
           "line": -780.5,
           "americanOdds": -510,
           "decimalOdds": 1.1961,
-          "fairProb": 0.7999,
+          "fairProb": 0.8,
           "sort": 0
         },
         {
@@ -3888,7 +3888,7 @@
           "line": -780.5,
           "americanOdds": 380,
           "decimalOdds": 4.8,
-          "fairProb": 0.2001,
+          "fairProb": 0.2,
           "sort": 1
         },
         {
@@ -3965,7 +3965,7 @@
           "line": 784.5,
           "americanOdds": 380,
           "decimalOdds": 4.8,
-          "fairProb": 0.2001,
+          "fairProb": 0.2,
           "sort": 8
         },
         {
@@ -3976,7 +3976,7 @@
           "line": 784.5,
           "americanOdds": -510,
           "decimalOdds": 1.1961,
-          "fairProb": 0.7999,
+          "fairProb": 0.8,
           "sort": 9
         }
       ],
@@ -4006,17 +4006,17 @@
           "eyal-ofer",
           "daniel-ek",
           "francois-pinault-family",
-          "thomas-peterffy",
           "larry-ellison",
+          "thomas-peterffy",
           "andreas-von-bechtolsheim-family",
           "jack-ma",
           "thomas-frist-jr-family",
           "tobias-lutke",
           "eduardo-saverin",
-          "lakshmi-mittal",
           "colin-huang",
-          "lyndal-stephens-greth-family",
+          "lakshmi-mittal",
           "charles-koch-family",
+          "lyndal-stephens-greth-family",
           "henry-samueli",
           "hock-tan",
           "li-ka-shing",
@@ -4028,16 +4028,16 @@
           "brian-chesky",
           "tadashi-yanai-family",
           "carlos-slim-helu-family",
-          "bernard-arnault-family",
           "len-blavatnik",
+          "bernard-arnault-family",
           "marc-benioff",
           "francoise-bettencourt-meyers-family",
           "ma-huateng",
           "shantanu-narayen",
           "william-ding",
-          "amancio-ortega",
           "vicky-safra-family",
           "iris-fontbona-family",
+          "amancio-ortega",
           "jane-fraser",
           "dara-khosrowshahi",
           "andy-jassy",
@@ -4070,7 +4070,7 @@
           "person": "peter-thiel",
           "americanOdds": 205,
           "decimalOdds": 3.05,
-          "fairProb": 0.2729,
+          "fairProb": 0.2728,
           "sort": 0
         },
         {
@@ -4078,9 +4078,9 @@
           "label": "Changpeng Zhao",
           "market": "pick",
           "person": "changpeng-zhao",
-          "americanOdds": 995,
-          "decimalOdds": 10.95,
-          "fairProb": 0.0762,
+          "americanOdds": 1000,
+          "decimalOdds": 11,
+          "fairProb": 0.0759,
           "sort": 1
         },
         {
@@ -4100,7 +4100,7 @@
           "person": "jensen-huang",
           "americanOdds": 1625,
           "decimalOdds": 17.25,
-          "fairProb": 0.0486,
+          "fairProb": 0.0483,
           "sort": 3
         },
         {
@@ -4108,9 +4108,9 @@
           "label": "Lisa Su",
           "market": "pick",
           "person": "lisa-su",
-          "americanOdds": 1650,
-          "decimalOdds": 17.5,
-          "fairProb": 0.0473,
+          "americanOdds": 1675,
+          "decimalOdds": 17.75,
+          "fairProb": 0.0469,
           "sort": 4
         },
         {
@@ -4118,9 +4118,9 @@
           "label": "Giancarlo Devasini",
           "market": "pick",
           "person": "giancarlo-devasini",
-          "americanOdds": 2025,
-          "decimalOdds": 21.25,
-          "fairProb": 0.0392,
+          "americanOdds": 2050,
+          "decimalOdds": 21.5,
+          "fairProb": 0.0385,
           "sort": 5
         },
         {
@@ -4130,7 +4130,7 @@
           "person": "michael-dell",
           "americanOdds": 2575,
           "decimalOdds": 26.75,
-          "fairProb": 0.0311,
+          "fairProb": 0.031,
           "sort": 6
         },
         {
@@ -4138,9 +4138,9 @@
           "label": "Masayoshi Son",
           "market": "pick",
           "person": "masayoshi-son",
-          "americanOdds": 2825,
-          "decimalOdds": 29.25,
-          "fairProb": 0.0286,
+          "americanOdds": 2600,
+          "decimalOdds": 27,
+          "fairProb": 0.0309,
           "sort": 7
         },
         {
@@ -4150,7 +4150,7 @@
           "person": "robert-pera",
           "americanOdds": 3025,
           "decimalOdds": 31.25,
-          "fairProb": 0.0267,
+          "fairProb": 0.0266,
           "sort": 8
         },
         {
@@ -4160,7 +4160,7 @@
           "person": "mary-barra",
           "americanOdds": 3125,
           "decimalOdds": 32.25,
-          "fairProb": 0.0259,
+          "fairProb": 0.0258,
           "sort": 9
         },
         {
@@ -4168,9 +4168,9 @@
           "label": "Germán Larrea Mota Velasco",
           "market": "pick",
           "person": "german-larrea-mota-velasco-family",
-          "americanOdds": 3250,
-          "decimalOdds": 33.5,
-          "fairProb": 0.0249,
+          "americanOdds": 3275,
+          "decimalOdds": 33.75,
+          "fairProb": 0.0247,
           "sort": 10
         },
         {
@@ -4178,9 +4178,9 @@
           "label": "Pham Nhat Vuong",
           "market": "pick",
           "person": "pham-nhat-vuong",
-          "americanOdds": 3300,
-          "decimalOdds": 34,
-          "fairProb": 0.0246,
+          "americanOdds": 3275,
+          "decimalOdds": 33.75,
+          "fairProb": 0.0247,
           "sort": 11
         },
         {
@@ -4208,9 +4208,9 @@
           "label": "Daniel Ek",
           "market": "pick",
           "person": "daniel-ek",
-          "americanOdds": 4800,
-          "decimalOdds": 49,
-          "fairProb": 0.017,
+          "americanOdds": 4825,
+          "decimalOdds": 49.25,
+          "fairProb": 0.0169,
           "sort": 14
         },
         {
@@ -4218,10 +4218,20 @@
           "label": "François Pinault",
           "market": "pick",
           "person": "francois-pinault-family",
-          "americanOdds": 4925,
-          "decimalOdds": 50.25,
-          "fairProb": 0.0166,
+          "americanOdds": 4850,
+          "decimalOdds": 49.5,
+          "fairProb": 0.0168,
           "sort": 15
+        },
+        {
+          "id": "2026-W49:top:larry-ellison",
+          "label": "Larry Ellison",
+          "market": "pick",
+          "person": "larry-ellison",
+          "americanOdds": 5800,
+          "decimalOdds": 59,
+          "fairProb": 0.0141,
+          "sort": 16
         },
         {
           "id": "2026-W49:top:thomas-peterffy",
@@ -4231,16 +4241,6 @@
           "americanOdds": 5900,
           "decimalOdds": 60,
           "fairProb": 0.014,
-          "sort": 16
-        },
-        {
-          "id": "2026-W49:top:larry-ellison",
-          "label": "Larry Ellison",
-          "market": "pick",
-          "person": "larry-ellison",
-          "americanOdds": 6000,
-          "decimalOdds": 61,
-          "fairProb": 0.0137,
           "sort": 17
         },
         {
@@ -4250,7 +4250,7 @@
           "person": "andreas-von-bechtolsheim-family",
           "americanOdds": 6200,
           "decimalOdds": 63,
-          "fairProb": 0.0133,
+          "fairProb": 0.0131,
           "sort": 18
         },
         {
@@ -4258,9 +4258,9 @@
           "label": "Jack Ma",
           "market": "pick",
           "person": "jack-ma",
-          "americanOdds": 6800,
-          "decimalOdds": 69,
-          "fairProb": 0.0121,
+          "americanOdds": 6900,
+          "decimalOdds": 70,
+          "fairProb": 0.0119,
           "sort": 19
         },
         {
@@ -4270,7 +4270,7 @@
           "person": "thomas-frist-jr-family",
           "americanOdds": 7300,
           "decimalOdds": 74,
-          "fairProb": 0.0113,
+          "fairProb": 0.0112,
           "sort": 20
         },
         {
@@ -4288,20 +4288,10 @@
           "label": "Eduardo Saverin",
           "market": "pick",
           "person": "eduardo-saverin",
-          "americanOdds": 8400,
-          "decimalOdds": 85,
-          "fairProb": 0.0098,
+          "americanOdds": 8500,
+          "decimalOdds": 86,
+          "fairProb": 0.0096,
           "sort": 22
-        },
-        {
-          "id": "2026-W49:top:lakshmi-mittal",
-          "label": "Lakshmi Mittal",
-          "market": "pick",
-          "person": "lakshmi-mittal",
-          "americanOdds": 8700,
-          "decimalOdds": 88,
-          "fairProb": 0.0095,
-          "sort": 23
         },
         {
           "id": "2026-W49:top:colin-huang",
@@ -4310,8 +4300,28 @@
           "person": "colin-huang",
           "americanOdds": 8700,
           "decimalOdds": 88,
-          "fairProb": 0.0095,
+          "fairProb": 0.0094,
+          "sort": 23
+        },
+        {
+          "id": "2026-W49:top:lakshmi-mittal",
+          "label": "Lakshmi Mittal",
+          "market": "pick",
+          "person": "lakshmi-mittal",
+          "americanOdds": 8700,
+          "decimalOdds": 88,
+          "fairProb": 0.0094,
           "sort": 24
+        },
+        {
+          "id": "2026-W49:top:charles-koch-family",
+          "label": "Charles Koch",
+          "market": "pick",
+          "person": "charles-koch-family",
+          "americanOdds": 9500,
+          "decimalOdds": 96,
+          "fairProb": 0.0086,
+          "sort": 25
         },
         {
           "id": "2026-W49:top:lyndal-stephens-greth-family",
@@ -4320,17 +4330,7 @@
           "person": "lyndal-stephens-greth-family",
           "americanOdds": 9600,
           "decimalOdds": 97,
-          "fairProb": 0.0086,
-          "sort": 25
-        },
-        {
-          "id": "2026-W49:top:charles-koch-family",
-          "label": "Charles Koch",
-          "market": "pick",
-          "person": "charles-koch-family",
-          "americanOdds": 10000,
-          "decimalOdds": 101,
-          "fairProb": 0.0083,
+          "fairProb": 0.0085,
           "sort": 26
         },
         {
@@ -4338,9 +4338,9 @@
           "label": "Henry Samueli",
           "market": "pick",
           "person": "henry-samueli",
-          "americanOdds": 10700,
-          "decimalOdds": 108,
-          "fairProb": 0.0077,
+          "americanOdds": 10800,
+          "decimalOdds": 109,
+          "fairProb": 0.0076,
           "sort": 27
         },
         {
@@ -4348,9 +4348,9 @@
           "label": "Hock Tan",
           "market": "pick",
           "person": "hock-tan",
-          "americanOdds": 10700,
-          "decimalOdds": 108,
-          "fairProb": 0.0077,
+          "americanOdds": 10800,
+          "decimalOdds": 109,
+          "fairProb": 0.0076,
           "sort": 28
         },
         {
@@ -4368,9 +4368,9 @@
           "label": "Steve Ballmer",
           "market": "pick",
           "person": "steve-ballmer",
-          "americanOdds": 13300,
-          "decimalOdds": 134,
-          "fairProb": 0.0062,
+          "americanOdds": 13700,
+          "decimalOdds": 138,
+          "fairProb": 0.006,
           "sort": 30
         },
         {
@@ -4378,8 +4378,8 @@
           "label": "Stephen Schwarzman",
           "market": "pick",
           "person": "stephen-schwarzman",
-          "americanOdds": 14100,
-          "decimalOdds": 142,
+          "americanOdds": 14000,
+          "decimalOdds": 141,
           "fairProb": 0.0059,
           "sort": 31
         },
@@ -4390,7 +4390,7 @@
           "person": "david-tepper",
           "americanOdds": 14600,
           "decimalOdds": 147,
-          "fairProb": 0.0057,
+          "fairProb": 0.0056,
           "sort": 32
         },
         {
@@ -4398,9 +4398,9 @@
           "label": "Miriam Adelson",
           "market": "pick",
           "person": "miriam-adelson-family",
-          "americanOdds": 15100,
-          "decimalOdds": 152,
-          "fairProb": 0.0055,
+          "americanOdds": 15300,
+          "decimalOdds": 154,
+          "fairProb": 0.0054,
           "sort": 33
         },
         {
@@ -4410,7 +4410,7 @@
           "person": "idan-ofer",
           "americanOdds": 16400,
           "decimalOdds": 165,
-          "fairProb": 0.0051,
+          "fairProb": 0.005,
           "sort": 34
         },
         {
@@ -4418,9 +4418,9 @@
           "label": "Brian Chesky",
           "market": "pick",
           "person": "brian-chesky",
-          "americanOdds": 18200,
-          "decimalOdds": 183,
-          "fairProb": 0.0046,
+          "americanOdds": 18500,
+          "decimalOdds": 186,
+          "fairProb": 0.0045,
           "sort": 35
         },
         {
@@ -4428,8 +4428,8 @@
           "label": "Tadashi Yanai",
           "market": "pick",
           "person": "tadashi-yanai-family",
-          "americanOdds": 19100,
-          "decimalOdds": 192,
+          "americanOdds": 18600,
+          "decimalOdds": 187,
           "fairProb": 0.0044,
           "sort": 36
         },
@@ -4440,18 +4440,8 @@
           "person": "carlos-slim-helu-family",
           "americanOdds": 22700,
           "decimalOdds": 228,
-          "fairProb": 0.0037,
+          "fairProb": 0.0036,
           "sort": 37
-        },
-        {
-          "id": "2026-W49:top:bernard-arnault-family",
-          "label": "Bernard Arnault",
-          "market": "pick",
-          "person": "bernard-arnault-family",
-          "americanOdds": 24600,
-          "decimalOdds": 247,
-          "fairProb": 0.0034,
-          "sort": 38
         },
         {
           "id": "2026-W49:top:len-blavatnik",
@@ -4460,7 +4450,17 @@
           "person": "len-blavatnik",
           "americanOdds": 25500,
           "decimalOdds": 256,
-          "fairProb": 0.0033,
+          "fairProb": 0.0032,
+          "sort": 38
+        },
+        {
+          "id": "2026-W49:top:bernard-arnault-family",
+          "label": "Bernard Arnault",
+          "market": "pick",
+          "person": "bernard-arnault-family",
+          "americanOdds": 25700,
+          "decimalOdds": 258,
+          "fairProb": 0.0032,
           "sort": 39
         },
         {
@@ -4478,9 +4478,9 @@
           "label": "Francoise Bettencourt Meyers",
           "market": "pick",
           "person": "francoise-bettencourt-meyers-family",
-          "americanOdds": 29100,
-          "decimalOdds": 292,
-          "fairProb": 0.0029,
+          "americanOdds": 29400,
+          "decimalOdds": 295,
+          "fairProb": 0.0028,
           "sort": 41
         },
         {
@@ -4488,9 +4488,9 @@
           "label": "Ma Huateng",
           "market": "pick",
           "person": "ma-huateng",
-          "americanOdds": 32600,
-          "decimalOdds": 327,
-          "fairProb": 0.0026,
+          "americanOdds": 30200,
+          "decimalOdds": 303,
+          "fairProb": 0.0027,
           "sort": 42
         },
         {
@@ -4500,7 +4500,7 @@
           "person": "shantanu-narayen",
           "americanOdds": 32600,
           "decimalOdds": 327,
-          "fairProb": 0.0026,
+          "fairProb": 0.0025,
           "sort": 43
         },
         {
@@ -4510,18 +4510,8 @@
           "person": "william-ding",
           "americanOdds": 33900,
           "decimalOdds": 340,
-          "fairProb": 0.0025,
-          "sort": 44
-        },
-        {
-          "id": "2026-W49:top:amancio-ortega",
-          "label": "Amancio Ortega",
-          "market": "pick",
-          "person": "amancio-ortega",
-          "americanOdds": 35400,
-          "decimalOdds": 355,
           "fairProb": 0.0024,
-          "sort": 45
+          "sort": 44
         },
         {
           "id": "2026-W49:top:vicky-safra-family",
@@ -4530,17 +4520,27 @@
           "person": "vicky-safra-family",
           "americanOdds": 35400,
           "decimalOdds": 355,
-          "fairProb": 0.0024,
-          "sort": 46
+          "fairProb": 0.0023,
+          "sort": 45
         },
         {
           "id": "2026-W49:top:iris-fontbona-family",
           "label": "Iris Fontbona",
           "market": "pick",
           "person": "iris-fontbona-family",
-          "americanOdds": 36500,
-          "decimalOdds": 366,
-          "fairProb": 0.0023,
+          "americanOdds": 37400,
+          "decimalOdds": 375,
+          "fairProb": 0.0022,
+          "sort": 46
+        },
+        {
+          "id": "2026-W49:top:amancio-ortega",
+          "label": "Amancio Ortega",
+          "market": "pick",
+          "person": "amancio-ortega",
+          "americanOdds": 37800,
+          "decimalOdds": 379,
+          "fairProb": 0.0022,
           "sort": 47
         },
         {
@@ -4550,7 +4550,7 @@
           "person": "jane-fraser",
           "americanOdds": 44900,
           "decimalOdds": 450,
-          "fairProb": 0.0019,
+          "fairProb": 0.0018,
           "sort": 48
         },
         {
@@ -4558,9 +4558,9 @@
           "label": "Dara Khosrowshahi",
           "market": "pick",
           "person": "dara-khosrowshahi",
-          "americanOdds": 48900,
-          "decimalOdds": 490,
-          "fairProb": 0.0017,
+          "americanOdds": 49900,
+          "decimalOdds": 500,
+          "fairProb": 0.0016,
           "sort": 49
         },
         {
@@ -4590,7 +4590,7 @@
           "person": "dilip-shanghvi",
           "americanOdds": 49900,
           "decimalOdds": 500,
-          "fairProb": 0.0016,
+          "fairProb": 0.0015,
           "sort": 52
         },
         {
@@ -4600,7 +4600,7 @@
           "person": "jamie-dimon",
           "americanOdds": 49900,
           "decimalOdds": 500,
-          "fairProb": 0.0016,
+          "fairProb": 0.0015,
           "sort": 53
         },
         {
@@ -4610,7 +4610,7 @@
           "person": "satya-nadella",
           "americanOdds": 49900,
           "decimalOdds": 500,
-          "fairProb": 0.0014,
+          "fairProb": 0.0013,
           "sort": 54
         },
         {
@@ -4660,7 +4660,7 @@
           "person": "tim-cook",
           "americanOdds": 49900,
           "decimalOdds": 500,
-          "fairProb": 0.0007,
+          "fairProb": 0.0006,
           "sort": 59
         },
         {
@@ -4670,7 +4670,7 @@
           "person": "warren-buffett",
           "americanOdds": 49900,
           "decimalOdds": 500,
-          "fairProb": 0.0007,
+          "fairProb": 0.0006,
           "sort": 60
         },
         {
@@ -4680,7 +4680,7 @@
           "person": "melinda-french-gates",
           "americanOdds": 49900,
           "decimalOdds": 500,
-          "fairProb": 0.0006,
+          "fairProb": 0.0005,
           "sort": 61
         },
         {
@@ -4730,7 +4730,7 @@
           "person": "mark-zuckerberg",
           "americanOdds": 49900,
           "decimalOdds": 500,
-          "fairProb": 0.0001,
+          "fairProb": 0,
           "sort": 66
         },
         {
@@ -4776,7 +4776,7 @@
         "slug": "warren-buffett",
         "from": "2026-11-30",
         "to": "2026-12-04",
-        "recentBuyDays": 6
+        "recentBuyDays": 5
       },
       "selections": [
         {
@@ -4784,9 +4784,9 @@
           "label": "Yes",
           "market": "yes",
           "person": "warren-buffett",
-          "americanOdds": 155,
-          "decimalOdds": 2.55,
-          "fairProb": 0.3789,
+          "americanOdds": 190,
+          "decimalOdds": 2.9,
+          "fairProb": 0.3275,
           "sort": 0
         },
         {
@@ -4794,9 +4794,9 @@
           "label": "No",
           "market": "no",
           "person": "warren-buffett",
-          "americanOdds": -185,
-          "decimalOdds": 1.5405,
-          "fairProb": 0.6211,
+          "americanOdds": -235,
+          "decimalOdds": 1.4255,
+          "fairProb": 0.6725,
           "sort": 1
         }
       ],
@@ -5105,9 +5105,9 @@
           "label": "AI & tech",
           "market": "pick",
           "sector": "AI & tech",
-          "americanOdds": 225,
-          "decimalOdds": 3.25,
-          "fairProb": 0.2579,
+          "americanOdds": 220,
+          "decimalOdds": 3.2,
+          "fairProb": 0.2586,
           "sort": 0
         },
         {
@@ -5117,7 +5117,7 @@
           "sector": "Finance",
           "americanOdds": 295,
           "decimalOdds": 3.95,
-          "fairProb": 0.2109,
+          "fairProb": 0.2102,
           "sort": 1
         },
         {
@@ -5127,7 +5127,7 @@
           "sector": "Industrials",
           "americanOdds": 335,
           "decimalOdds": 4.35,
-          "fairProb": 0.1923,
+          "fairProb": 0.1925,
           "sort": 2
         },
         {
@@ -5137,7 +5137,7 @@
           "sector": "Media",
           "americanOdds": 370,
           "decimalOdds": 4.7,
-          "fairProb": 0.1776,
+          "fairProb": 0.1774,
           "sort": 3
         },
         {
@@ -5147,7 +5147,7 @@
           "sector": "Luxury & retail",
           "americanOdds": 415,
           "decimalOdds": 5.15,
-          "fairProb": 0.1614,
+          "fairProb": 0.1615,
           "sort": 4
         }
       ],
@@ -5172,8 +5172,8 @@
           "michael-dell",
           "mary-barra",
           "henry-samueli",
-          "andreas-von-bechtolsheim-family",
           "larry-ellison",
+          "andreas-von-bechtolsheim-family",
           "eyal-ofer",
           "lakshmi-mittal",
           "eduardo-saverin",
@@ -5226,16 +5226,6 @@
               "weight": 1
             }
           ],
-          "andreas-von-bechtolsheim-family": [
-            {
-              "ticker": "ANET",
-              "weight": 0.75
-            },
-            {
-              "ticker": "GOOGL",
-              "weight": 0.25
-            }
-          ],
           "larry-ellison": [
             {
               "ticker": "ORCL",
@@ -5244,6 +5234,16 @@
             {
               "ticker": "PSKY",
               "weight": 0.5
+            }
+          ],
+          "andreas-von-bechtolsheim-family": [
+            {
+              "ticker": "ANET",
+              "weight": 0.75
+            },
+            {
+              "ticker": "GOOGL",
+              "weight": 0.25
             }
           ],
           "eyal-ofer": [
@@ -5574,9 +5574,9 @@
           "label": "Mary Barra",
           "market": "pick",
           "person": "mary-barra",
-          "americanOdds": 915,
-          "decimalOdds": 10.15,
-          "fairProb": 0.082,
+          "americanOdds": 920,
+          "decimalOdds": 10.2,
+          "fairProb": 0.0819,
           "sort": 2
         },
         {
@@ -5586,24 +5586,24 @@
           "person": "henry-samueli",
           "americanOdds": 990,
           "decimalOdds": 10.9,
-          "fairProb": 0.0764,
+          "fairProb": 0.0763,
           "sort": 3
-        },
-        {
-          "id": "2026-W49:blast:pct:up:week:andreas-von-bechtolsheim-family",
-          "label": "Andreas von Bechtolsheim",
-          "market": "pick",
-          "person": "andreas-von-bechtolsheim-family",
-          "americanOdds": 1025,
-          "decimalOdds": 11.25,
-          "fairProb": 0.0738,
-          "sort": 4
         },
         {
           "id": "2026-W49:blast:pct:up:week:larry-ellison",
           "label": "Larry Ellison",
           "market": "pick",
           "person": "larry-ellison",
+          "americanOdds": 1025,
+          "decimalOdds": 11.25,
+          "fairProb": 0.0743,
+          "sort": 4
+        },
+        {
+          "id": "2026-W49:blast:pct:up:week:andreas-von-bechtolsheim-family",
+          "label": "Andreas von Bechtolsheim",
+          "market": "pick",
+          "person": "andreas-von-bechtolsheim-family",
           "americanOdds": 1025,
           "decimalOdds": 11.25,
           "fairProb": 0.0736,
@@ -5616,7 +5616,7 @@
           "person": "eyal-ofer",
           "americanOdds": 1050,
           "decimalOdds": 11.5,
-          "fairProb": 0.0723,
+          "fairProb": 0.0724,
           "sort": 6
         },
         {
@@ -5636,7 +5636,7 @@
           "person": "eduardo-saverin",
           "americanOdds": 1450,
           "decimalOdds": 15.5,
-          "fairProb": 0.054,
+          "fairProb": 0.0539,
           "sort": 8
         },
         {
@@ -5686,7 +5686,7 @@
           "person": "jeff-bezos",
           "americanOdds": 3375,
           "decimalOdds": 34.75,
-          "fairProb": 0.024,
+          "fairProb": 0.0239,
           "sort": 13
         },
         {
@@ -5734,9 +5734,9 @@
           "label": "Melinda French Gates",
           "market": "pick",
           "person": "melinda-french-gates",
-          "americanOdds": 12400,
-          "decimalOdds": 125,
-          "fairProb": 0.0066,
+          "americanOdds": 12300,
+          "decimalOdds": 124,
+          "fairProb": 0.0067,
           "sort": 18
         },
         {
@@ -5770,8 +5770,8 @@
           "elon-musk",
           "michael-dell",
           "mary-barra",
-          "henry-samueli",
           "larry-ellison",
+          "henry-samueli",
           "andreas-von-bechtolsheim-family",
           "eyal-ofer",
           "lakshmi-mittal",
@@ -5819,12 +5819,6 @@
               "weight": 1
             }
           ],
-          "henry-samueli": [
-            {
-              "ticker": "AVGO",
-              "weight": 1
-            }
-          ],
           "larry-ellison": [
             {
               "ticker": "ORCL",
@@ -5833,6 +5827,12 @@
             {
               "ticker": "PSKY",
               "weight": 0.5
+            }
+          ],
+          "henry-samueli": [
+            {
+              "ticker": "AVGO",
+              "weight": 1
             }
           ],
           "andreas-von-bechtolsheim-family": [
@@ -6155,7 +6155,7 @@
           "person": "elon-musk",
           "americanOdds": 515,
           "decimalOdds": 6.15,
-          "fairProb": 0.1356,
+          "fairProb": 0.1354,
           "sort": 0
         },
         {
@@ -6165,7 +6165,7 @@
           "person": "michael-dell",
           "americanOdds": 540,
           "decimalOdds": 6.4,
-          "fairProb": 0.1304,
+          "fairProb": 0.1301,
           "sort": 1
         },
         {
@@ -6175,18 +6175,8 @@
           "person": "mary-barra",
           "americanOdds": 890,
           "decimalOdds": 9.9,
-          "fairProb": 0.0842,
+          "fairProb": 0.0841,
           "sort": 2
-        },
-        {
-          "id": "2026-W49:blast:pct:down:week:henry-samueli",
-          "label": "Henry Samueli",
-          "market": "pick",
-          "person": "henry-samueli",
-          "americanOdds": 1025,
-          "decimalOdds": 11.25,
-          "fairProb": 0.0742,
-          "sort": 3
         },
         {
           "id": "2026-W49:blast:pct:down:week:larry-ellison",
@@ -6195,7 +6185,17 @@
           "person": "larry-ellison",
           "americanOdds": 1025,
           "decimalOdds": 11.25,
-          "fairProb": 0.0733,
+          "fairProb": 0.0748,
+          "sort": 3
+        },
+        {
+          "id": "2026-W49:blast:pct:down:week:henry-samueli",
+          "label": "Henry Samueli",
+          "market": "pick",
+          "person": "henry-samueli",
+          "americanOdds": 1025,
+          "decimalOdds": 11.25,
+          "fairProb": 0.0741,
           "sort": 4
         },
         {
@@ -6205,7 +6205,7 @@
           "person": "andreas-von-bechtolsheim-family",
           "americanOdds": 1050,
           "decimalOdds": 11.5,
-          "fairProb": 0.0731,
+          "fairProb": 0.0729,
           "sort": 5
         },
         {
@@ -6223,9 +6223,9 @@
           "label": "Lakshmi Mittal",
           "market": "pick",
           "person": "lakshmi-mittal",
-          "americanOdds": 1350,
-          "decimalOdds": 14.5,
-          "fairProb": 0.0571,
+          "americanOdds": 1375,
+          "decimalOdds": 14.75,
+          "fairProb": 0.057,
           "sort": 7
         },
         {
@@ -6235,7 +6235,7 @@
           "person": "eduardo-saverin",
           "americanOdds": 1475,
           "decimalOdds": 15.75,
-          "fairProb": 0.0528,
+          "fairProb": 0.0527,
           "sort": 8
         },
         {
@@ -6263,9 +6263,9 @@
           "label": "Steve Ballmer",
           "market": "pick",
           "person": "steve-ballmer",
-          "americanOdds": 2000,
-          "decimalOdds": 21,
-          "fairProb": 0.0395,
+          "americanOdds": 2025,
+          "decimalOdds": 21.25,
+          "fairProb": 0.0394,
           "sort": 11
         },
         {
@@ -6275,7 +6275,7 @@
           "person": "sergey-brin",
           "americanOdds": 3075,
           "decimalOdds": 31.75,
-          "fairProb": 0.0263,
+          "fairProb": 0.0262,
           "sort": 12
         },
         {
@@ -6285,7 +6285,7 @@
           "person": "carlos-slim-helu-family",
           "americanOdds": 3250,
           "decimalOdds": 33.5,
-          "fairProb": 0.0249,
+          "fairProb": 0.0248,
           "sort": 13
         },
         {
@@ -6295,7 +6295,7 @@
           "person": "jeff-bezos",
           "americanOdds": 3500,
           "decimalOdds": 36,
-          "fairProb": 0.0232,
+          "fairProb": 0.0231,
           "sort": 14
         },
         {
@@ -6323,9 +6323,9 @@
           "label": "Bill Gates",
           "market": "pick",
           "person": "bill-gates",
-          "americanOdds": 11100,
-          "decimalOdds": 112,
-          "fairProb": 0.0075,
+          "americanOdds": 11200,
+          "decimalOdds": 113,
+          "fairProb": 0.0074,
           "sort": 17
         },
         {
@@ -6420,7 +6420,7 @@
             "worth": 132000000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           },
           "warren-buffett": {
             "method": "shares",
@@ -6486,14 +6486,14 @@
             "worth": 118600000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           },
           "jim-walton-family": {
             "method": "worth",
             "worth": 128800000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           }
         }
       },
@@ -6515,7 +6515,7 @@
           "person": "mark-zuckerberg",
           "americanOdds": 720,
           "decimalOdds": 8.2,
-          "fairProb": 0.1016,
+          "fairProb": 0.1014,
           "sort": 1
         },
         {
@@ -6525,7 +6525,7 @@
           "person": "jeff-bezos",
           "americanOdds": 745,
           "decimalOdds": 8.45,
-          "fairProb": 0.0986,
+          "fairProb": 0.0984,
           "sort": 2
         },
         {
@@ -6535,7 +6535,7 @@
           "person": "sergey-brin",
           "americanOdds": 960,
           "decimalOdds": 10.6,
-          "fairProb": 0.0786,
+          "fairProb": 0.0785,
           "sort": 3
         },
         {
@@ -6543,9 +6543,9 @@
           "label": "Larry Ellison",
           "market": "pick",
           "person": "larry-ellison",
-          "americanOdds": 1250,
-          "decimalOdds": 13.5,
-          "fairProb": 0.0619,
+          "americanOdds": 1225,
+          "decimalOdds": 13.25,
+          "fairProb": 0.0624,
           "sort": 4
         },
         {
@@ -6555,7 +6555,7 @@
           "person": "rob-walton-family",
           "americanOdds": 1450,
           "decimalOdds": 15.5,
-          "fairProb": 0.0538,
+          "fairProb": 0.0537,
           "sort": 5
         },
         {
@@ -6585,7 +6585,7 @@
           "person": "len-blavatnik",
           "americanOdds": 3475,
           "decimalOdds": 35.75,
-          "fairProb": 0.0233,
+          "fairProb": 0.0234,
           "sort": 8
         },
         {
@@ -6720,7 +6720,7 @@
             "worth": 132000000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           },
           "warren-buffett": {
             "method": "shares",
@@ -6786,14 +6786,14 @@
             "worth": 118600000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           },
           "jim-walton-family": {
             "method": "worth",
             "worth": 128800000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           }
         }
       },
@@ -6815,7 +6815,7 @@
           "person": "mark-zuckerberg",
           "americanOdds": 730,
           "decimalOdds": 8.3,
-          "fairProb": 0.1006,
+          "fairProb": 0.1005,
           "sort": 1
         },
         {
@@ -6825,7 +6825,7 @@
           "person": "jeff-bezos",
           "americanOdds": 750,
           "decimalOdds": 8.5,
-          "fairProb": 0.0982,
+          "fairProb": 0.098,
           "sort": 2
         },
         {
@@ -6833,9 +6833,9 @@
           "label": "Sergey Brin",
           "market": "pick",
           "person": "sergey-brin",
-          "americanOdds": 1025,
-          "decimalOdds": 11.25,
-          "fairProb": 0.0734,
+          "americanOdds": 1050,
+          "decimalOdds": 11.5,
+          "fairProb": 0.0733,
           "sort": 3
         },
         {
@@ -6843,9 +6843,9 @@
           "label": "Larry Ellison",
           "market": "pick",
           "person": "larry-ellison",
-          "americanOdds": 1275,
-          "decimalOdds": 13.75,
-          "fairProb": 0.061,
+          "americanOdds": 1250,
+          "decimalOdds": 13.5,
+          "fairProb": 0.0614,
           "sort": 4
         },
         {
@@ -7364,7 +7364,7 @@
           "person": "michael-dell",
           "americanOdds": 550,
           "decimalOdds": 6.5,
-          "fairProb": 0.128,
+          "fairProb": 0.1278,
           "sort": 1
         },
         {
@@ -7374,7 +7374,7 @@
           "person": "mary-barra",
           "americanOdds": 860,
           "decimalOdds": 9.6,
-          "fairProb": 0.087,
+          "fairProb": 0.0869,
           "sort": 2
         },
         {
@@ -7384,7 +7384,7 @@
           "person": "henry-samueli",
           "americanOdds": 1000,
           "decimalOdds": 11,
-          "fairProb": 0.0753,
+          "fairProb": 0.0751,
           "sort": 3
         },
         {
@@ -7392,9 +7392,9 @@
           "label": "Larry Ellison",
           "market": "pick",
           "person": "larry-ellison",
-          "americanOdds": 1050,
-          "decimalOdds": 11.5,
-          "fairProb": 0.0726,
+          "americanOdds": 1025,
+          "decimalOdds": 11.25,
+          "fairProb": 0.0735,
           "sort": 4
         },
         {
@@ -7434,7 +7434,7 @@
           "person": "eduardo-saverin",
           "americanOdds": 1450,
           "decimalOdds": 15.5,
-          "fairProb": 0.0541,
+          "fairProb": 0.054,
           "sort": 8
         },
         {
@@ -7444,7 +7444,7 @@
           "person": "steve-ballmer",
           "americanOdds": 1875,
           "decimalOdds": 19.75,
-          "fairProb": 0.042,
+          "fairProb": 0.0421,
           "sort": 9
         },
         {
@@ -7462,9 +7462,9 @@
           "label": "Li Ka-shing",
           "market": "pick",
           "person": "li-ka-shing",
-          "americanOdds": 1900,
-          "decimalOdds": 20,
-          "fairProb": 0.0415,
+          "americanOdds": 1925,
+          "decimalOdds": 20.25,
+          "fairProb": 0.0413,
           "sort": 11
         },
         {
@@ -7482,9 +7482,9 @@
           "label": "Carlos Slim Helu",
           "market": "pick",
           "person": "carlos-slim-helu-family",
-          "americanOdds": 3475,
-          "decimalOdds": 35.75,
-          "fairProb": 0.0233,
+          "americanOdds": 3500,
+          "decimalOdds": 36,
+          "fairProb": 0.0232,
           "sort": 13
         },
         {
@@ -7504,7 +7504,7 @@
           "person": "jeff-bezos",
           "americanOdds": 3850,
           "decimalOdds": 39.5,
-          "fairProb": 0.0212,
+          "fairProb": 0.0211,
           "sort": 15
         },
         {
@@ -7619,7 +7619,7 @@
             "worth": 132000000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           },
           "warren-buffett": {
             "method": "shares",
@@ -7685,14 +7685,14 @@
             "worth": 118600000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           },
           "jim-walton-family": {
             "method": "worth",
             "worth": 128800000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           }
         }
       },
@@ -7704,7 +7704,7 @@
           "person": "elon-musk",
           "americanOdds": -125,
           "decimalOdds": 1.8,
-          "fairProb": 0.4648,
+          "fairProb": 0.4647,
           "sort": 0
         },
         {
@@ -7714,7 +7714,7 @@
           "person": "jeff-bezos",
           "americanOdds": 725,
           "decimalOdds": 8.25,
-          "fairProb": 0.101,
+          "fairProb": 0.1009,
           "sort": 1
         },
         {
@@ -7724,7 +7724,7 @@
           "person": "mark-zuckerberg",
           "americanOdds": 755,
           "decimalOdds": 8.55,
-          "fairProb": 0.0974,
+          "fairProb": 0.0973,
           "sort": 2
         },
         {
@@ -7732,9 +7732,9 @@
           "label": "Sergey Brin",
           "market": "pick",
           "person": "sergey-brin",
-          "americanOdds": 985,
-          "decimalOdds": 10.85,
-          "fairProb": 0.0767,
+          "americanOdds": 990,
+          "decimalOdds": 10.9,
+          "fairProb": 0.0765,
           "sort": 3
         },
         {
@@ -7742,9 +7742,9 @@
           "label": "Larry Ellison",
           "market": "pick",
           "person": "larry-ellison",
-          "americanOdds": 1275,
-          "decimalOdds": 13.75,
-          "fairProb": 0.0606,
+          "americanOdds": 1250,
+          "decimalOdds": 13.5,
+          "fairProb": 0.0614,
           "sort": 4
         },
         {
@@ -7764,7 +7764,7 @@
           "person": "warren-buffett",
           "americanOdds": 1650,
           "decimalOdds": 17.5,
-          "fairProb": 0.0479,
+          "fairProb": 0.0477,
           "sort": 6
         },
         {
@@ -7782,9 +7782,9 @@
           "label": "Len Blavatnik",
           "market": "pick",
           "person": "len-blavatnik",
-          "americanOdds": 3800,
-          "decimalOdds": 39,
-          "fairProb": 0.0214,
+          "americanOdds": 3775,
+          "decimalOdds": 38.75,
+          "fairProb": 0.0215,
           "sort": 8
         },
         {
@@ -7868,9 +7868,9 @@
           "elon-musk",
           "michael-dell",
           "mary-barra",
+          "larry-ellison",
           "andreas-von-bechtolsheim-family",
           "henry-samueli",
-          "larry-ellison",
           "eyal-ofer",
           "lakshmi-mittal",
           "eduardo-saverin",
@@ -7917,6 +7917,16 @@
               "weight": 1
             }
           ],
+          "larry-ellison": [
+            {
+              "ticker": "ORCL",
+              "weight": 0.5
+            },
+            {
+              "ticker": "PSKY",
+              "weight": 0.5
+            }
+          ],
           "andreas-von-bechtolsheim-family": [
             {
               "ticker": "ANET",
@@ -7931,16 +7941,6 @@
             {
               "ticker": "AVGO",
               "weight": 1
-            }
-          ],
-          "larry-ellison": [
-            {
-              "ticker": "ORCL",
-              "weight": 0.5
-            },
-            {
-              "ticker": "PSKY",
-              "weight": 0.5
             }
           ],
           "eyal-ofer": [
@@ -8253,7 +8253,7 @@
           "person": "elon-musk",
           "americanOdds": 520,
           "decimalOdds": 6.2,
-          "fairProb": 0.1349,
+          "fairProb": 0.1347,
           "sort": 0
         },
         {
@@ -8263,7 +8263,7 @@
           "person": "michael-dell",
           "americanOdds": 575,
           "decimalOdds": 6.75,
-          "fairProb": 0.1237,
+          "fairProb": 0.1232,
           "sort": 1
         },
         {
@@ -8273,8 +8273,18 @@
           "person": "mary-barra",
           "americanOdds": 905,
           "decimalOdds": 10.05,
-          "fairProb": 0.0831,
+          "fairProb": 0.0828,
           "sort": 2
+        },
+        {
+          "id": "2026-W49:blast:pct:up:2026-12-01:larry-ellison",
+          "label": "Larry Ellison",
+          "market": "pick",
+          "person": "larry-ellison",
+          "americanOdds": 995,
+          "decimalOdds": 10.95,
+          "fairProb": 0.0761,
+          "sort": 3
         },
         {
           "id": "2026-W49:blast:pct:up:2026-12-01:andreas-von-bechtolsheim-family",
@@ -8283,8 +8293,8 @@
           "person": "andreas-von-bechtolsheim-family",
           "americanOdds": 1000,
           "decimalOdds": 11,
-          "fairProb": 0.0759,
-          "sort": 3
+          "fairProb": 0.0757,
+          "sort": 4
         },
         {
           "id": "2026-W49:blast:pct:up:2026-12-01:henry-samueli",
@@ -8293,17 +8303,7 @@
           "person": "henry-samueli",
           "americanOdds": 1025,
           "decimalOdds": 11.25,
-          "fairProb": 0.0747,
-          "sort": 4
-        },
-        {
-          "id": "2026-W49:blast:pct:up:2026-12-01:larry-ellison",
-          "label": "Larry Ellison",
-          "market": "pick",
-          "person": "larry-ellison",
-          "americanOdds": 1025,
-          "decimalOdds": 11.25,
-          "fairProb": 0.0747,
+          "fairProb": 0.0745,
           "sort": 5
         },
         {
@@ -8323,7 +8323,7 @@
           "person": "lakshmi-mittal",
           "americanOdds": 1300,
           "decimalOdds": 14,
-          "fairProb": 0.0598,
+          "fairProb": 0.0599,
           "sort": 7
         },
         {
@@ -8333,7 +8333,7 @@
           "person": "eduardo-saverin",
           "americanOdds": 1550,
           "decimalOdds": 16.5,
-          "fairProb": 0.0503,
+          "fairProb": 0.0504,
           "sort": 8
         },
         {
@@ -8353,7 +8353,7 @@
           "person": "li-ka-shing",
           "americanOdds": 1925,
           "decimalOdds": 20.25,
-          "fairProb": 0.0412,
+          "fairProb": 0.0411,
           "sort": 10
         },
         {
@@ -8393,7 +8393,7 @@
           "person": "carlos-slim-helu-family",
           "americanOdds": 3600,
           "decimalOdds": 37,
-          "fairProb": 0.0226,
+          "fairProb": 0.0225,
           "sort": 14
         },
         {
@@ -8518,7 +8518,7 @@
             "worth": 132000000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           },
           "warren-buffett": {
             "method": "shares",
@@ -8584,14 +8584,14 @@
             "worth": 118600000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           },
           "jim-walton-family": {
             "method": "worth",
             "worth": 128800000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           }
         }
       },
@@ -8613,7 +8613,7 @@
           "person": "jeff-bezos",
           "americanOdds": 715,
           "decimalOdds": 8.15,
-          "fairProb": 0.1025,
+          "fairProb": 0.1023,
           "sort": 1
         },
         {
@@ -8623,7 +8623,7 @@
           "person": "mark-zuckerberg",
           "americanOdds": 740,
           "decimalOdds": 8.4,
-          "fairProb": 0.0993,
+          "fairProb": 0.0992,
           "sort": 2
         },
         {
@@ -8633,7 +8633,7 @@
           "person": "sergey-brin",
           "americanOdds": 1000,
           "decimalOdds": 11,
-          "fairProb": 0.0754,
+          "fairProb": 0.0752,
           "sort": 3
         },
         {
@@ -8641,9 +8641,9 @@
           "label": "Larry Ellison",
           "market": "pick",
           "person": "larry-ellison",
-          "americanOdds": 1225,
-          "decimalOdds": 13.25,
-          "fairProb": 0.0628,
+          "americanOdds": 1200,
+          "decimalOdds": 13,
+          "fairProb": 0.0636,
           "sort": 4
         },
         {
@@ -8653,7 +8653,7 @@
           "person": "rob-walton-family",
           "americanOdds": 1475,
           "decimalOdds": 15.75,
-          "fairProb": 0.053,
+          "fairProb": 0.0529,
           "sort": 5
         },
         {
@@ -8663,7 +8663,7 @@
           "person": "warren-buffett",
           "americanOdds": 1600,
           "decimalOdds": 17,
-          "fairProb": 0.0494,
+          "fairProb": 0.0493,
           "sort": 6
         },
         {
@@ -8768,8 +8768,8 @@
           "michael-dell",
           "mary-barra",
           "henry-samueli",
-          "andreas-von-bechtolsheim-family",
           "larry-ellison",
+          "andreas-von-bechtolsheim-family",
           "eyal-ofer",
           "lakshmi-mittal",
           "eduardo-saverin",
@@ -8822,16 +8822,6 @@
               "weight": 1
             }
           ],
-          "andreas-von-bechtolsheim-family": [
-            {
-              "ticker": "ANET",
-              "weight": 0.75
-            },
-            {
-              "ticker": "GOOGL",
-              "weight": 0.25
-            }
-          ],
           "larry-ellison": [
             {
               "ticker": "ORCL",
@@ -8840,6 +8830,16 @@
             {
               "ticker": "PSKY",
               "weight": 0.5
+            }
+          ],
+          "andreas-von-bechtolsheim-family": [
+            {
+              "ticker": "ANET",
+              "weight": 0.75
+            },
+            {
+              "ticker": "GOOGL",
+              "weight": 0.25
             }
           ],
           "eyal-ofer": [
@@ -9152,7 +9152,7 @@
           "person": "elon-musk",
           "americanOdds": 520,
           "decimalOdds": 6.2,
-          "fairProb": 0.135,
+          "fairProb": 0.1348,
           "sort": 0
         },
         {
@@ -9162,7 +9162,7 @@
           "person": "michael-dell",
           "americanOdds": 540,
           "decimalOdds": 6.4,
-          "fairProb": 0.1306,
+          "fairProb": 0.1303,
           "sort": 1
         },
         {
@@ -9172,7 +9172,7 @@
           "person": "mary-barra",
           "americanOdds": 890,
           "decimalOdds": 9.9,
-          "fairProb": 0.0842,
+          "fairProb": 0.0841,
           "sort": 2
         },
         {
@@ -9180,10 +9180,20 @@
           "label": "Henry Samueli",
           "market": "pick",
           "person": "henry-samueli",
-          "americanOdds": 970,
-          "decimalOdds": 10.7,
-          "fairProb": 0.0779,
+          "americanOdds": 975,
+          "decimalOdds": 10.75,
+          "fairProb": 0.0776,
           "sort": 3
+        },
+        {
+          "id": "2026-W49:blast:pct:up:2026-12-02:larry-ellison",
+          "label": "Larry Ellison",
+          "market": "pick",
+          "person": "larry-ellison",
+          "americanOdds": 1025,
+          "decimalOdds": 11.25,
+          "fairProb": 0.0741,
+          "sort": 4
         },
         {
           "id": "2026-W49:blast:pct:up:2026-12-02:andreas-von-bechtolsheim-family",
@@ -9193,16 +9203,6 @@
           "americanOdds": 1025,
           "decimalOdds": 11.25,
           "fairProb": 0.0734,
-          "sort": 4
-        },
-        {
-          "id": "2026-W49:blast:pct:up:2026-12-02:larry-ellison",
-          "label": "Larry Ellison",
-          "market": "pick",
-          "person": "larry-ellison",
-          "americanOdds": 1050,
-          "decimalOdds": 11.5,
-          "fairProb": 0.0728,
           "sort": 5
         },
         {
@@ -9232,7 +9232,7 @@
           "person": "eduardo-saverin",
           "americanOdds": 1475,
           "decimalOdds": 15.75,
-          "fairProb": 0.0526,
+          "fairProb": 0.0527,
           "sort": 8
         },
         {
@@ -9252,7 +9252,7 @@
           "person": "steve-ballmer",
           "americanOdds": 1975,
           "decimalOdds": 20.75,
-          "fairProb": 0.0403,
+          "fairProb": 0.0404,
           "sort": 10
         },
         {
@@ -9262,7 +9262,7 @@
           "person": "li-ka-shing",
           "americanOdds": 2025,
           "decimalOdds": 21.25,
-          "fairProb": 0.0393,
+          "fairProb": 0.039,
           "sort": 11
         },
         {
@@ -9270,9 +9270,9 @@
           "label": "Sergey Brin",
           "market": "pick",
           "person": "sergey-brin",
-          "americanOdds": 3175,
-          "decimalOdds": 32.75,
-          "fairProb": 0.0254,
+          "americanOdds": 3200,
+          "decimalOdds": 33,
+          "fairProb": 0.0253,
           "sort": 12
         },
         {
@@ -9290,9 +9290,9 @@
           "label": "Len Blavatnik",
           "market": "pick",
           "person": "len-blavatnik",
-          "americanOdds": 3575,
-          "decimalOdds": 36.75,
-          "fairProb": 0.0226,
+          "americanOdds": 3600,
+          "decimalOdds": 37,
+          "fairProb": 0.0225,
           "sort": 14
         },
         {
@@ -9417,7 +9417,7 @@
             "worth": 132000000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           },
           "warren-buffett": {
             "method": "shares",
@@ -9483,14 +9483,14 @@
             "worth": 118600000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           },
           "jim-walton-family": {
             "method": "worth",
             "worth": 128800000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           }
         }
       },
@@ -9512,7 +9512,7 @@
           "person": "mark-zuckerberg",
           "americanOdds": 720,
           "decimalOdds": 8.2,
-          "fairProb": 0.1017,
+          "fairProb": 0.1016,
           "sort": 1
         },
         {
@@ -9532,7 +9532,7 @@
           "person": "sergey-brin",
           "americanOdds": 995,
           "decimalOdds": 10.95,
-          "fairProb": 0.0763,
+          "fairProb": 0.076,
           "sort": 3
         },
         {
@@ -9542,7 +9542,7 @@
           "person": "larry-ellison",
           "americanOdds": 1225,
           "decimalOdds": 13.25,
-          "fairProb": 0.0626,
+          "fairProb": 0.0631,
           "sort": 4
         },
         {
@@ -9562,7 +9562,7 @@
           "person": "warren-buffett",
           "americanOdds": 1650,
           "decimalOdds": 17.5,
-          "fairProb": 0.048,
+          "fairProb": 0.0479,
           "sort": 6
         },
         {
@@ -9592,7 +9592,7 @@
           "person": "lakshmi-mittal",
           "americanOdds": 3925,
           "decimalOdds": 40.25,
-          "fairProb": 0.0208,
+          "fairProb": 0.0207,
           "sort": 9
         },
         {
@@ -10051,7 +10051,7 @@
           "person": "elon-musk",
           "americanOdds": 530,
           "decimalOdds": 6.3,
-          "fairProb": 0.1326,
+          "fairProb": 0.1325,
           "sort": 0
         },
         {
@@ -10061,7 +10061,7 @@
           "person": "michael-dell",
           "americanOdds": 565,
           "decimalOdds": 6.65,
-          "fairProb": 0.1253,
+          "fairProb": 0.1249,
           "sort": 1
         },
         {
@@ -10069,9 +10069,9 @@
           "label": "Mary Barra",
           "market": "pick",
           "person": "mary-barra",
-          "americanOdds": 860,
-          "decimalOdds": 9.6,
-          "fairProb": 0.0866,
+          "americanOdds": 865,
+          "decimalOdds": 9.65,
+          "fairProb": 0.0864,
           "sort": 2
         },
         {
@@ -10079,9 +10079,9 @@
           "label": "Henry Samueli",
           "market": "pick",
           "person": "henry-samueli",
-          "americanOdds": 995,
-          "decimalOdds": 10.95,
-          "fairProb": 0.0761,
+          "americanOdds": 1000,
+          "decimalOdds": 11,
+          "fairProb": 0.0759,
           "sort": 3
         },
         {
@@ -10089,9 +10089,9 @@
           "label": "Larry Ellison",
           "market": "pick",
           "person": "larry-ellison",
-          "americanOdds": 1025,
-          "decimalOdds": 11.25,
-          "fairProb": 0.0746,
+          "americanOdds": 1000,
+          "decimalOdds": 11,
+          "fairProb": 0.0758,
           "sort": 4
         },
         {
@@ -10101,7 +10101,7 @@
           "person": "andreas-von-bechtolsheim-family",
           "americanOdds": 1025,
           "decimalOdds": 11.25,
-          "fairProb": 0.0738,
+          "fairProb": 0.0737,
           "sort": 5
         },
         {
@@ -10111,7 +10111,7 @@
           "person": "eyal-ofer",
           "americanOdds": 1150,
           "decimalOdds": 12.5,
-          "fairProb": 0.0667,
+          "fairProb": 0.0666,
           "sort": 6
         },
         {
@@ -10129,9 +10129,9 @@
           "label": "Eduardo Saverin",
           "market": "pick",
           "person": "eduardo-saverin",
-          "americanOdds": 1425,
-          "decimalOdds": 15.25,
-          "fairProb": 0.0545,
+          "americanOdds": 1450,
+          "decimalOdds": 15.5,
+          "fairProb": 0.0542,
           "sort": 8
         },
         {
@@ -10149,9 +10149,9 @@
           "label": "Steve Ballmer",
           "market": "pick",
           "person": "steve-ballmer",
-          "americanOdds": 1975,
-          "decimalOdds": 20.75,
-          "fairProb": 0.0402,
+          "americanOdds": 1950,
+          "decimalOdds": 20.5,
+          "fairProb": 0.0405,
           "sort": 10
         },
         {
@@ -10189,8 +10189,8 @@
           "label": "Len Blavatnik",
           "market": "pick",
           "person": "len-blavatnik",
-          "americanOdds": 3450,
-          "decimalOdds": 35.5,
+          "americanOdds": 3475,
+          "decimalOdds": 35.75,
           "fairProb": 0.0234,
           "sort": 14
         },
@@ -10201,7 +10201,7 @@
           "person": "jeff-bezos",
           "americanOdds": 3700,
           "decimalOdds": 38,
-          "fairProb": 0.022,
+          "fairProb": 0.0219,
           "sort": 15
         },
         {
@@ -10323,7 +10323,7 @@
             "worth": 132000000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           },
           "lyndal-stephens-greth-family": {
             "method": "shares",
@@ -10382,14 +10382,14 @@
             "worth": 118600000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           },
           "jim-walton-family": {
             "method": "worth",
             "worth": 128800000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           }
         }
       },
@@ -10411,7 +10411,7 @@
           "person": "mark-zuckerberg",
           "americanOdds": 725,
           "decimalOdds": 8.25,
-          "fairProb": 0.1012,
+          "fairProb": 0.1011,
           "sort": 1
         },
         {
@@ -10421,7 +10421,7 @@
           "person": "jeff-bezos",
           "americanOdds": 755,
           "decimalOdds": 8.55,
-          "fairProb": 0.0977,
+          "fairProb": 0.0975,
           "sort": 2
         },
         {
@@ -10429,9 +10429,9 @@
           "label": "Sergey Brin",
           "market": "pick",
           "person": "sergey-brin",
-          "americanOdds": 910,
-          "decimalOdds": 10.1,
-          "fairProb": 0.0824,
+          "americanOdds": 915,
+          "decimalOdds": 10.15,
+          "fairProb": 0.0822,
           "sort": 3
         },
         {
@@ -10441,7 +10441,7 @@
           "person": "larry-ellison",
           "americanOdds": 1275,
           "decimalOdds": 13.75,
-          "fairProb": 0.0604,
+          "fairProb": 0.061,
           "sort": 4
         },
         {
@@ -10461,7 +10461,7 @@
           "person": "rob-walton-family",
           "americanOdds": 1575,
           "decimalOdds": 16.75,
-          "fairProb": 0.05,
+          "fairProb": 0.0499,
           "sort": 6
         },
         {
@@ -10469,9 +10469,9 @@
           "label": "Lyndal Stephens Greth",
           "market": "pick",
           "person": "lyndal-stephens-greth-family",
-          "americanOdds": 3125,
-          "decimalOdds": 32.25,
-          "fairProb": 0.0259,
+          "americanOdds": 3100,
+          "decimalOdds": 32,
+          "fairProb": 0.026,
           "sort": 7
         },
         {
@@ -10479,9 +10479,9 @@
           "label": "Len Blavatnik",
           "market": "pick",
           "person": "len-blavatnik",
-          "americanOdds": 3325,
-          "decimalOdds": 34.25,
-          "fairProb": 0.0243,
+          "americanOdds": 3350,
+          "decimalOdds": 34.5,
+          "fairProb": 0.0242,
           "sort": 8
         },
         {
@@ -10950,7 +10950,7 @@
           "person": "elon-musk",
           "americanOdds": 515,
           "decimalOdds": 6.15,
-          "fairProb": 0.1352,
+          "fairProb": 0.135,
           "sort": 0
         },
         {
@@ -10958,9 +10958,9 @@
           "label": "Michael Dell",
           "market": "pick",
           "person": "michael-dell",
-          "americanOdds": 530,
-          "decimalOdds": 6.3,
-          "fairProb": 0.1319,
+          "americanOdds": 535,
+          "decimalOdds": 6.35,
+          "fairProb": 0.1316,
           "sort": 1
         },
         {
@@ -10970,7 +10970,7 @@
           "person": "mary-barra",
           "americanOdds": 895,
           "decimalOdds": 9.95,
-          "fairProb": 0.0837,
+          "fairProb": 0.0836,
           "sort": 2
         },
         {
@@ -10980,7 +10980,7 @@
           "person": "henry-samueli",
           "americanOdds": 1025,
           "decimalOdds": 11.25,
-          "fairProb": 0.0743,
+          "fairProb": 0.0741,
           "sort": 3
         },
         {
@@ -10998,9 +10998,9 @@
           "label": "Larry Ellison",
           "market": "pick",
           "person": "larry-ellison",
-          "americanOdds": 1075,
-          "decimalOdds": 11.75,
-          "fairProb": 0.0712,
+          "americanOdds": 1050,
+          "decimalOdds": 11.5,
+          "fairProb": 0.0722,
           "sort": 5
         },
         {
@@ -11030,7 +11030,7 @@
           "person": "eduardo-saverin",
           "americanOdds": 1525,
           "decimalOdds": 16.25,
-          "fairProb": 0.0515,
+          "fairProb": 0.0514,
           "sort": 8
         },
         {
@@ -11040,7 +11040,7 @@
           "person": "lyndal-stephens-greth-family",
           "americanOdds": 1750,
           "decimalOdds": 18.5,
-          "fairProb": 0.0449,
+          "fairProb": 0.045,
           "sort": 9
         },
         {
@@ -11058,8 +11058,8 @@
           "label": "Li Ka-shing",
           "market": "pick",
           "person": "li-ka-shing",
-          "americanOdds": 1925,
-          "decimalOdds": 20.25,
+          "americanOdds": 1950,
+          "decimalOdds": 20.5,
           "fairProb": 0.0409,
           "sort": 11
         },
@@ -11068,9 +11068,9 @@
           "label": "Sergey Brin",
           "market": "pick",
           "person": "sergey-brin",
-          "americanOdds": 3000,
-          "decimalOdds": 31,
-          "fairProb": 0.0268,
+          "americanOdds": 3025,
+          "decimalOdds": 31.25,
+          "fairProb": 0.0267,
           "sort": 12
         },
         {
@@ -11100,7 +11100,7 @@
           "person": "jeff-bezos",
           "americanOdds": 3800,
           "decimalOdds": 39,
-          "fairProb": 0.0214,
+          "fairProb": 0.0213,
           "sort": 15
         },
         {
@@ -11108,8 +11108,8 @@
           "label": "Warren Buffett",
           "market": "pick",
           "person": "warren-buffett",
-          "americanOdds": 5400,
-          "decimalOdds": 55,
+          "americanOdds": 5300,
+          "decimalOdds": 54,
           "fairProb": 0.0153,
           "sort": 16
         },
@@ -11215,7 +11215,7 @@
             "worth": 132000000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           },
           "warren-buffett": {
             "method": "shares",
@@ -11281,14 +11281,14 @@
             "worth": 118600000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           },
           "jim-walton-family": {
             "method": "worth",
             "worth": 128800000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           }
         }
       },
@@ -11300,7 +11300,7 @@
           "person": "elon-musk",
           "americanOdds": -120,
           "decimalOdds": 1.8333,
-          "fairProb": 0.4579,
+          "fairProb": 0.4578,
           "sort": 0
         },
         {
@@ -11310,7 +11310,7 @@
           "person": "jeff-bezos",
           "americanOdds": 730,
           "decimalOdds": 8.3,
-          "fairProb": 0.1005,
+          "fairProb": 0.1004,
           "sort": 1
         },
         {
@@ -11320,7 +11320,7 @@
           "person": "mark-zuckerberg",
           "americanOdds": 750,
           "decimalOdds": 8.5,
-          "fairProb": 0.0981,
+          "fairProb": 0.0978,
           "sort": 2
         },
         {
@@ -11328,9 +11328,9 @@
           "label": "Sergey Brin",
           "market": "pick",
           "person": "sergey-brin",
-          "americanOdds": 965,
-          "decimalOdds": 10.65,
-          "fairProb": 0.0782,
+          "americanOdds": 970,
+          "decimalOdds": 10.7,
+          "fairProb": 0.078,
           "sort": 3
         },
         {
@@ -11338,9 +11338,9 @@
           "label": "Larry Ellison",
           "market": "pick",
           "person": "larry-ellison",
-          "americanOdds": 1325,
-          "decimalOdds": 14.25,
-          "fairProb": 0.0584,
+          "americanOdds": 1300,
+          "decimalOdds": 14,
+          "fairProb": 0.0592,
           "sort": 4
         },
         {
@@ -11864,9 +11864,9 @@
           "market": "strike",
           "person": "jeff-bezos",
           "line": -10,
-          "americanOdds": 3150,
-          "decimalOdds": 32.5,
-          "fairProb": 0.0294,
+          "americanOdds": 3175,
+          "decimalOdds": 32.75,
+          "fairProb": 0.0293,
           "sort": 0
         },
         {
@@ -11877,7 +11877,7 @@
           "line": -5,
           "americanOdds": 455,
           "decimalOdds": 5.55,
-          "fairProb": 0.1723,
+          "fairProb": 0.1722,
           "sort": 1
         },
         {
@@ -11910,7 +11910,7 @@
           "line": 5,
           "americanOdds": 455,
           "decimalOdds": 5.55,
-          "fairProb": 0.1723,
+          "fairProb": 0.1722,
           "sort": 4
         },
         {
@@ -11919,9 +11919,9 @@
           "market": "strike",
           "person": "jeff-bezos",
           "line": 10,
-          "americanOdds": 3150,
-          "decimalOdds": 32.5,
-          "fairProb": 0.0294,
+          "americanOdds": 3175,
+          "decimalOdds": 32.75,
+          "fairProb": 0.0293,
           "sort": 5
         }
       ],
@@ -11980,7 +11980,7 @@
           "person": "jeff-bezos",
           "americanOdds": 420,
           "decimalOdds": 5.2,
-          "fairProb": 0.1723,
+          "fairProb": 0.1722,
           "sort": 0
         },
         {
@@ -12030,7 +12030,7 @@
           "person": "jeff-bezos",
           "americanOdds": 420,
           "decimalOdds": 5.2,
-          "fairProb": 0.1723,
+          "fairProb": 0.1722,
           "sort": 5
         }
       ],
@@ -12068,7 +12068,7 @@
           "line": -10,
           "americanOdds": 810,
           "decimalOdds": 9.1,
-          "fairProb": 0.105,
+          "fairProb": 0.1049,
           "sort": 0
         },
         {
@@ -12079,7 +12079,7 @@
           "line": -5,
           "americanOdds": 260,
           "decimalOdds": 3.6,
-          "fairProb": 0.2654,
+          "fairProb": 0.2653,
           "sort": 1
         },
         {
@@ -12112,7 +12112,7 @@
           "line": 5,
           "americanOdds": 260,
           "decimalOdds": 3.6,
-          "fairProb": 0.2654,
+          "fairProb": 0.2653,
           "sort": 4
         },
         {
@@ -12123,7 +12123,7 @@
           "line": 10,
           "americanOdds": 810,
           "decimalOdds": 9.1,
-          "fairProb": 0.105,
+          "fairProb": 0.1049,
           "sort": 5
         }
       ],
@@ -12186,7 +12186,7 @@
           "person": "elon-musk",
           "americanOdds": 235,
           "decimalOdds": 3.35,
-          "fairProb": 0.2654,
+          "fairProb": 0.2653,
           "sort": 0
         },
         {
@@ -12196,7 +12196,7 @@
           "person": "elon-musk",
           "americanOdds": 560,
           "decimalOdds": 6.6,
-          "fairProb": 0.1356,
+          "fairProb": 0.1357,
           "sort": 1
         },
         {
@@ -12226,7 +12226,7 @@
           "person": "elon-musk",
           "americanOdds": 560,
           "decimalOdds": 6.6,
-          "fairProb": 0.1356,
+          "fairProb": 0.1357,
           "sort": 4
         },
         {
@@ -12236,7 +12236,7 @@
           "person": "elon-musk",
           "americanOdds": 235,
           "decimalOdds": 3.35,
-          "fairProb": 0.2654,
+          "fairProb": 0.2653,
           "sort": 5
         }
       ],
@@ -12281,7 +12281,7 @@
           "line": -5,
           "americanOdds": 375,
           "decimalOdds": 4.75,
-          "fairProb": 0.2008,
+          "fairProb": 0.2007,
           "sort": 1
         },
         {
@@ -12314,7 +12314,7 @@
           "line": 5,
           "americanOdds": 375,
           "decimalOdds": 4.75,
-          "fairProb": 0.2008,
+          "fairProb": 0.2007,
           "sort": 4
         },
         {
@@ -12384,7 +12384,7 @@
           "person": "mark-zuckerberg",
           "americanOdds": 345,
           "decimalOdds": 4.45,
-          "fairProb": 0.2008,
+          "fairProb": 0.2007,
           "sort": 0
         },
         {
@@ -12434,7 +12434,7 @@
           "person": "mark-zuckerberg",
           "americanOdds": 345,
           "decimalOdds": 4.45,
-          "fairProb": 0.2008,
+          "fairProb": 0.2007,
           "sort": 5
         }
       ],
@@ -13712,9 +13712,9 @@
           "market": "strike",
           "person": "larry-ellison",
           "line": -10,
-          "americanOdds": 905,
-          "decimalOdds": 10.05,
-          "fairProb": 0.0954,
+          "americanOdds": 885,
+          "decimalOdds": 9.85,
+          "fairProb": 0.097,
           "sort": 0
         },
         {
@@ -13723,9 +13723,9 @@
           "market": "strike",
           "person": "larry-ellison",
           "line": -5,
-          "americanOdds": 275,
-          "decimalOdds": 3.75,
-          "fairProb": 0.2565,
+          "americanOdds": 270,
+          "decimalOdds": 3.7,
+          "fairProb": 0.258,
           "sort": 1
         },
         {
@@ -13736,7 +13736,7 @@
           "line": -2,
           "americanOdds": 140,
           "decimalOdds": 2.4,
-          "fairProb": 0.3968,
+          "fairProb": 0.3975,
           "sort": 2
         },
         {
@@ -13747,7 +13747,7 @@
           "line": 2,
           "americanOdds": 140,
           "decimalOdds": 2.4,
-          "fairProb": 0.3968,
+          "fairProb": 0.3975,
           "sort": 3
         },
         {
@@ -13756,9 +13756,9 @@
           "market": "strike",
           "person": "larry-ellison",
           "line": 5,
-          "americanOdds": 275,
-          "decimalOdds": 3.75,
-          "fairProb": 0.2565,
+          "americanOdds": 270,
+          "decimalOdds": 3.7,
+          "fairProb": 0.258,
           "sort": 4
         },
         {
@@ -13767,9 +13767,9 @@
           "market": "strike",
           "person": "larry-ellison",
           "line": 10,
-          "americanOdds": 905,
-          "decimalOdds": 10.05,
-          "fairProb": 0.0954,
+          "americanOdds": 885,
+          "decimalOdds": 9.85,
+          "fairProb": 0.097,
           "sort": 5
         }
       ],
@@ -13830,9 +13830,9 @@
           "label": "Down more than 5%",
           "market": "bracket",
           "person": "larry-ellison",
-          "americanOdds": 250,
-          "decimalOdds": 3.5,
-          "fairProb": 0.2565,
+          "americanOdds": 245,
+          "decimalOdds": 3.45,
+          "fairProb": 0.258,
           "sort": 0
         },
         {
@@ -13840,9 +13840,9 @@
           "label": "Down 2% to 5%",
           "market": "bracket",
           "person": "larry-ellison",
-          "americanOdds": 535,
-          "decimalOdds": 6.35,
-          "fairProb": 0.1403,
+          "americanOdds": 540,
+          "decimalOdds": 6.4,
+          "fairProb": 0.1395,
           "sort": 1
         },
         {
@@ -13850,9 +13850,9 @@
           "label": "Down less than 2%",
           "market": "bracket",
           "person": "larry-ellison",
-          "americanOdds": 765,
-          "decimalOdds": 8.65,
-          "fairProb": 0.1032,
+          "americanOdds": 770,
+          "decimalOdds": 8.7,
+          "fairProb": 0.1025,
           "sort": 2
         },
         {
@@ -13860,9 +13860,9 @@
           "label": "Flat or up less than 2%",
           "market": "bracket",
           "person": "larry-ellison",
-          "americanOdds": 765,
-          "decimalOdds": 8.65,
-          "fairProb": 0.1032,
+          "americanOdds": 770,
+          "decimalOdds": 8.7,
+          "fairProb": 0.1025,
           "sort": 3
         },
         {
@@ -13870,9 +13870,9 @@
           "label": "Up 2% to 5%",
           "market": "bracket",
           "person": "larry-ellison",
-          "americanOdds": 535,
-          "decimalOdds": 6.35,
-          "fairProb": 0.1403,
+          "americanOdds": 540,
+          "decimalOdds": 6.4,
+          "fairProb": 0.1395,
           "sort": 4
         },
         {
@@ -13880,9 +13880,9 @@
           "label": "Up 5% or more",
           "market": "bracket",
           "person": "larry-ellison",
-          "americanOdds": 250,
-          "decimalOdds": 3.5,
-          "fairProb": 0.2565,
+          "americanOdds": 245,
+          "decimalOdds": 3.45,
+          "fairProb": 0.258,
           "sort": 5
         }
       ],
@@ -13946,9 +13946,9 @@
           "market": "strike",
           "person": "len-blavatnik",
           "line": -5,
-          "americanOdds": 1300,
-          "decimalOdds": 14,
-          "fairProb": 0.0679,
+          "americanOdds": 1325,
+          "decimalOdds": 14.25,
+          "fairProb": 0.0677,
           "sort": 0
         },
         {
@@ -13957,9 +13957,9 @@
           "market": "strike",
           "person": "len-blavatnik",
           "line": -2,
-          "americanOdds": 245,
-          "decimalOdds": 3.45,
-          "fairProb": 0.2754,
+          "americanOdds": 250,
+          "decimalOdds": 3.5,
+          "fairProb": 0.2751,
           "sort": 1
         },
         {
@@ -13968,9 +13968,9 @@
           "market": "strike",
           "person": "len-blavatnik",
           "line": 2,
-          "americanOdds": 245,
-          "decimalOdds": 3.45,
-          "fairProb": 0.2754,
+          "americanOdds": 250,
+          "decimalOdds": 3.5,
+          "fairProb": 0.2751,
           "sort": 2
         },
         {
@@ -13979,9 +13979,9 @@
           "market": "strike",
           "person": "len-blavatnik",
           "line": 5,
-          "americanOdds": 1300,
-          "decimalOdds": 14,
-          "fairProb": 0.0679,
+          "americanOdds": 1325,
+          "decimalOdds": 14.25,
+          "fairProb": 0.0677,
           "sort": 3
         }
       ],
@@ -14072,7 +14072,7 @@
           "person": "len-blavatnik",
           "americanOdds": 1225,
           "decimalOdds": 13.25,
-          "fairProb": 0.0679,
+          "fairProb": 0.0677,
           "sort": 0
         },
         {
@@ -14090,9 +14090,9 @@
           "label": "Down less than 2%",
           "market": "bracket",
           "person": "len-blavatnik",
-          "americanOdds": 300,
-          "decimalOdds": 4,
-          "fairProb": 0.2246,
+          "americanOdds": 295,
+          "decimalOdds": 3.95,
+          "fairProb": 0.2249,
           "sort": 2
         },
         {
@@ -14100,9 +14100,9 @@
           "label": "Flat or up less than 2%",
           "market": "bracket",
           "person": "len-blavatnik",
-          "americanOdds": 300,
-          "decimalOdds": 4,
-          "fairProb": 0.2246,
+          "americanOdds": 295,
+          "decimalOdds": 3.95,
+          "fairProb": 0.2249,
           "sort": 3
         },
         {
@@ -14122,7 +14122,7 @@
           "person": "len-blavatnik",
           "americanOdds": 1225,
           "decimalOdds": 13.25,
-          "fairProb": 0.0679,
+          "fairProb": 0.0677,
           "sort": 5
         }
       ],
@@ -14369,7 +14369,7 @@
           "line": -5,
           "americanOdds": 470,
           "decimalOdds": 5.7,
-          "fairProb": 0.1677,
+          "fairProb": 0.1676,
           "sort": 1
         },
         {
@@ -14402,7 +14402,7 @@
           "line": 5,
           "americanOdds": 470,
           "decimalOdds": 5.7,
-          "fairProb": 0.1677,
+          "fairProb": 0.1676,
           "sort": 4
         },
         {
@@ -14474,9 +14474,9 @@
           "label": "Down more than 5%",
           "market": "bracket",
           "person": "lakshmi-mittal",
-          "americanOdds": 430,
-          "decimalOdds": 5.3,
-          "fairProb": 0.1677,
+          "americanOdds": 435,
+          "decimalOdds": 5.35,
+          "fairProb": 0.1676,
           "sort": 0
         },
         {
@@ -14524,9 +14524,9 @@
           "label": "Up 5% or more",
           "market": "bracket",
           "person": "lakshmi-mittal",
-          "americanOdds": 430,
-          "decimalOdds": 5.3,
-          "fairProb": 0.1677,
+          "americanOdds": 435,
+          "decimalOdds": 5.35,
+          "fairProb": 0.1676,
           "sort": 5
         }
       ],
@@ -14700,7 +14700,7 @@
           "person": "michael-dell",
           "americanOdds": 645,
           "decimalOdds": 7.45,
-          "fairProb": 0.1194,
+          "fairProb": 0.1195,
           "sort": 1
         },
         {
@@ -14730,7 +14730,7 @@
           "person": "michael-dell",
           "americanOdds": 645,
           "decimalOdds": 7.45,
-          "fairProb": 0.1194,
+          "fairProb": 0.1195,
           "sort": 4
         },
         {
@@ -14759,8 +14759,8 @@
         "from": "2026-11-30",
         "to": "2026-12-04",
         "value0": {
-          "sergey-brin": 196572386772,
-          "mark-zuckerberg": 215007282162
+          "sergey-brin": 196543662776,
+          "mark-zuckerberg": 214993609203
         },
         "value0Date": "2026-11-27",
         "wealth": {
@@ -14787,7 +14787,7 @@
           "person": "sergey-brin",
           "americanOdds": 2100,
           "decimalOdds": 22,
-          "fairProb": 0.0435,
+          "fairProb": 0.0433,
           "sort": 0
         },
         {
@@ -14796,7 +14796,7 @@
           "market": "no",
           "americanOdds": -4900,
           "decimalOdds": 1.0204,
-          "fairProb": 0.9566,
+          "fairProb": 0.9567,
           "sort": 1
         }
       ],
@@ -14815,7 +14815,7 @@
         "from": "2026-11-30",
         "to": "2026-12-04",
         "value0": {
-          "larry-ellison": 123553588947,
+          "larry-ellison": 123518999477,
           "jim-walton-family": 128800000000
         },
         "value0Date": "2026-11-27",
@@ -14831,7 +14831,7 @@
             "worth": 128800000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           }
         }
       },
@@ -14843,7 +14843,7 @@
           "person": "larry-ellison",
           "americanOdds": 235,
           "decimalOdds": 3.35,
-          "fairProb": 0.2856,
+          "fairProb": 0.2857,
           "sort": 0
         },
         {
@@ -14872,7 +14872,7 @@
         "to": "2026-12-04",
         "value0": {
           "alice-walton": 118600000000,
-          "larry-ellison": 123553588947
+          "larry-ellison": 123518999477
         },
         "value0Date": "2026-11-27",
         "wealth": {
@@ -14881,7 +14881,7 @@
             "worth": 118600000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           },
           "larry-ellison": {
             "method": "shares",
@@ -14897,18 +14897,18 @@
           "label": "Yes",
           "market": "yes",
           "person": "alice-walton",
-          "americanOdds": 225,
-          "decimalOdds": 3.25,
-          "fairProb": 0.296,
+          "americanOdds": 220,
+          "decimalOdds": 3.2,
+          "fairProb": 0.2986,
           "sort": 0
         },
         {
           "id": "2026-W49:race:alice-walton:larry-ellison:no",
           "label": "No",
           "market": "no",
-          "americanOdds": -280,
-          "decimalOdds": 1.3571,
-          "fairProb": 0.704,
+          "americanOdds": -275,
+          "decimalOdds": 1.3636,
+          "fairProb": 0.7015,
           "sort": 1
         }
       ],
@@ -14927,8 +14927,8 @@
         "from": "2026-11-30",
         "to": "2026-12-04",
         "value0": {
-          "len-blavatnik": 19629109747,
-          "lakshmi-mittal": 20225471396
+          "len-blavatnik": 19618861027,
+          "lakshmi-mittal": 20218668345
         },
         "value0Date": "2026-11-27",
         "wealth": {
@@ -14961,7 +14961,7 @@
           "person": "len-blavatnik",
           "americanOdds": 240,
           "decimalOdds": 3.4,
-          "fairProb": 0.2831,
+          "fairProb": 0.282,
           "sort": 0
         },
         {
@@ -14970,7 +14970,7 @@
           "market": "no",
           "americanOdds": -300,
           "decimalOdds": 1.3333,
-          "fairProb": 0.717,
+          "fairProb": 0.7181,
           "sort": 1
         }
       ],
@@ -14991,8 +14991,8 @@
         "start": "open",
         "rho": 0.3,
         "value0": {
-          "elon-musk": 1137506654990,
-          "jeff-bezos": 241562453107
+          "elon-musk": 1137286115329,
+          "jeff-bezos": 241524435724
         },
         "wealth": {
           "elon-musk": {
@@ -15061,7 +15061,7 @@
           "line": 87.5,
           "americanOdds": 500,
           "decimalOdds": 6,
-          "fairProb": 0.1593,
+          "fairProb": 0.1592,
           "sort": 4
         },
         {
@@ -15072,7 +15072,7 @@
           "line": 87.5,
           "americanOdds": 500,
           "decimalOdds": 6,
-          "fairProb": 0.1593,
+          "fairProb": 0.1592,
           "sort": 5
         }
       ],
@@ -15093,8 +15093,8 @@
         "start": "open",
         "rho": 0.6,
         "value0": {
-          "mark-zuckerberg": 215007282162,
-          "sergey-brin": 196572386772
+          "mark-zuckerberg": 214993609203,
+          "sergey-brin": 196543662776
         },
         "wealth": {
           "mark-zuckerberg": {
@@ -15141,7 +15141,7 @@
           "line": 5.5,
           "americanOdds": 215,
           "decimalOdds": 3.15,
-          "fairProb": 0.3046,
+          "fairProb": 0.3045,
           "sort": 2
         },
         {
@@ -15152,7 +15152,7 @@
           "line": 5.5,
           "americanOdds": 215,
           "decimalOdds": 3.15,
-          "fairProb": 0.3046,
+          "fairProb": 0.3045,
           "sort": 3
         },
         {
@@ -15195,7 +15195,7 @@
         "start": "open",
         "rho": 0.3,
         "value0": {
-          "warren-buffett": 164338311556,
+          "warren-buffett": 164338303978,
           "rob-walton-family": 132000000000
         },
         "wealth": {
@@ -15211,7 +15211,7 @@
             "worth": 132000000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           }
         }
       },
@@ -15299,7 +15299,7 @@
         "rho": 0.3,
         "value0": {
           "jim-walton-family": 128800000000,
-          "larry-ellison": 123553588947
+          "larry-ellison": 123518999477
         },
         "wealth": {
           "jim-walton-family": {
@@ -15307,7 +15307,7 @@
             "worth": 128800000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           },
           "larry-ellison": {
             "method": "shares",
@@ -15344,9 +15344,9 @@
           "market": "by",
           "person": "jim-walton-family",
           "line": 4.5,
-          "americanOdds": 210,
-          "decimalOdds": 3.1,
-          "fairProb": 0.3111,
+          "americanOdds": 205,
+          "decimalOdds": 3.05,
+          "fairProb": 0.3122,
           "sort": 2
         },
         {
@@ -15355,9 +15355,9 @@
           "market": "by",
           "person": "larry-ellison",
           "line": 4.5,
-          "americanOdds": 210,
-          "decimalOdds": 3.1,
-          "fairProb": 0.3111,
+          "americanOdds": 205,
+          "decimalOdds": 3.05,
+          "fairProb": 0.3122,
           "sort": 3
         },
         {
@@ -15366,9 +15366,9 @@
           "market": "by",
           "person": "jim-walton-family",
           "line": 9,
-          "americanOdds": 490,
-          "decimalOdds": 5.9,
-          "fairProb": 0.1622,
+          "americanOdds": 485,
+          "decimalOdds": 5.85,
+          "fairProb": 0.1638,
           "sort": 4
         },
         {
@@ -15377,9 +15377,9 @@
           "market": "by",
           "person": "larry-ellison",
           "line": 9,
-          "americanOdds": 490,
-          "decimalOdds": 5.9,
-          "fairProb": 0.1622,
+          "americanOdds": 485,
+          "decimalOdds": 5.85,
+          "fairProb": 0.1638,
           "sort": 5
         }
       ],
@@ -15401,7 +15401,7 @@
         "rho": 0.3,
         "value0": {
           "alice-walton": 118600000000,
-          "bill-gates": 63488029882
+          "bill-gates": 63478511869
         },
         "wealth": {
           "alice-walton": {
@@ -15409,7 +15409,7 @@
             "worth": 118600000000,
             "ticker": "WMT",
             "refDate": "2026-11-27",
-            "refClose": 133.16
+            "refClose": 133.13
           },
           "bill-gates": {
             "method": "shares",
@@ -15511,8 +15511,8 @@
         "start": "open",
         "rho": 0.6,
         "value0": {
-          "andreas-von-bechtolsheim-family": 32120869825,
-          "henry-samueli": 26727098164
+          "andreas-von-bechtolsheim-family": 32115355828,
+          "henry-samueli": 26723675781
         },
         "wealth": {
           "andreas-von-bechtolsheim-family": {
@@ -15558,7 +15558,7 @@
           "line": 1,
           "americanOdds": 205,
           "decimalOdds": 3.05,
-          "fairProb": 0.312,
+          "fairProb": 0.3119,
           "sort": 2
         },
         {
@@ -15569,7 +15569,7 @@
           "line": 1,
           "americanOdds": 205,
           "decimalOdds": 3.05,
-          "fairProb": 0.312,
+          "fairProb": 0.3119,
           "sort": 3
         },
         {
@@ -15580,7 +15580,7 @@
           "line": 2,
           "americanOdds": 485,
           "decimalOdds": 5.85,
-          "fairProb": 0.1634,
+          "fairProb": 0.1633,
           "sort": 4
         },
         {
@@ -15591,7 +15591,7 @@
           "line": 2,
           "americanOdds": 485,
           "decimalOdds": 5.85,
-          "fairProb": 0.1634,
+          "fairProb": 0.1633,
           "sort": 5
         }
       ],
@@ -15612,8 +15612,8 @@
         "start": "open",
         "rho": 0.3,
         "value0": {
-          "lakshmi-mittal": 20225471396,
-          "len-blavatnik": 19629109747
+          "lakshmi-mittal": 20218668345,
+          "len-blavatnik": 19618861027
         },
         "wealth": {
           "lakshmi-mittal": {
@@ -15666,7 +15666,7 @@
           "line": 0.5,
           "americanOdds": 200,
           "decimalOdds": 3,
-          "fairProb": 0.3183,
+          "fairProb": 0.3182,
           "sort": 2
         },
         {
@@ -15677,7 +15677,7 @@
           "line": 0.5,
           "americanOdds": 200,
           "decimalOdds": 3,
-          "fairProb": 0.3183,
+          "fairProb": 0.3182,
           "sort": 3
         },
         {
@@ -15688,7 +15688,7 @@
           "line": 1,
           "americanOdds": 455,
           "decimalOdds": 5.55,
-          "fairProb": 0.1724,
+          "fairProb": 0.1722,
           "sort": 4
         },
         {
@@ -15699,7 +15699,7 @@
           "line": 1,
           "americanOdds": 455,
           "decimalOdds": 5.55,
-          "fairProb": 0.1724,
+          "fairProb": 0.1722,
           "sort": 5
         }
       ],

@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-27",
+  "generated": "2026-11-28",
   "inputs": {
-    "filingsGenerated": "2026-11-27T19:07:06.335Z",
-    "pricesGenerated": "2026-11-27T19:10:49.963Z",
+    "filingsGenerated": "2026-11-28T17:42:23.683Z",
+    "pricesGenerated": "2026-11-28T17:46:02.438Z",
     "peopleAsOf": "2026-09-24T21:15-04:00",
-    "editions": 57
+    "editions": 58
   },
-  "note": "Estimated; partial. Dollar values are shares × reported price on Form 4 filings for the tracked people (only the newest 59 of 77 Form 4s in the last 90 days are read in detail). Buys are open-market purchases (code P) and sales are open-market sales (code S). Grants, gifts, option exercises, tax withholding and other codes are counted separately as \"other\". Amendments (4/A) are skipped and identical lines filed by more than one tracked person are counted once in the totals. Weeks use the Form 4 period of report.",
+  "note": "Estimated; partial. Dollar values are shares × reported price on Form 4 filings for the tracked people (only the newest 59 of 78 Form 4s in the last 90 days are read in detail). Buys are open-market purchases (code P) and sales are open-market sales (code S). Grants, gifts, option exercises, tax withholding and other codes are counted separately as \"other\". Amendments (4/A) are skipped and identical lines filed by more than one tracked person are counted once in the totals. Weeks use the Form 4 period of report.",
   "weeks": [
     {
       "week": "2026-W37",
@@ -25,11 +25,11 @@
       "week": "2026-W38",
       "start": "2026-09-14",
       "end": "2026-09-20",
-      "buy": 221963330,
+      "buy": 9568179,
       "sell": 59686334,
-      "net": 162276996,
+      "net": -50118155,
       "other": 0,
-      "buyCount": 3,
+      "buyCount": 1,
       "sellCount": 1,
       "otherCount": 0,
       "unpriced": 0
@@ -158,35 +158,35 @@
       "buy": 5745855,
       "sell": 821598167,
       "net": -815852312,
-      "other": 0,
+      "other": 11961,
       "buyCount": 1,
       "sellCount": 1,
-      "otherCount": 2,
+      "otherCount": 3,
       "unpriced": 0
     }
   ],
   "last7": {
-    "from": "2026-11-21",
-    "to": "2026-11-27",
+    "from": "2026-11-22",
+    "to": "2026-11-28",
     "buy": 5745855,
     "sell": 821598167,
     "net": -815852312,
-    "other": 0,
+    "other": 11961,
     "buyCount": 1,
     "sellCount": 1,
-    "otherCount": 2,
+    "otherCount": 3,
     "unpriced": 0
   },
   "sectors": [
     {
       "sector": "Finance",
-      "buy": 653994362,
+      "buy": 441599211,
       "sell": 1050239805,
-      "net": -396245443,
-      "other": 0,
-      "buyCount": 17,
+      "net": -608640594,
+      "other": 11961,
+      "buyCount": 15,
       "sellCount": 8,
-      "otherCount": 8,
+      "otherCount": 9,
       "unpriced": 0
     },
     {
@@ -471,6 +471,14 @@
       "count": 1,
       "filings": [
         {
+          "date": "2026-11-24",
+          "filed": "2026-11-27",
+          "form": "4",
+          "issuer": "RUM Group Inc.",
+          "ticker": "RUM",
+          "url": "https://www.sec.gov/Archives/edgar/data/2050373/000110465926132502/xslF345X06/tm2630191-1_4seq1.xml"
+        },
+        {
           "date": "2026-11-23",
           "filed": "2026-11-25",
           "form": "4",
@@ -487,6 +495,14 @@
       "value": 5745855,
       "count": 1,
       "filings": [
+        {
+          "date": "2026-11-24",
+          "filed": "2026-11-27",
+          "form": "4",
+          "issuer": "RUM Group Inc.",
+          "ticker": "RUM",
+          "url": "https://www.sec.gov/Archives/edgar/data/2049832/000110465926132502/xslF345X06/tm2630191-1_4seq1.xml"
+        },
         {
           "date": "2026-11-23",
           "filed": "2026-11-25",
@@ -505,6 +521,14 @@
       "count": 1,
       "filings": [
         {
+          "date": "2026-11-24",
+          "filed": "2026-11-27",
+          "form": "4",
+          "issuer": "RUM Group Inc.",
+          "ticker": "RUM",
+          "url": "https://www.sec.gov/Archives/edgar/data/2049832/000110465926132502/xslF345X06/tm2630191-1_4seq1.xml"
+        },
+        {
           "date": "2026-11-23",
           "filed": "2026-11-25",
           "form": "4",
@@ -516,7 +540,7 @@
     }
   ],
   "coverage": {
-    "form4Filings": 77,
+    "form4Filings": 78,
     "form4Parsed": 59,
     "windowDays": 90
   }
