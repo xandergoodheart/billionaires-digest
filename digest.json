@@ -1,11 +1,11 @@
 {
-  "date": "Sunday, November 29, 2026",
-  "updated": "Nov 29, 2026 · morning edition",
+  "date": "Monday, November 30, 2026",
+  "updated": "Nov 30, 2026 · morning edition",
   "lede": {
     "kicker": "Lede of the day",
-    "headline": "Nvidia reinstates Jensen Huang as CEO",
-    "dek": "Eleven days after he resigned amid reports tying him to a foreign-intelligence effort, Nvidia's board voted unanimously to bring Jensen Huang back, saying senior U.S. officials had assured it he broke no national-security laws.",
-    "ini": "JH"
+    "headline": "Amazon takes on Microsoft Office with new AI apps",
+    "dek": "AWS unveiled Quick Docs, Quick Sheets and Quick Slides on Monday, AI-built alternatives to Word, Excel and PowerPoint that import and export Microsoft's file formats.",
+    "ini": "AJ"
   },
   "top10": [
     {
@@ -72,135 +72,181 @@
   "top10AsOf": "List as of Sep 24, 2026 9:15 PM ET",
   "stories": [
     {
+      "who": "Andy Jassy",
+      "sector": "AI & tech",
+      "via": "Amazon",
+      "people": [
+        "Andy Jassy"
+      ],
+      "type": "Product launch",
+      "tickers": "AMZN · MSFT",
+      "read": "Direct shot at Office",
+      "direction": "up",
+      "headline": "Amazon unveils AI office apps to challenge Microsoft",
+      "move": "Amazon Web Services introduced three AI-powered productivity apps on Nov. 30: Quick Docs, Quick Sheets and Quick Slides, built as alternatives to Microsoft Word, Excel and PowerPoint. The apps import and export Microsoft Office file formats, run online with native versions planned for HP devices, and companies can deploy them to employees at no extra cost beyond AWS Quick subscriptions. Quick Docs enters preview in December, with Quick Sheets and Quick Slides following in January 2027.",
+      "why": "AWS has watched Microsoft's Azure grow revenue faster in recent quarters, and this is AWS's most direct attempt yet to pull users out of Microsoft's decades-old Office suite by making the switch low-friction.",
+      "bear": "Microsoft Office has outlasted Google Docs and dozens of other challengers for decades; letting files import and export doesn't guarantee anyone actually leaves Word, Excel or PowerPoint.",
+      "watch": "Whether Quick Docs' December preview turns into broad availability, and how many companies pay for AWS Quick subscriptions.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+    },
+    {
+      "who": "Elon Musk",
+      "sector": "Aerospace",
+      "via": "SpaceX",
+      "people": [
+        "Elon Musk"
+      ],
+      "type": "Policy",
+      "tickers": "Private",
+      "read": "Regulatory green light",
+      "direction": "up",
+      "headline": "FCC clears SpaceX to launch 1 million AI satellites",
+      "move": "The FCC authorized SpaceX on Nov. 25 to deploy up to 1 million AI-computing satellites, a space-based data center network called Starmind. FCC Chairman Brendan Carr announced the approval; Musk replied on X that it would be \"a great asset to America and the world.\" Amazon's Kuiper Systems, Viasat and the American Astronomical Society had filed petitions asking the FCC to deny the application.",
+      "why": "Space-based data centers could sidestep the land, power and water constraints that limit ground-based AI buildouts, and the approval keeps SpaceX ahead of rival orbital-computing plans from Google and Blue Origin.",
+      "bear": "An Earthjustice attorney and an astrophysicist say the FCC approved the huge constellation without the environmental review they argue federal law requires, warning of night-sky pollution and a rising risk of orbital debris collisions.",
+      "watch": "Whether Amazon, Viasat or astronomy groups challenge the approval, and SpaceX's first Starmind launches.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html"
+    },
+    {
       "who": "Jensen Huang",
       "sector": "AI & tech",
+      "via": "Nvidia",
       "people": [
         "Jensen Huang"
       ],
-      "type": "Leadership",
+      "type": "Policy",
       "tickers": "NVDA",
-      "read": "Crisis resolved, not closed",
-      "direction": "up",
-      "headline": "Nvidia reinstates Jensen Huang as CEO",
-      "move": "Nvidia's board voted unanimously on Nov. 23 to reinstate Jensen Huang as president, CEO and a board member, 11 days after he resigned following reports tying him to a foreign-intelligence effort. CFO Colette Kress had served as interim CEO during that time. The board said it received input from senior U.S. government officials and is confident the reinstatement poses no national-security risk. Nvidia is forming a new National Security and Export Control Committee of independent directors and searching for a new chief compliance officer. An independent board committee's investigation into the intelligence matter continues.",
-      "why": "Huang co-founded Nvidia in 1993 and has run it since; the stock fell more than 25% in the week after he stepped down, and some investors and employees had criticized how the interim period was handled.",
-      "bear": "The independent committee's investigation hasn't concluded, and the government blacklisted Megaspeed, the company tied to the intelligence allegations, the same day Huang returned.",
-      "watch": "The outcome of the board's independent investigation and Nvidia's search for a new chief compliance officer.",
-      "source": "NVIDIA Newsroom",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
-    },
-    {
-      "who": "Michael Dell",
-      "sector": "AI & tech",
-      "people": [
-        "Michael Dell"
-      ],
-      "type": "Earnings",
-      "tickers": "DELL",
-      "read": "Demand up, shares down",
+      "read": "Closing an export loophole",
       "direction": "down",
-      "headline": "Dell's AI server backlog hits a record $132 billion",
-      "move": "Dell reported fiscal third-quarter revenue of $54.9 billion, up 103% year over year, for the quarter ended in late October. AI server revenue was $22.0 billion, up 291% year over year, after new AI server orders of $60.2 billion pushed Dell's total backlog to a record $132.3 billion. Dell raised its full-year revenue guidance by $10 billion to about $202 billion and now expects $78 billion in AI server revenue for the year. Shares fell 11.8% in regular trading on Nov. 24 to $295.28, then rose 4% after hours to $307.19.",
-      "why": "The results show AI infrastructure spending from cloud and enterprise customers is still accelerating faster than Wall Street expected.",
-      "bear": "Investors sold the stock anyway on report day, a sign some worry about margins or how long the AI server boom can keep growing at this pace.",
-      "watch": "Dell's fourth-quarter guidance of about $56.25 billion in revenue and $8.40 in non-GAAP earnings per share.",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/company-news/dell-q3-fy27-slides-revenue-doubles-ai-backlog-hits-132b-93CH-5049313"
+      "headline": "Nvidia sellers block chip buyers renting to China",
+      "move": "After a Commerce Department rule restricting remote access to advanced AI chips took effect Nov. 19, Nvidia chip sellers told \"neocloud\" operators they won't supply chips if any of that computing capacity will be rented to Chinese companies, CNBC reported Nov. 25-26, citing two people familiar with the matter. Nvidia had previously barred sales to customers renting out more than half their GPUs to Chinese firms.",
+      "why": "The rule targets a loophole that let Chinese firms rent access to top-tier Nvidia chips through overseas data centers instead of buying them directly, which U.S. officials said amounted to indirect export-control evasion.",
+      "bear": "Neocloud operators built businesses renting out GPU capacity broadly; losing Chinese renters as customers could leave some data centers with stranded capacity and add to pressure on neocloud stocks.",
+      "watch": "Whether the Senate takes up the Remote Access Security Act, which Nvidia has already warned customers could expose both sides to legal action.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html"
     },
     {
-      "who": "Peter Thiel",
-      "sector": "AI & tech",
+      "who": "Elon Musk",
+      "sector": "Aerospace",
+      "via": "SpaceX",
       "people": [
-        "Peter Thiel"
+        "Elon Musk"
       ],
-      "type": "Insider trade",
-      "tickers": "PLTR",
-      "read": "Buying, not selling",
-      "direction": "up",
-      "headline": "Peter Thiel buys $122 million more Palantir stock",
-      "move": "A Nov. 24 SEC filing shows Palantir director Peter Thiel bought 850,100 Class A shares on Nov. 20 across three trades at weighted average prices of $142.91, $143.68 and $144.61, worth about $122.3 million combined. The purchases were made under a Rule 10b5-1 trading plan he adopted on Aug. 19, 2026, and are held through PLTR Holdings II LLC.",
-      "why": "Thiel has been a net seller of Palantir stock in recent years, including a roughly $280 million sale in March 2026, so a purchase this size is a reversal.",
-      "bear": "The buy came through a pre-set trading plan adopted months earlier, so it may reflect that plan's schedule rather than a fresh view on the stock's price.",
-      "watch": "Whether Thiel's future 10b5-1 filings show more buying or a return to selling.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1211060/000121106026000012/xslF345X06/form4-11252026_011156.xml"
-    },
-    {
-      "who": "Stephen Schwarzman",
-      "sector": "Health",
-      "people": [
-        "Stephen Schwarzman"
-      ],
-      "type": "Divestiture",
-      "tickers": "MDLN",
-      "read": "A scheduled exit, not a signal",
+      "type": "Policy",
+      "tickers": "Private",
+      "read": "Denial after Post report",
       "direction": "down",
-      "headline": "Blackstone sells $822 million of Medline stock",
-      "move": "A Nov. 25 SEC filing shows Blackstone entities tied to Stephen Schwarzman sold about 23.4 million Class A shares of medical-supply company Medline Inc. on Nov. 23 at $35.0563 apiece, the $35.50 secondary-offering price minus the underwriters' discount, for roughly $821.6 million. The same filing shows an in-kind distribution of more Medline shares to other investors that day.",
-      "why": "The sale was part of a registered secondary offering, the standard way a private-equity owner reduces its stake in a company after it goes public.",
-      "bear": "Blackstone-linked holders have now sold Medline shares in secondary offerings in March, May and November 2026, a steady drawdown of the firm's original buyout stake.",
-      "watch": "Whether Blackstone runs another secondary offering in Medline before its holding is fully wound down.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1070844/000119312526478553/xslF345X06/ownership.xml"
+      "headline": "SpaceX denies report Iran used Starlink against US",
+      "move": "SpaceX on Nov. 29 denied a Washington Post report, published a day earlier, that said Iranian forces used Starlink to support a military campaign against U.S. forces. The Post, citing four people familiar with the operations, reported Musk learned of the unauthorized use in March and that a classified U.S. Central Command report briefed Defense Secretary Pete Hegseth this summer. SpaceX called the report \"patently false,\" said \"it never happened,\" and demanded a retraction. Pentagon spokesman Sean Parnell said the department has no record of any such Centcom report.",
+      "why": "Incoming House Intelligence Committee chairman Jim Himes says Iran's alleged Starlink access is \"on the list of things SpaceX needs to answer for,\" and he has already pressed Musk over separate questions on Ukraine's access to the military Starshield system.",
+      "bear": "Trump did not rule out Iranian access to Starlink, telling reporters \"it's possible that they would,\" which keeps the underlying question open even as SpaceX disputes this specific report.",
+      "watch": "Rep. Himes' outstanding questions to Musk about Starshield access, and whether the Pentagon or SpaceX release further detail.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
     },
     {
       "who": "Giancarlo Devasini",
-      "via": "Tether",
       "sector": "Finance",
+      "via": "Rumble",
       "people": [
         "Giancarlo Devasini",
         "Jean-Louis van der Velde",
         "Paolo Ardoino"
       ],
-      "type": "Investment",
-      "tickers": "BTDR · GOLD",
-      "read": "Tether's leaders keep adding crypto-adjacent bets",
+      "type": "Insider trade",
+      "tickers": "RUM",
+      "read": "Warrant conversion, not a new bet",
       "direction": "up",
-      "headline": "Tether's top three disclose stakes in Bitdeer and Gold.com",
-      "move": "A Nov. 25 SEC filing shows Tether Global Investments Fund, whose reporting persons include Tether's Giancarlo Devasini, Jean-Louis van der Velde and Paolo Ardoino, owns 41.4 million Class A shares of Bitcoin miner Bitdeer Technologies Group, or 17.9% of the class. The same day, separate Form 4s show each of the three personally bought 150,000 shares of Gold.com Inc. at $38.31 apiece, about $5.7 million each.",
-      "why": "The filings add to a pattern of Tether's leadership building positions across crypto mining and gold-backed assets, alongside option exercises in video platform Rumble disclosed Nov. 27.",
-      "bear": "None of the filings explain the strategy behind the purchases, and a 17.9% stake disclosure alone doesn't show whether the position grew or shrank from before.",
-      "watch": "Future 13D amendments for a clearer before-and-after on Tether's Bitdeer stake.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2025889/000110465926132244/xslSCHEDULE_13D_X02/primary_doc.xml"
+      "headline": "Tether leaders exercise warrants for 120M Rumble shares",
+      "move": "An entity tied to Tether executives Giancarlo Devasini, Jean-Louis van der Velde and Paolo Ardoino exercised pre-funded warrants on Nov. 24 for 119,607,981 Class A shares of RUM Group Inc. (Rumble) at $0.0001 each, an SEC Form 4 filed Nov. 27 shows. The exercise brought the group's indirect holding to 261,485,350 shares.",
+      "why": "The warrants stem from Tether's earlier investment in Rumble; converting them into common stock at a nominal price doesn't put new money into the stock, it just changes the form of a stake Tether already held.",
+      "bear": "Exercising a pre-funded warrant at a fraction of a cent isn't a fresh vote of confidence in Rumble's share price -- it's a mechanical conversion of a security Tether already owned.",
+      "watch": "Whether Tether's group discloses further changes to its Rumble stake as the company leans further into AI infrastructure revenue.",
+      "source": "SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/2050373/000110465926132502/xslF345X06/tm2630191-1_4seq1.xml"
+    },
+    {
+      "who": "Warren Buffett",
+      "sector": "Finance",
+      "via": "PacifiCorp",
+      "people": [
+        "Warren Buffett"
+      ],
+      "type": "Other",
+      "tickers": "BRK.A · BRK.B",
+      "read": "Billions back in play",
+      "direction": "down",
+      "headline": "Oregon court reopens Berkshire utility's wildfire liability case",
+      "move": "The Oregon Supreme Court agreed to review the full record in litigation against PacifiCorp, the Berkshire Hathaway-owned utility, over four 2020 wildfires, CNBC reported Nov. 28. A 2023 jury had awarded more than $1 billion in damages before a state appeals court overturned that verdict in April, ruling the trial judge wrongly let evidence from a small number of claimants apply to thousands of plaintiffs. The court set written arguments for mid-January and oral arguments for early April.",
+      "why": "PacifiCorp could face tens of billions of dollars in claims if plaintiffs ultimately prevail, since thousands of people are seeking damages tied to the four fires.",
+      "bear": "If PacifiCorp wins this round, the case simply returns to where it started, and either side could still seek U.S. Supreme Court review afterward, so a final resolution is likely years away.",
+      "watch": "The mid-January written-arguments deadline and early-April oral arguments at the Oregon Supreme Court.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html"
+    },
+    {
+      "who": "Mark Zuckerberg",
+      "sector": "AI & tech",
+      "via": "Meta",
+      "people": [
+        "Mark Zuckerberg"
+      ],
+      "type": "Product launch",
+      "tickers": "META",
+      "read": "Shopping data meets ad targeting",
+      "direction": "up",
+      "headline": "Meta's Muse AI agent is already lifting Instagram ads",
+      "move": "Meta is steering Instagram users who save posts into its ad-free Muse AI agent, CNBC reported Nov. 24. On Meta's earnings call, Zuckerberg said 25% of Muse users shop through the agent, the most common use case, with an average purchase over $200, and that Meta plans a small transaction fee on purchases made through it. Data firm Forter Intelligence found Muse handled 51% of agentic shopping orders in the week ending Nov. 22, ahead of Grok's 24% and ChatGPT's 22%.",
+      "why": "Shopping activity inside Muse gives Meta new purchase data to sharpen Instagram ad targeting and opens a transaction-fee revenue stream, even before Meta runs any ads inside Muse itself.",
+      "bear": "Meta hasn't launched ads inside Muse yet, and people close to the company say it isn't under financial pressure to rush; the ad lift described so far is directional and not disclosed in dollar terms.",
+      "watch": "Whether Meta introduces a feed-style ad format directly inside Muse.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/24/meta-instagram-muse-ad-revenue.html"
+    },
+    {
+      "who": "Jensen Huang",
+      "sector": "AI & tech",
+      "via": "Nvidia",
+      "people": [
+        "Jensen Huang"
+      ],
+      "type": "Leadership",
+      "tickers": "NVDA",
+      "read": "Conflicting accounts from Washington",
+      "direction": "flat",
+      "headline": "Vance says Huang faces no DOJ probe, no pardon needed",
+      "move": "Vice President JD Vance said Nov. 25 that Attorney General Todd Blanche told him Jensen Huang is under no Justice Department investigation and faces no prosecution, days after Nvidia's board reinstated Huang as CEO. Vance's account conflicts with Trump's claim two days earlier that the DOJ \"did a pretty good investigation\" and that Huang was \"exonerated.\" Reuters had reported the DOJ never conducted a formal investigation of Huang. Vance also said Huang doesn't need a pardon; Trump had told the New York Post he was open to pardoning Huang if it became necessary.",
+      "why": "Huang resigned as CEO after the New York Times reported affairs including one with a Chinese businesswoman alleged to have ties to Chinese intelligence; Nvidia's board reinstated him days later, citing assurances from senior U.S. officials that he wasn't a national-security risk.",
+      "bear": "The administration's own account keeps shifting -- Trump says there was an investigation that cleared Huang, Vance says there was never an investigation at all -- which doesn't settle the underlying national-security questions that triggered his resignation.",
+      "watch": "Huang's closed-door interview with three U.S. House committees on Dec. 1, 2026.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/25/vance-jensen-huang-nvidia-doj-investigation.html"
     }
   ],
   "consensus": null,
   "filings": [
     {
-      "filer": "Stephen Schwarzman (Blackstone entities)",
-      "form": "Form 4",
-      "change": "Sold ~23.4M Medline (MDLN) shares for ~$821.6M",
-      "direction": "down"
-    },
-    {
-      "filer": "Peter Thiel",
-      "form": "Form 4",
-      "change": "Bought 850,100 Palantir (PLTR) shares for ~$122.3M",
-      "direction": "up"
-    },
-    {
       "filer": "Giancarlo Devasini, Jean-Louis van der Velde, Paolo Ardoino",
       "form": "Form 4",
-      "change": "Each bought 150,000 Gold.com (GOLD) shares for ~$5.7M",
-      "direction": "up"
-    },
-    {
-      "filer": "Tether Global Investments Fund",
-      "form": "13D",
-      "change": "Discloses 17.9% stake in Bitdeer (BTDR)",
+      "change": "Exercised pre-funded warrants for 119,607,981 Rumble (RUM) shares at $0.0001 each",
       "direction": "up"
     }
   ],
   "watch": [
-    "Tesla's Dec. 3 annual shareholder meeting, where investors vote on re-electing Elon Musk and the board.",
-    "The conclusion of Nvidia's independent investigation into the foreign-intelligence allegations against Jensen Huang."
+    "Jensen Huang's closed-door interviews before three U.S. House committees on Dec. 1, 2026, with Nvidia's general counsel following on Dec. 2.",
+    "Oregon Supreme Court's written-arguments deadline (mid-January) and oral arguments (early April) in the PacifiCorp wildfire case.",
+    "SpaceX's first Starmind satellite launches under its new FCC authorization."
   ],
-  "quickHits": [],
+  "quickHits": [
+    "Denny's restored a plaque marking the Silicon Valley booth where Jensen Huang and his co-founders discussed founding Nvidia, posting on X that \"some things you just don't take off the menu\" to welcome him back as CEO."
+  ],
   "memo": [
-    "A board can reverse a CEO's resignation within days once outside reassurance removes the legal cloud, but that doesn't end the underlying investigation - distinguish 'resolved' from 'closed' before you relax.",
-    "AI infrastructure demand is still outrunning Wall Street's models: Dell's AI server orders alone grew its total backlog to $132 billion in a single quarter, even as the stock sold off on the news.",
-    "A large insider sale during a secondary offering is usually a scheduled liquidity event for a private-equity owner, not a signal about the business - check the filing type before reading too much into the dollar figure."
+    "Compatibility with a rival's file formats lowers the cost of switching for customers -- Amazon's new Office rivals import and export Word, Excel and PowerPoint files, which matters more to adoption than any single feature.",
+    "If your business rents out computing capacity to overseas customers, check where the underlying chips came from -- U.S. export-control rules now reach resellers and renters, not just the original chip buyer.",
+    "A jury verdict against you isn't the end of your exposure -- Berkshire's PacifiCorp wildfire case shows an appeals court can reopen the whole record years later, including how the class itself was certified."
   ],
   "ledger": null
 }
