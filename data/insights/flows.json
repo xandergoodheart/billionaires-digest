@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "inputs": {
-    "filingsGenerated": "2026-12-03T11:54:25.894Z",
-    "pricesGenerated": "2026-12-03T11:58:07.797Z",
+    "filingsGenerated": "2026-12-04T18:14:51.500Z",
+    "pricesGenerated": "2026-12-04T18:18:38.802Z",
     "peopleAsOf": "2026-09-24T21:15-04:00",
     "editions": 62
   },
@@ -25,13 +25,13 @@
       "week": "2026-W39",
       "start": "2026-09-21",
       "end": "2026-09-27",
-      "buy": 141399452,
-      "sell": 273415886,
-      "net": -132016434,
+      "buy": 0,
+      "sell": 23409702,
+      "net": -23409702,
       "other": 0,
-      "buyCount": 3,
-      "sellCount": 3,
-      "otherCount": 2,
+      "buyCount": 0,
+      "sellCount": 2,
+      "otherCount": 1,
       "unpriced": 0
     },
     {
@@ -156,69 +156,69 @@
       "start": "2026-11-30",
       "end": "2026-12-06",
       "buy": 0,
-      "sell": 0,
-      "net": 0,
+      "sell": 74502348,
+      "net": -74502348,
       "other": 0,
       "buyCount": 0,
-      "sellCount": 0,
+      "sellCount": 3,
       "otherCount": 2,
       "unpriced": 0
     }
   ],
   "last7": {
-    "from": "2026-11-27",
-    "to": "2026-12-03",
+    "from": "2026-11-28",
+    "to": "2026-12-04",
     "buy": 0,
-    "sell": 1258128,
-    "net": -1258128,
+    "sell": 74502348,
+    "net": -74502348,
     "other": 0,
     "buyCount": 0,
-    "sellCount": 1,
+    "sellCount": 3,
     "otherCount": 2,
     "unpriced": 0
   },
   "sectors": [
     {
       "sector": "Finance",
-      "buy": 441599211,
+      "buy": 300199759,
       "sell": 1050239805,
-      "net": -608640594,
+      "net": -750040046,
       "other": 11961,
-      "buyCount": 15,
+      "buyCount": 12,
       "sellCount": 8,
       "otherCount": 9,
       "unpriced": 0
     },
     {
-      "sector": "AI & tech",
-      "buy": 131821698,
-      "sell": 460280405,
-      "net": -328458707,
+      "sector": "Media",
+      "buy": 0,
+      "sell": 412696682,
+      "net": -412696682,
       "other": 0,
-      "buyCount": 2,
-      "sellCount": 6,
-      "otherCount": 5,
+      "buyCount": 0,
+      "sellCount": 11,
+      "otherCount": 2,
       "unpriced": 0
     },
     {
-      "sector": "Media",
-      "buy": 0,
-      "sell": 359506893,
-      "net": -359506893,
+      "sector": "AI & tech",
+      "buy": 131821698,
+      "sell": 210274221,
+      "net": -78452523,
       "other": 0,
-      "buyCount": 0,
-      "sellCount": 10,
-      "otherCount": 2,
+      "buyCount": 2,
+      "sellCount": 5,
+      "otherCount": 4,
       "unpriced": 0
     },
     {
       "sector": "Industrials",
       "buy": 0,
-      "sell": 82786482,
-      "net": -82786482,
+      "sell": 104099041,
+      "net": -104099041,
       "other": 0,
       "buyCount": 0,
-      "sellCount": 5,
+      "sellCount": 7,
       "otherCount": 1,
       "unpriced": 0
     }
@@ -301,9 +301,25 @@
       "name": "Charles Koch & family",
       "slug": "charles-koch-family",
       "sector": "Industrials",
-      "value": 40998482,
-      "count": 4,
+      "value": 62311041,
+      "count": 6,
       "filings": [
+        {
+          "date": "2026-12-01",
+          "filed": "2026-12-03",
+          "form": "4",
+          "issuer": "Ibotta, Inc.",
+          "ticker": "IBTA",
+          "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526487112/xslF345X06/ownership.xml"
+        },
+        {
+          "date": "2026-12-01",
+          "filed": "2026-12-03",
+          "form": "4",
+          "issuer": "COMPASS MINERALS INTERNATIONAL INC",
+          "ticker": "CMP",
+          "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526486944/xslF345X06/ownership.xml"
+        },
         {
           "date": "2026-11-27",
           "filed": "2026-12-01",
@@ -327,14 +343,23 @@
           "issuer": "Ibotta, Inc.",
           "ticker": "IBTA",
           "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526456680/xslF345X06/ownership.xml"
-        },
+        }
+      ]
+    },
+    {
+      "name": "Carlos Slim Helu & family",
+      "slug": "carlos-slim-helu-family",
+      "sector": "Media",
+      "value": 53189789,
+      "count": 1,
+      "filings": [
         {
-          "date": "2026-11-05",
-          "filed": "2026-11-09",
+          "date": "2026-12-01",
+          "filed": "2026-12-03",
           "form": "4",
-          "issuer": "Ibotta, Inc.",
-          "ticker": "IBTA",
-          "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526453873/xslF345X06/ownership.xml"
+          "issuer": "TALOS ENERGY INC.",
+          "ticker": "TALO",
+          "url": "https://www.sec.gov/Archives/edgar/data/1273693/000114036126046838/xslF345X06/form4.xml"
         }
       ]
     },
