@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "inputs": {
-    "filingsGenerated": "2026-12-07T23:08:52.649Z",
-    "pricesGenerated": "2026-12-07T23:13:01.316Z",
+    "filingsGenerated": "2026-12-08T21:29:54.183Z",
+    "pricesGenerated": "2026-12-08T21:33:42.951Z",
     "peopleAsOf": "2026-09-24T21:15-04:00",
-    "editions": 64
+    "editions": 65
   },
-  "note": "Estimated; partial. Dollar values are shares × reported price on Form 4 filings for the tracked people (only the newest 59 of 78 Form 4s in the last 90 days are read in detail). Buys are open-market purchases (code P) and sales are open-market sales (code S). Grants, gifts, option exercises, tax withholding and other codes are counted separately as \"other\". Amendments (4/A) are skipped and identical lines filed by more than one tracked person are counted once in the totals. Weeks use the Form 4 period of report.",
+  "note": "Estimated; partial. Dollar values are shares × reported price on Form 4 filings for the tracked people (only the newest 59 of 77 Form 4s in the last 90 days are read in detail). Buys are open-market purchases (code P) and sales are open-market sales (code S). Grants, gifts, option exercises, tax withholding and other codes are counted separately as \"other\". Amendments (4/A) are skipped and identical lines filed by more than one tracked person are counted once in the totals. Weeks use the Form 4 period of report.",
   "weeks": [
     {
       "week": "2026-W39",
       "start": "2026-09-21",
       "end": "2026-09-27",
       "buy": 0,
-      "sell": 2050248,
-      "net": -2050248,
+      "sell": 0,
+      "net": 0,
       "other": 0,
       "buyCount": 0,
-      "sellCount": 1,
+      "sellCount": 0,
       "otherCount": 0,
       "unpriced": 0
     },
@@ -143,11 +143,11 @@
       "start": "2026-11-30",
       "end": "2026-12-06",
       "buy": 0,
-      "sell": 87601644,
-      "net": -87601644,
+      "sell": 147108327,
+      "net": -147108327,
       "other": 0,
       "buyCount": 0,
-      "sellCount": 5,
+      "sellCount": 6,
       "otherCount": 2,
       "unpriced": 0
     },
@@ -166,14 +166,14 @@
     }
   ],
   "last7": {
-    "from": "2026-12-01",
-    "to": "2026-12-07",
+    "from": "2026-12-02",
+    "to": "2026-12-08",
     "buy": 0,
-    "sell": 87601644,
-    "net": -87601644,
+    "sell": 72605979,
+    "net": -72605979,
     "other": 0,
     "buyCount": 0,
-    "sellCount": 5,
+    "sellCount": 3,
     "otherCount": 0,
     "unpriced": 0
   },
@@ -181,11 +181,11 @@
     {
       "sector": "Finance",
       "buy": 300199759,
-      "sell": 1050239805,
-      "net": -750040046,
+      "sell": 1048189557,
+      "net": -747989798,
       "other": 11961,
       "buyCount": 12,
-      "sellCount": 8,
+      "sellCount": 7,
       "otherCount": 9,
       "unpriced": 0
     },
@@ -203,11 +203,11 @@
     {
       "sector": "AI & tech",
       "buy": 122253519,
-      "sell": 188914767,
-      "net": -66661248,
+      "sell": 248421450,
+      "net": -126167931,
       "other": 0,
       "buyCount": 1,
-      "sellCount": 4,
+      "sellCount": 5,
       "otherCount": 3,
       "unpriced": 0
     },
@@ -257,6 +257,31 @@
       ]
     },
     {
+      "name": "Andreas von Bechtolsheim & family",
+      "slug": "andreas-von-bechtolsheim-family",
+      "sector": "AI & tech",
+      "value": 115617196,
+      "count": 2,
+      "filings": [
+        {
+          "date": "2026-12-03",
+          "filed": "2026-12-07",
+          "form": "4",
+          "issuer": "Arista Networks, Inc.",
+          "ticker": "ANET",
+          "url": "https://www.sec.gov/Archives/edgar/data/1133206/000159653226000321/xslF345X06/edgardoc.xml"
+        },
+        {
+          "date": "2026-11-18",
+          "filed": "2026-11-20",
+          "form": "4",
+          "issuer": "Arista Networks, Inc.",
+          "ticker": "ANET",
+          "url": "https://www.sec.gov/Archives/edgar/data/1133206/000159653226000269/xslF345X06/edgardoc.xml"
+        }
+      ]
+    },
+    {
       "name": "Charles Koch & family",
       "slug": "charles-koch-family",
       "sector": "Industrials",
@@ -302,23 +327,6 @@
           "issuer": "COMPASS MINERALS INTERNATIONAL INC",
           "ticker": "CMP",
           "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526483684/xslF345X06/ownership.xml"
-        }
-      ]
-    },
-    {
-      "name": "Andreas von Bechtolsheim & family",
-      "slug": "andreas-von-bechtolsheim-family",
-      "sector": "AI & tech",
-      "value": 56110513,
-      "count": 1,
-      "filings": [
-        {
-          "date": "2026-11-18",
-          "filed": "2026-11-20",
-          "form": "4",
-          "issuer": "Arista Networks, Inc.",
-          "ticker": "ANET",
-          "url": "https://www.sec.gov/Archives/edgar/data/1133206/000159653226000269/xslF345X06/edgardoc.xml"
         }
       ]
     },
@@ -517,7 +525,7 @@
     }
   ],
   "coverage": {
-    "form4Filings": 78,
+    "form4Filings": 77,
     "form4Parsed": 59,
     "windowDays": 90
   }
