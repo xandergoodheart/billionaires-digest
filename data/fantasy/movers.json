@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-06T10:11:27.726Z",
+  "updated": "2026-12-08T10:15:42.232Z",
   "days": [
+    "2026-12-07",
     "2026-12-04",
     "2026-12-03",
     "2026-12-02",
@@ -9,10 +10,21 @@
     "2026-11-27",
     "2026-11-25",
     "2026-11-24",
-    "2026-11-23",
-    "2026-11-20"
+    "2026-11-23"
   ],
   "movers": {
+    "NVDA@2026-12-07": {
+      "ticker": "NVDA",
+      "date": "2026-12-07",
+      "changePct": -5.72,
+      "why": "Nvidia fell 5.7% after delaying its quarterly SEC filing, citing internal control weaknesses tied to a board investigation.",
+      "sourceName": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+      "players": [
+        "jensen-huang"
+      ],
+      "edition": "2026-12-08"
+    },
     "ARM@2026-12-04": {
       "ticker": "ARM",
       "date": "2026-12-04",
@@ -199,43 +211,6 @@
         "masayoshi-son"
       ],
       "edition": "2026-11-25"
-    },
-    "NVDA@2026-11-20": {
-      "ticker": "NVDA",
-      "date": "2026-11-20",
-      "changePct": -14.0088,
-      "why": "Nvidia fell 14.0% after panic selling swept AI and chip stocks on worries the AI spending boom has peaked.",
-      "sourceName": "StockTitan",
-      "sourceUrl": "https://www.stocktitan.net/articles/stock-market-today-live-november-20-2026",
-      "players": [
-        "jensen-huang"
-      ],
-      "edition": "2026-11-22"
-    },
-    "AMD@2026-11-20": {
-      "ticker": "AMD",
-      "date": "2026-11-20",
-      "changePct": -13.2464,
-      "why": "AMD fell 13.2% after a short seller tied its chip firmware to a blacklisted Chinese server maker.",
-      "sourceName": "The Motley Fool",
-      "sourceUrl": "https://www.fool.com/coverage/stock-market-today/2026/11/20/stock-market-midday-nov-20-nasdaq-plunges-nearly-3-as-amd-and-micron-lead-a-brutal-semiconductor-sell-off/",
-      "players": [
-        "lisa-su"
-      ],
-      "edition": "2026-11-22"
-    },
-    "AVGO@2026-11-20": {
-      "ticker": "AVGO",
-      "date": "2026-11-20",
-      "changePct": -12.1852,
-      "why": "Broadcom fell 12.2% as a broad sell-off in AI and chip stocks deepened on Wall Street.",
-      "sourceName": "StockTitan",
-      "sourceUrl": "https://www.stocktitan.net/articles/stock-market-today-live-november-20-2026",
-      "players": [
-        "henry-samueli",
-        "hock-tan"
-      ],
-      "edition": "2026-11-22"
     }
   }
 }
