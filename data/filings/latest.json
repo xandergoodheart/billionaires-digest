@@ -1,7 +1,65 @@
 {
-  "generated": "2026-12-10T00:16:17.354Z",
+  "generated": "2026-12-11T02:48:23.473Z",
   "windowDays": 90,
   "filings": [
+    {
+      "cik": "0002027344",
+      "filer": "Koch, Inc.",
+      "form": "4",
+      "filed": "2026-12-10",
+      "reportDate": "2026-12-08",
+      "accession": "0001193125-26-493170",
+      "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526493170/xslF345X06/ownership.xml",
+      "indexUrl": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526493170/0001193125-26-493170-index.htm",
+      "description": "4",
+      "person": "Charles Koch & family",
+      "personSlug": "charles-koch-family",
+      "form4": {
+        "issuer": "Ibotta, Inc.",
+        "ticker": "IBTA",
+        "summary": [
+          {
+            "issuer": "Ibotta, Inc.",
+            "ticker": "IBTA",
+            "securityTitle": "Class A Common Stock",
+            "code": "S",
+            "codeLabel": "Open-market sale",
+            "shares": 113367,
+            "price": 58.42,
+            "value": 6622882,
+            "direction": "down",
+            "transactions": 2
+          }
+        ],
+        "transactionCount": 2,
+        "transactions": [
+          {
+            "securityTitle": "Class A Common Stock",
+            "date": "2026-12-08",
+            "code": "S",
+            "codeLabel": "Open-market sale",
+            "shares": 100731,
+            "price": 58.47,
+            "value": 5889742,
+            "acquiredDisposed": "D",
+            "sharesOwnedFollowing": 2371606,
+            "direction": "down"
+          },
+          {
+            "securityTitle": "Class A Common Stock",
+            "date": "2026-12-09",
+            "code": "S",
+            "codeLabel": "Open-market sale",
+            "shares": 12636,
+            "price": 58.02,
+            "value": 733141,
+            "acquiredDisposed": "D",
+            "sharesOwnedFollowing": 2358970,
+            "direction": "down"
+          }
+        ]
+      }
+    },
     {
       "cik": "0001070844",
       "filer": "SCHWARZMAN STEPHEN A",
@@ -8259,7 +8317,40 @@
       "indexUrl": "https://www.sec.gov/Archives/edgar/data/908724/000119312526429152/0001193125-26-429152-index.htm",
       "description": "4",
       "person": "Michael Dell",
-      "personSlug": "michael-dell"
+      "personSlug": "michael-dell",
+      "form4": {
+        "issuer": "5C Lending Partners Corp.",
+        "ticker": "NONE",
+        "summary": [
+          {
+            "issuer": "5C Lending Partners Corp.",
+            "ticker": "NONE",
+            "securityTitle": "Common Stock",
+            "code": "P",
+            "codeLabel": "Open-market buy",
+            "shares": 390857,
+            "price": 24.48,
+            "value": 9568179,
+            "direction": "up",
+            "transactions": 1
+          }
+        ],
+        "transactionCount": 1,
+        "transactions": [
+          {
+            "securityTitle": "Common Stock",
+            "date": "2026-09-17",
+            "code": "P",
+            "codeLabel": "Open-market buy",
+            "shares": 390857,
+            "price": 24.48,
+            "value": 9568179,
+            "acquiredDisposed": "A",
+            "sharesOwnedFollowing": 4249305,
+            "direction": "up"
+          }
+        ]
+      }
     },
     {
       "cik": "0001273087",
@@ -9956,40 +10047,7 @@
       "indexUrl": "https://www.sec.gov/Archives/edgar/data/1273693/000114036126038666/0001140361-26-038666-index.htm",
       "description": "FORM 4",
       "person": "Carlos Slim Helu & family",
-      "personSlug": "carlos-slim-helu-family",
-      "form4": {
-        "issuer": "PBF Energy Inc.",
-        "ticker": "PBF",
-        "summary": [
-          {
-            "issuer": "PBF Energy Inc.",
-            "ticker": "PBF",
-            "securityTitle": "Class A Common Shares (as defined in Exhibit 99.1 hereto)",
-            "code": "S",
-            "codeLabel": "Open-market sale",
-            "shares": 100000,
-            "price": 82,
-            "value": 8200000,
-            "direction": "down",
-            "transactions": 1
-          }
-        ],
-        "transactionCount": 1,
-        "transactions": [
-          {
-            "securityTitle": "Class A Common Shares (as defined in Exhibit 99.1 hereto)",
-            "date": "2026-10-01",
-            "code": "S",
-            "codeLabel": "Open-market sale",
-            "shares": 100000,
-            "price": 82,
-            "value": 8200000,
-            "acquiredDisposed": "D",
-            "sharesOwnedFollowing": 13616127,
-            "direction": "down"
-          }
-        ]
-      }
+      "personSlug": "carlos-slim-helu-family"
     },
     {
       "cik": "0001603466",
@@ -10450,19 +10508,6 @@
       "indexUrl": "https://www.sec.gov/Archives/edgar/data/1273087/000110465926107591/0001104659-26-107591-index.htm",
       "person": "Israel Englander",
       "personSlug": "israel-englander"
-    },
-    {
-      "cik": "0001273693",
-      "filer": "Control Empresarial de Capitales S.A. de C.V.",
-      "form": "4",
-      "filed": "2026-09-11",
-      "reportDate": "2026-09-09",
-      "accession": "0001140361-26-036396",
-      "url": "https://www.sec.gov/Archives/edgar/data/1273693/000114036126036396/xslF345X06/form4.xml",
-      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1273693/000114036126036396/0001140361-26-036396-index.htm",
-      "description": "FORM 4",
-      "person": "Carlos Slim Helu & family",
-      "personSlug": "carlos-slim-helu-family"
     }
   ]
 }

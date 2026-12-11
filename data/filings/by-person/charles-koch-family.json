@@ -1,9 +1,67 @@
 {
-  "generated": "2026-12-10T00:16:17.354Z",
+  "generated": "2026-12-11T02:48:23.473Z",
   "windowDays": 90,
   "person": "Charles Koch & family",
   "personSlug": "charles-koch-family",
   "filings": [
+    {
+      "cik": "0002027344",
+      "filer": "Koch, Inc.",
+      "form": "4",
+      "filed": "2026-12-10",
+      "reportDate": "2026-12-08",
+      "accession": "0001193125-26-493170",
+      "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526493170/xslF345X06/ownership.xml",
+      "indexUrl": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526493170/0001193125-26-493170-index.htm",
+      "description": "4",
+      "person": "Charles Koch & family",
+      "personSlug": "charles-koch-family",
+      "form4": {
+        "issuer": "Ibotta, Inc.",
+        "ticker": "IBTA",
+        "summary": [
+          {
+            "issuer": "Ibotta, Inc.",
+            "ticker": "IBTA",
+            "securityTitle": "Class A Common Stock",
+            "code": "S",
+            "codeLabel": "Open-market sale",
+            "shares": 113367,
+            "price": 58.42,
+            "value": 6622882,
+            "direction": "down",
+            "transactions": 2
+          }
+        ],
+        "transactionCount": 2,
+        "transactions": [
+          {
+            "securityTitle": "Class A Common Stock",
+            "date": "2026-12-08",
+            "code": "S",
+            "codeLabel": "Open-market sale",
+            "shares": 100731,
+            "price": 58.47,
+            "value": 5889742,
+            "acquiredDisposed": "D",
+            "sharesOwnedFollowing": 2371606,
+            "direction": "down"
+          },
+          {
+            "securityTitle": "Class A Common Stock",
+            "date": "2026-12-09",
+            "code": "S",
+            "codeLabel": "Open-market sale",
+            "shares": 12636,
+            "price": 58.02,
+            "value": 733141,
+            "acquiredDisposed": "D",
+            "sharesOwnedFollowing": 2358970,
+            "direction": "down"
+          }
+        ]
+      }
+    },
     {
       "cik": "0002027344",
       "filer": "Koch, Inc.",
