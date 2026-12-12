@@ -1,9 +1,67 @@
 {
-  "generated": "2026-12-11T02:48:23.473Z",
+  "generated": "2026-12-12T02:42:47.342Z",
   "windowDays": 90,
   "person": "Charles Koch & family",
   "personSlug": "charles-koch-family",
   "filings": [
+    {
+      "cik": "0002027344",
+      "filer": "Koch, Inc.",
+      "form": "4",
+      "filed": "2026-12-11",
+      "reportDate": "2026-12-09",
+      "accession": "0001193125-26-494451",
+      "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526494451/xslF345X06/ownership.xml",
+      "indexUrl": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526494451/0001193125-26-494451-index.htm",
+      "description": "4",
+      "person": "Charles Koch & family",
+      "personSlug": "charles-koch-family",
+      "form4": {
+        "issuer": "COMPASS MINERALS INTERNATIONAL INC",
+        "ticker": "CMP",
+        "summary": [
+          {
+            "issuer": "COMPASS MINERALS INTERNATIONAL INC",
+            "ticker": "CMP",
+            "securityTitle": "Common Stock",
+            "code": "S",
+            "codeLabel": "Open-market sale",
+            "shares": 69252,
+            "price": 21.1,
+            "value": 1460899,
+            "direction": "down",
+            "transactions": 2
+          }
+        ],
+        "transactionCount": 2,
+        "transactions": [
+          {
+            "securityTitle": "Common Stock",
+            "date": "2026-12-09",
+            "code": "S",
+            "codeLabel": "Open-market sale",
+            "shares": 36250,
+            "price": 21.51,
+            "value": 779738,
+            "acquiredDisposed": "D",
+            "sharesOwnedFollowing": 6748837,
+            "direction": "down"
+          },
+          {
+            "securityTitle": "Common Stock",
+            "date": "2026-12-10",
+            "code": "S",
+            "codeLabel": "Open-market sale",
+            "shares": 33002,
+            "price": 20.64,
+            "value": 681161,
+            "acquiredDisposed": "D",
+            "sharesOwnedFollowing": 6715835,
+            "direction": "down"
+          }
+        ]
+      }
+    },
     {
       "cik": "0002027344",
       "filer": "Koch, Inc.",
