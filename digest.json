@@ -1,11 +1,11 @@
 {
-  "date": "Sunday, December 13, 2026",
-  "updated": "Dec 13, 2026 · morning edition",
+  "date": "Monday, December 14, 2026",
+  "updated": "Dec 14, 2026 · morning edition",
   "lede": {
     "kicker": "Lede of the day",
-    "headline": "Blue Origin raises more than $10 billion at a $140 billion valuation",
-    "dek": "Jeff Bezos's rocket company closed its first outside funding round on Dec. 7, an oversubscribed Series A co-led by Coatue and Bezos himself, with Amazon, Nvidia and OpenAI also investing.",
-    "ini": "JB"
+    "headline": "Azure outage knocks out cloud services across 37 regions",
+    "dek": "A failure in the software behind Microsoft Azure's storage systems disrupted cloud services worldwide starting Dec. 13, grounding nearly 300 IndiGo flights in India and hitting WhatsApp and Instagram. Microsoft says it was not a cyberattack and about 80% of affected virtual machines had recovered by Dec. 14.",
+    "ini": "SN"
   },
   "top10": [
     {
@@ -72,42 +72,61 @@
   "top10AsOf": "List as of Sep 24, 2026 9:15 PM ET",
   "stories": [
     {
-      "who": "Jeff Bezos",
-      "sector": "Aerospace",
-      "via": "Blue Origin",
+      "who": "Satya Nadella",
+      "sector": "AI & tech",
+      "via": "Microsoft",
       "people": [
-        "Jeff Bezos"
+        "Satya Nadella"
       ],
-      "type": "Investment",
-      "tickers": "Private",
-      "read": "Big bet",
-      "direction": "up",
-      "headline": "Blue Origin raises $10 billion at $140 billion value",
-      "move": "Blue Origin said on Dec. 7 that it raised more than $10 billion in its first outside funding round, an oversubscribed Series A at a valuation above $140 billion. Coatue and Jeff Bezos co-led the round, with Amazon, Nvidia and OpenAI also investing. The company said the money will support more frequent New Glenn launches and its satellite programs.",
-      "why": "It is the first time Blue Origin has sold a stake to outside investors, a sign the rocket maker now needs capital beyond what Bezos alone will put in to keep pace with SpaceX.",
-      "bear": "Blue Origin is still privately held and unprofitable, and a high valuation from a single funding round does not prove New Glenn can fly reliably and often enough to justify it.",
-      "watch": "Whether Blue Origin moves toward the IPO that Bezos has said the company is weighing.",
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/07/jeff-bezos-blue-origin-raises-10b-in-first-outside-funding-round/"
+      "type": "Outage",
+      "tickers": "MSFT",
+      "read": "Single point of failure",
+      "direction": "down",
+      "headline": "Azure outage disrupts cloud services in 37 regions",
+      "move": "A failure in Microsoft Azure's underlying host software disrupted cloud services across 37 regions worldwide starting Dec. 13. Microsoft said the problem was not a cyberattack; by Dec. 14 about 80% of affected virtual machines had recovered. The outage grounded nearly 300 IndiGo flights in India and disrupted other businesses that rely on Azure.",
+      "why": "Azure is one of Microsoft's biggest growth engines, and an outage that grounds flights and knocks out business tools for a day raises questions about how much the world now depends on a handful of cloud providers.",
+      "bear": "Microsoft said the cause was identified and the outage was not a cyberattack, and most virtual machines had already recovered within a day, with no sign yet that it will dent Azure's revenue growth.",
+      "watch": "Whether Microsoft confirms full recovery and publishes a post-incident report explaining the root cause.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/technology/news/story/microsoft-365-to-azure-storage-outages-a-look-at-microsofts-biggest-service-disruptions-of-2026-573140-2026-12-14"
     },
     {
-      "who": "Elon Musk",
+      "who": "Jensen Huang",
       "sector": "AI & tech",
-      "via": "SpaceX Super Intelligence",
+      "via": "Nvidia",
       "people": [
-        "Elon Musk"
+        "Jensen Huang"
       ],
-      "type": "Litigation",
-      "tickers": "Private",
-      "read": "Legal risk",
+      "type": "Policy",
+      "tickers": "NVDA",
+      "read": "Tighter grip",
+      "direction": "flat",
+      "headline": "Nvidia to keep ownership of AI systems sent to cloud providers",
+      "move": "Nvidia CEO Jensen Huang told the House Permanent Select Committee on Intelligence on Dec. 10 that Nvidia will keep ownership of complete AI computing systems it supplies to regional cloud providers, starting with its new Vera Rubin systems, instead of selling the hardware outright. Providers must let Nvidia inspect the equipment, track it with Nvidia's Fleet Intelligence software, disclose end users, and confirm customers hold any required US Commerce Department licenses before getting access. The move follows Dec. 8 Justice Department charges against three people accused of diverting about $2.5 billion worth of Nvidia servers to China.",
+      "why": "It gives Nvidia tighter control over who can access its most advanced chips and responds to lawmakers' anger over chip-smuggling allegations and Huang's earlier congressional testimony.",
+      "bear": "Huang did not define which companies count as regional cloud providers, didn't disclose pricing or leasing terms, and didn't say whether the model extends to major US hyperscalers.",
+      "watch": "Whether Nvidia defines which companies qualify as regional cloud providers and discloses pricing for the new model.",
+      "source": "TechTarget",
+      "url": "https://www.techtarget.com/news/nvidia-to-retain-ownership-of-ai-systems-sold-to-regional-cloud-providers/877117/"
+    },
+    {
+      "who": "Michael Dell",
+      "sector": "AI & tech",
+      "via": "Dell Technologies",
+      "people": [
+        "Michael Dell"
+      ],
+      "type": "Markets",
+      "tickers": "DELL",
+      "read": "Collateral damage",
       "direction": "down",
-      "headline": "New York Times sues Musk's SpaceX over Grok",
-      "move": "The New York Times sued SpaceX Super Intelligence LLC, the SpaceX unit that builds the Grok AI assistant, on Dec. 7 in federal court in San Francisco (New York Times Company v. SpaceX Super Intelligence LLC, No. 5:26-cv-15533). The Times says the unit used its articles without permission to train Grok, that Grok reproduces its text word for word, and that Grok lets readers get around its paywall. It is seeking damages, an injunction and destruction of the Grok models and training data containing its work.",
-      "why": "It is the Times's fourth AI copyright suit, after earlier cases against OpenAI and Microsoft, Perplexity and Brave, and it adds a legal front for Musk's AI unit on top of his other companies.",
-      "bear": "Courts have not settled whether training an AI model on published articles counts as fair use, and SpaceX Super Intelligence has not yet responded to the complaint or been found liable for anything.",
-      "watch": "Whether SpaceX Super Intelligence moves to dismiss the case or responds to the complaint.",
-      "source": "StockAnalysis",
-      "url": "https://stockanalysis.com/news/nyt-sues-spacexsi-grok-copyright/"
+      "headline": "Dell stock falls 8.8% on Nvidia's new AI ownership plan",
+      "move": "Dell Technologies shares fell 8.8% on Dec. 11 after reports that Nvidia plans to keep ownership of the AI computing systems it supplies to some customers rather than selling the hardware outright. Investors weighed what the shift could mean for server makers like Dell that build and resell Nvidia-based systems.",
+      "why": "A model where Nvidia keeps ownership of AI systems could squeeze hardware partners like Dell out of a lucrative part of the AI buildout: selling and financing the servers themselves.",
+      "bear": "Nvidia's testimony named only 'regional cloud providers,' not the broader enterprise and hyperscaler server deals that make up most of Dell's AI business, and didn't say the policy would extend there.",
+      "watch": "Whether Dell's next earnings call addresses the new Nvidia ownership model directly.",
+      "source": "CoinOtag",
+      "url": "https://en.coinotag.com/dell-sinks-8-85-nvidia-ai-system-ownership-shift"
     },
     {
       "who": "Mark Zuckerberg",
@@ -116,202 +135,127 @@
       "people": [
         "Mark Zuckerberg"
       ],
-      "type": "Policy",
+      "type": "Investment",
       "tickers": "META",
-      "read": "Regulatory heat",
-      "direction": "down",
-      "headline": "UK regulator opens probe into Meta's WhatsApp AI rules",
-      "move": "The UK's Competition and Markets Authority opened a Competition Act 1998 investigation on Dec. 9 into whether Meta is abusing a dominant position by blocking rival AI assistants and agents, such as ChatGPT, Microsoft Copilot and Perplexity, from WhatsApp since January 2026 while promoting its own Meta AI and Muse agents. The CMA said it is minded to impose interim measures requiring Meta to restore its earlier terms while the investigation continues.",
-      "why": "A UK order to reopen WhatsApp to rival AI agents would come on top of a separate, ongoing EU antitrust case over the same practice.",
-      "bear": "The CMA has not found an infringement, and Meta can contest both the dominance finding and any interim measures before they take effect.",
-      "watch": "Whether the CMA follows through on imposing interim measures on Meta.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/09/uk-launches-investigation-into-metas-ai-dominance-on-whatsapp"
-    },
-    {
-      "who": "Hock Tan",
-      "sector": "AI & tech",
-      "via": "Broadcom",
-      "people": [
-        "Hock Tan"
-      ],
-      "type": "Earnings",
-      "tickers": "AVGO",
-      "read": "AI beat",
+      "read": "Spend now, profit later",
       "direction": "up",
-      "headline": "Broadcom raises AI chip revenue forecast to $125 billion",
-      "move": "Broadcom's fiscal fourth-quarter results, released this week, showed revenue of $35.44 billion, up 97% from a year earlier, with AI semiconductor revenue up 245% to $22.3 billion. The company guided first-quarter revenue to about $38.7 billion, above analyst estimates, and CEO Hock Tan raised Broadcom's fiscal 2027 AI chip revenue forecast to $125 billion from $115 billion.",
-      "why": "The raised forecast signals Broadcom's custom AI chip business is still growing faster than Wall Street expected, even as some other AI-linked stocks have wobbled on financing worries this month.",
-      "bear": "Broadcom's AI revenue is concentrated among a handful of large customers, so any pullback in their spending plans would hit the forecast directly.",
-      "watch": "Broadcom's fiscal first-quarter 2027 report, expected around early March 2027.",
-      "source": "Journal Arta",
-      "url": "https://journalarta.com/en/2026/12/11/broadcom-rises-after-earnings-beat-as-ai-chip-sales-drive-outlook/"
+      "headline": "Meta stock rises as AI spending draws scrutiny",
+      "move": "Meta Platforms shares rose about 5.3% on Dec. 11 to near $683.62, with Citi reaffirming a buy rating and $905 price target. Meta has projected 2026 capital spending of $135 billion to $145 billion, up from $72.2 billion in 2025, while its free cash flow for the first nine months of 2026 fell 63% year over year to $11 billion.",
+      "why": "Investors are weighing whether Meta's heavy AI infrastructure spending, which has sharply reduced free cash flow, will pay off quickly enough in advertising revenue and new products.",
+      "bear": "Meta's free cash flow was roughly negative $2 billion in the third quarter, and the UK Competition and Markets Authority is separately investigating whether Meta restricts rival AI agents on WhatsApp.",
+      "watch": "Meta's next quarterly report for signs that capex growth is slowing or ad revenue is accelerating enough to offset it.",
+      "source": "FinanceBuzz",
+      "url": "https://financebuzz.com/news/meta-confronts-new-ai-threat"
     },
     {
-      "who": "Gautam Adani",
-      "sector": "Real estate",
-      "via": "Adani Urban Developers",
+      "who": "Stanley Kroenke",
+      "sector": "Other",
+      "via": "Kroenke Sports & Entertainment",
       "people": [
-        "Gautam Adani"
+        "Stanley Kroenke"
       ],
-      "type": "Property",
+      "type": "Acquisition",
       "tickers": "Private",
-      "read": "Financing push",
-      "direction": "flat",
-      "headline": "Adani unit secures ₹5,000 crore loan for Dharavi project",
-      "move": "Adani Urban Developers Private Limited signed a ₹5,000 crore loan agreement with India's Housing and Urban Development Corporation (HUDCO) on Dec. 8 to fund the first phase of the Dharavi Redevelopment Project in Mumbai, which aims to build about 1.25 lakh housing units and more than 10,000 commercial spaces. The loan will be disbursed in phases as the project progresses.",
-      "why": "Dharavi, one of Asia's largest slums, has been tied up in land and resettlement disputes for years, and locking in project financing is a concrete sign the redevelopment is moving forward.",
-      "bear": "The announcement does not disclose the loan's interest rate or repayment schedule, and the project has already faced delays securing land.",
-      "watch": "Progress on resettlement and construction in Dharavi's first phase.",
-      "source": "The Hans India",
-      "url": "https://www.thehansindia.com/amp/mumbai/adani-urban-developers-secures-rs-5000-crore-hudco-funding-for-dharavi-redevelopment-project-1149618"
+      "read": "Trophy deal",
+      "direction": "up",
+      "headline": "Kroenke's $4 billion Angels deal to close in January",
+      "move": "MLB commissioner Rob Manfred said the league expects Stan Kroenke's agreed purchase of the Los Angeles Angels to close just after the new year, a report said Dec. 11. Kroenke Sports & Entertainment agreed Sept. 1 to buy a controlling stake in the Angels from Arte Moreno's family at a roughly $4 billion valuation, the highest price ever paid for an MLB team. The deal still needs approval from at least 23 of the league's other 29 owners, with no vote date set.",
+      "why": "Once the deal closes, Kroenke's company will own teams in all five major North American men's leagues, a first for any owner, on top of his stake in England's Arsenal.",
+      "bear": "The sale still needs approval from 23 of MLB's 29 other owners, and no vote date has been scheduled, so the January timeline isn't guaranteed.",
+      "watch": "Whether MLB owners schedule and hold the approval vote in time for a January close.",
+      "source": "Billionaires.Africa",
+      "url": "https://www.billionaires.africa/2026/12/11/american-billionaire-stan-kroenkes-record-4-billion-angels-deal-to-close-in-january/"
     },
     {
-      "who": "Stephen Schwarzman",
-      "sector": "Finance",
+      "who": "Aliko Dangote",
+      "sector": "Industrials",
+      "via": "Dangote Group",
       "people": [
-        "Stephen Schwarzman"
-      ],
-      "type": "Insider trade",
-      "tickers": "LFTO · CRBG",
-      "read": "Steady seller",
-      "direction": "down",
-      "headline": "Schwarzman sells $366 million in two stock stakes",
-      "move": "SEC Form 4 filings show Stephen Schwarzman reported two open-market stock sales on Dec. 7: 8,945,856 shares of Liftoff Mobile at $22.325, worth about $199.7 million, and 4,850,000 shares of Corebridge Financial at $34.35, worth about $166.6 million, for roughly $366.3 million combined. He held about 74.9 million Liftoff shares and 39.4 million Corebridge shares afterward.",
-      "why": "The sales trim two large stakes without eliminating either one.",
-      "bear": "Large periodic sales like these are common for big holders managing concentration risk and do not necessarily signal a view on either company's prospects.",
-      "watch": "Whether further Form 4 filings show continued paring of either stake.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1070844/000119312526492116/0001193125-26-492116-index.htm"
-    },
-    {
-      "who": "Masayoshi Son",
-      "sector": "AI & tech",
-      "via": "Symbotic",
-      "people": [
-        "Masayoshi Son"
-      ],
-      "type": "Divestiture",
-      "tickers": "SYM",
-      "read": "Cashing in",
-      "direction": "down",
-      "headline": "SoftBank locks in $275 million from Symbotic stake",
-      "move": "A SoftBank-linked entity, Sonar Investment LLC, entered a variable prepaid forward contract on 9,877,500 Symbotic shares on Dec. 9, receiving about $274.7 million upfront, according to an amended Schedule 13D and Form 4 filed Dec. 11. The contract has a floor price near $29.93 and a cap near $43.24 per share, cash-settled in installments from November 2028 through January 2029, with SoftBank retaining the option of physical settlement. SoftBank separately reported beneficial ownership of 30.4% of Symbotic's Class A shares.",
-      "why": "The forward contract lets SoftBank raise cash now against its Symbotic stake while keeping exposure to the stock between the floor and cap prices.",
-      "bear": "Locking in a cap means SoftBank gives up any gains above about $43.24 a share if Symbotic's stock keeps climbing before the contract settles.",
-      "watch": "The forward contract's first settlement period beginning in November 2028.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1065521/000149315226056398/0001493152-26-056398-index.htm"
-    },
-    {
-      "who": "Israel Englander",
-      "sector": "Autos",
-      "via": "Blue Bird Corporation",
-      "people": [
-        "Israel Englander"
+        "Aliko Dangote"
       ],
       "type": "Investment",
-      "tickers": "BLBD",
-      "read": "Building position",
+      "tickers": "Private",
+      "read": "Big bet",
       "direction": "up",
-      "headline": "Englander's Millennium builds 5.2% stake in Blue Bird",
-      "move": "A Schedule 13G/A filed Dec. 8 shows Millennium Management, Millennium Group Management and Israel Englander reporting beneficial ownership of 1,626,750 shares of Blue Bird Corporation, the school bus maker, or 5.2% of the class. A related entity, Integrated Core Strategies, separately reported 1,287,585 shares, or 4.1%.",
-      "why": "Crossing the 5% threshold is what triggers the public disclosure, giving the first look at how large Millennium's position in the stock has grown.",
-      "bear": "Millennium is a multi-strategy fund that files and amends thousands of similar stakes; a single 13G/A does not by itself indicate a long-term thesis on Blue Bird.",
-      "watch": "Whether a future amendment shows the stake growing further or being trimmed.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1273087/000110465926135650/0001104659-26-135650-index.htm"
+      "headline": "Dangote plans $68 billion African refinery expansion by 2030",
+      "move": "Dangote Group unveiled an updated Vision 2030 plan in Lagos on Dec. 8, committing at least $68 billion across Africa by 2030, with more than two-thirds earmarked for oil refining. The plan includes doubling the existing 700,000-barrel-a-day Lagos refinery to 1.4 million barrels a day, plus new 700,000-barrel-a-day plants planned in Egypt and Kenya, which the group says would let it supply about half of Africa's fuel needs. The group is also setting aside $15 billion for a new mining and metals unit, to be led by former Rio Tinto executive Thierno Diallo.",
+      "why": "Dangote is betting that controlling fuel refining across multiple African countries, not just Nigeria, will let his group capture more of a market where US regulators expect demand to keep growing.",
+      "bear": "Egypt's presidency has not confirmed any refinery agreement, a figure, or a timetable, and Dangote and Egypt's petroleum ministry have both declined to comment on the reports.",
+      "watch": "Whether Dangote and Egyptian officials sign a formal refinery agreement.",
+      "source": "Billionaires.Africa",
+      "url": "https://www.billionaires.africa/2026/12/09/nigerian-billionaire-aliko-dangote-plans-refineries-to-supply-half-of-africas-fuel/"
+    },
+    {
+      "who": "Jeff Bezos",
+      "sector": "Aerospace",
+      "via": "Blue Origin",
+      "people": [
+        "Jeff Bezos"
+      ],
+      "type": "Expansion",
+      "tickers": "Private",
+      "read": "Ambitious",
+      "direction": "flat",
+      "headline": "Blue Origin targets more than 20 launches in 2027",
+      "move": "Blue Origin CEO Dave Limp said Dec. 8 the company is targeting more than 20 New Glenn rocket launches in 2027, a company target rather than a confirmed flight schedule, once the rocket returns to flight. Blue Origin says it is now producing one New Glenn upper stage every 22 days and one BE-4 engine every four days. The FAA currently licenses the company for up to 12 launches a year from its Florida pad, though a proposed rule change under review could raise that to 50.",
+      "why": "Hitting even a fraction of that cadence would mark a turnaround for a rocket that has flown only three times since January 2025, after a May 2026 pad explosion pushed its return to flight into 2027.",
+      "bear": "The 20-launch figure is a company goal, not a booked schedule, and New Glenn's current launch license allows fewer flights a year than Limp's target would require.",
+      "watch": "Whether the FAA approves the higher launch-rate license and whether New Glenn returns to flight as planned.",
+      "source": "Neoteo",
+      "url": "https://www.neoteo.com/en/blue-origins-new-glenn-goal-more-than-20-launches-in-2027"
     },
     {
       "who": "Charles Koch & family",
       "sector": "Industrials",
-      "via": "Compass Minerals; Ibotta",
+      "via": "Compass Minerals",
       "people": [
         "Charles Koch & family"
       ],
       "type": "Insider trade",
-      "tickers": "CMP · IBTA",
+      "tickers": "CMP",
       "read": "Steady seller",
       "direction": "down",
-      "headline": "Koch's firm sells $9.6 million more in two stocks",
-      "move": "SEC Form 4 filings show Koch, Inc. reported further open-market sales this week: about $6.6 million of Ibotta stock (113,367 shares at an average of $58.42, traded Dec. 8-9, filed Dec. 10) and about $3.0 million more of Compass Minerals stock (140,452 shares across two filings dated Dec. 9 and Dec. 11, covering trades from Dec. 7-10). Koch, Inc. had already reported separate sales of each stock earlier in the week.",
-      "why": "The filings extend a pattern of steady, incremental selling in both stocks rather than a single large exit.",
-      "bear": "Regular, programmatic sales like these often follow a pre-set trading plan and may not reflect a change in view on either company.",
-      "watch": "Whether Koch, Inc.'s next Form 4 filings show the pace of selling continuing, slowing or stopping.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526493170/0001193125-26-493170-index.htm"
+      "headline": "Koch's firm sells another $1.5 million of Compass Minerals",
+      "move": "Koch, Inc., the Koch family's holding company, sold 69,252 Compass Minerals shares for about $1.46 million on Dec. 9-10, according to a Form 4 filed Dec. 11. It was the fourth such filing this month covering small sales of Compass Minerals and Ibotta stock.",
+      "why": "Koch Inc. has been steadily trimming small stakes in Compass Minerals and Ibotta for weeks; the filings don't explain why.",
+      "bear": "The sale is small next to Koch Inc.'s remaining stake, which still topped 6.7 million Compass Minerals shares afterward.",
+      "watch": "Whether the selling continues in Koch Inc.'s next Form 4 filings.",
+      "source": "SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526494451/0001193125-26-494451-index.htm"
     }
   ],
   "consensus": null,
   "filings": [
     {
-      "filer": "Blue Origin",
-      "form": "other",
-      "change": "Closed a Series A of more than $10 billion at a $140 billion valuation",
-      "direction": "up"
-    },
-    {
-      "filer": "SoftBank Group Corp. (Sonar Investment LLC)",
-      "form": "Schedule 13D/A",
-      "change": "Entered a $274.7 million variable prepaid forward contract on Symbotic shares",
-      "direction": "down"
-    },
-    {
-      "filer": "Stephen A. Schwarzman",
-      "form": "Form 4",
-      "change": "Sold $366.3 million combined in Liftoff Mobile and Corebridge Financial stock",
-      "direction": "down"
-    },
-    {
-      "filer": "Millennium Management LLC",
-      "form": "Schedule 13G/A",
-      "change": "Crossed a 5.2% stake in Blue Bird Corporation (BLBD)",
-      "direction": "up"
-    },
-    {
       "filer": "Koch, Inc.",
       "form": "Form 4",
-      "change": "Sold $9.6 million combined in Ibotta and Compass Minerals stock this week",
+      "change": "Sold $1.46 million more of Compass Minerals stock",
       "direction": "down"
     }
   ],
   "watch": [
-    "Oracle's fiscal second-quarter results, expected around Dec. 14.",
-    "Whether the UK's CMA imposes interim measures on Meta's WhatsApp AI restrictions.",
-    "Broadcom's fiscal first-quarter 2027 report, expected around early March 2027."
+    "Oracle's fiscal second-quarter 2027 results, due after the market close today, Dec. 14.",
+    "Whether Microsoft confirms full recovery and a root cause for the Azure outage.",
+    "Dec. 16 (earliest) — SpaceX's next Starship test flight, Flight 16.",
+    "Early January — Stan Kroenke's $4 billion Angels purchase is expected to close, pending MLB owner approval."
   ],
   "quickHits": [
-    "Shopify shares rose 10.3% on Dec. 11 after JPMorgan named it one of its top small- and mid-cap internet picks for 2027."
+    "Microsoft shareholders re-elected its board and ratified Deloitte & Touche as auditor at the company's Dec. 8 annual meeting.",
+    "Thomas Peterffy told the Goldman Sachs Financial Services Conference on Dec. 8 that executing cybercriminals is the only solution he can think of that would be 'really very effective.'"
   ],
   "memo": [
-    "A single funding round, even a big one like Blue Origin's, doesn't prove a capital-intensive business works; keep watching whether the money shows up in results, not just valuation.",
-    "Steady, scheduled insider sales (Koch, Schwarzman) are usually portfolio management, not a verdict on the company; a sudden, unscheduled sale is the one worth a second look.",
-    "Regulators moving on one company's platform rules, as the UK did with Meta and WhatsApp, often signal where rules for the rest of an industry are headed next."
+    "A single congressional testimony can move markets fast: Dell fell 8.8% within a day of Nvidia's new ownership-model testimony, before any pricing or scope details were public.",
+    "Cloud concentration risk isn't theoretical. One storage fault at Microsoft grounded hundreds of flights and knocked out apps used by millions; know which of your own tools depend on a single cloud provider.",
+    "Steady, scheduled insider sales (Koch) are usually portfolio management, not a verdict on a company; a sudden, unscheduled sale is the one worth a second look."
   ],
   "movers": [
     {
-      "ticker": "SHOP",
+      "ticker": "DELL",
       "date": "2026-12-11",
-      "changePct": 10.3146,
-      "why": "Shopify rose 10.3% after JPMorgan named it one of its top small- and mid-cap internet picks for 2027.",
-      "sourceName": "TIKR",
-      "sourceUrl": "https://www.tikr.com/blog/shopify-soars-10-on-jpmorgans-top-2027-pick-as-metas-muse-tops-eu-app-charts"
-    },
-    {
-      "ticker": "AVGO",
-      "date": "2026-12-11",
-      "changePct": 8.7213,
-      "why": "Broadcom rose 8.7% after raising its fiscal 2027 AI chip revenue forecast to $125 billion on strong Q4 earnings.",
-      "sourceName": "Journal Arta",
-      "sourceUrl": "https://journalarta.com/en/2026/12/11/broadcom-rises-after-earnings-beat-as-ai-chip-sales-drive-outlook/"
-    },
-    {
-      "ticker": "CVE",
-      "date": "2026-12-11",
-      "changePct": -6.6667,
-      "why": "Cenovus fell 6.7% as crude oil dropped on signs of easing tension between the US and Iran.",
-      "sourceName": "Aktiencheck",
-      "sourceUrl": "https://aktiencheck.de/artikel/cenovus-aktie-sptsx-60-verlierer-des-tages-2026-12-11"
+      "changePct": -8.8457,
+      "why": "Dell fell 8.8% after reports that Nvidia may keep ownership of AI systems instead of selling chips outright, raising doubts for server makers.",
+      "sourceName": "CoinOtag",
+      "sourceUrl": "https://en.coinotag.com/dell-sinks-8-85-nvidia-ai-system-ownership-shift"
     }
   ],
   "ledger": null
