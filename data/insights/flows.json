@@ -1,26 +1,13 @@
 {
-  "generated": "2026-12-13",
+  "generated": "2026-12-15",
   "inputs": {
-    "filingsGenerated": "2026-12-14T01:13:21.064Z",
-    "pricesGenerated": "2026-12-14T01:17:27.278Z",
+    "filingsGenerated": "2026-12-15T06:55:03.973Z",
+    "pricesGenerated": "2026-12-15T06:58:48.931Z",
     "peopleAsOf": "2026-09-24T21:15-04:00",
-    "editions": 67
+    "editions": 68
   },
-  "note": "Estimated; partial. Dollar values are shares × reported price on Form 4 filings for the tracked people (only the newest 59 of 80 Form 4s in the last 90 days are read in detail). Buys are open-market purchases (code P) and sales are open-market sales (code S). Grants, gifts, option exercises, tax withholding and other codes are counted separately as \"other\". Amendments (4/A) are skipped and identical lines filed by more than one tracked person are counted once in the totals. Weeks use the Form 4 period of report.",
+  "note": "Estimated; partial. Dollar values are shares × reported price on Form 4 filings for the tracked people (only the newest 60 of 80 Form 4s in the last 90 days are read in detail). Buys are open-market purchases (code P) and sales are open-market sales (code S). Grants, gifts, option exercises, tax withholding and other codes are counted separately as \"other\". Amendments (4/A) are skipped and identical lines filed by more than one tracked person are counted once in the totals. Weeks use the Form 4 period of report.",
   "weeks": [
-    {
-      "week": "2026-W39",
-      "start": "2026-09-21",
-      "end": "2026-09-27",
-      "buy": 0,
-      "sell": 0,
-      "net": 0,
-      "other": 0,
-      "buyCount": 0,
-      "sellCount": 0,
-      "otherCount": 0,
-      "unpriced": 0
-    },
     {
       "week": "2026-W40",
       "start": "2026-09-28",
@@ -156,24 +143,37 @@
       "start": "2026-12-07",
       "end": "2026-12-13",
       "buy": 0,
-      "sell": 375922510,
-      "net": -375922510,
+      "sell": 387924270,
+      "net": -387924270,
       "other": 0,
       "buyCount": 0,
-      "sellCount": 5,
+      "sellCount": 6,
+      "otherCount": 0,
+      "unpriced": 0
+    },
+    {
+      "week": "2026-W51",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "buy": 0,
+      "sell": 0,
+      "net": 0,
+      "other": 0,
+      "buyCount": 0,
+      "sellCount": 0,
       "otherCount": 0,
       "unpriced": 0
     }
   ],
   "last7": {
-    "from": "2026-12-07",
-    "to": "2026-12-13",
+    "from": "2026-12-09",
+    "to": "2026-12-15",
     "buy": 0,
-    "sell": 375922510,
-    "net": -375922510,
+    "sell": 13462659,
+    "net": -13462659,
     "other": 0,
     "buyCount": 0,
-    "sellCount": 5,
+    "sellCount": 2,
     "otherCount": 0,
     "unpriced": 0
   },
@@ -192,11 +192,11 @@
     {
       "sector": "Media",
       "buy": 0,
-      "sell": 404496682,
-      "net": -404496682,
+      "sell": 416498442,
+      "net": -416498442,
       "other": 0,
       "buyCount": 0,
-      "sellCount": 10,
+      "sellCount": 11,
       "otherCount": 2,
       "unpriced": 0
     },
@@ -301,9 +301,17 @@
       "name": "Carlos Slim Helu & family",
       "slug": "carlos-slim-helu-family",
       "sector": "Media",
-      "value": 53189789,
-      "count": 1,
+      "value": 65191549,
+      "count": 2,
       "filings": [
+        {
+          "date": "2026-12-10",
+          "filed": "2026-12-14",
+          "form": "4",
+          "issuer": "TALOS ENERGY INC.",
+          "ticker": "TALO",
+          "url": "https://www.sec.gov/Archives/edgar/data/1273693/000114036126048025/xslF345X06/form4.xml"
+        },
         {
           "date": "2026-12-01",
           "filed": "2026-12-03",
@@ -508,7 +516,7 @@
   ],
   "coverage": {
     "form4Filings": 80,
-    "form4Parsed": 59,
+    "form4Parsed": 60,
     "windowDays": 90
   }
 }
