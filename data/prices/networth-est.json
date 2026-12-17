@@ -1,799 +1,887 @@
 {
-  "generated": "2026-12-16T19:38:17.152Z",
+  "generated": "2026-12-17T16:00:56.330Z",
   "method": "Estimated from disclosed share counts × today's price change in US-listed holdings. Not a full net worth. Covers only disclosed share counts in US-listed holdings; may undercount. Shown only when these holdings are a large part of the person's wealth. For people whose holdings are shared and not split in filings (config/wealth-overrides.json, e.g. the Walton family's Walmart stake), the estimate is the published net worth × that stock's daily % change.",
   "minCoverage": 0.25,
   "people": {
     "andreas-von-bechtolsheim-family": {
-      "estDailyChange": 2564008549,
+      "estDailyChange": 1538405130,
       "partial": true,
       "holdings": [
         {
           "ticker": "ANET",
           "shares": 183799896,
-          "change": 13.95,
-          "estChange": 2564008549,
+          "change": 8.37,
+          "estChange": 1538405130,
           "shareText": "183,799,896 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1596532/000119312526158942/d66465ddef14a.htm"
         }
       ],
-      "coveredValue": 37574212739,
-      "coverage": 0.91
+      "coveredValue": 39053801902,
+      "coverage": 0.946
     },
     "bill-gates": {
-      "estDailyChange": 219974779,
+      "estDailyChange": 132446800,
       "partial": true,
       "holdings": [
         {
           "ticker": "RSG",
           "shares": 116166330,
-          "change": 2.1,
-          "estChange": 243949293,
+          "change": -0.38,
+          "estChange": -44143205,
           "shareText": "116,166,330 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1052192/000110465926106327/primary_doc.xml"
         },
         {
           "ticker": "AN",
           "shares": 7062629,
-          "change": -1.92,
-          "estChange": -13560248,
+          "change": 2.08,
+          "estChange": 14690268,
           "shareText": "7,062,629 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1052192/000110465926055650/primary_doc.xml"
         },
         {
+          "ticker": "FMX",
+          "shares": 27887350,
+          "change": -0.65,
+          "estChange": -18126777,
+          "shareText": "27,887,350 ADSs",
+          "source": "https://www.sec.gov/Archives/edgar/data/1052192/000110465926039230/primary_doc.xml"
+        },
+        {
           "ticker": "BRK.B",
           "shares": 14689844,
-          "change": 1.67,
-          "estChange": 24532039,
+          "change": 0.73,
+          "estChange": 10723586,
           "shareText": "14,689,844 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097175/infotable.xml"
         },
         {
           "ticker": "CAT",
           "shares": 6353614,
-          "change": 12.87,
-          "estChange": 81771012,
+          "change": 20.36,
+          "estChange": 129359581,
           "shareText": "6,353,614 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097175/infotable.xml"
         },
         {
           "ticker": "CNI",
           "shares": 51826786,
-          "change": -1.84,
-          "estChange": -95361286,
+          "change": 0.51,
+          "estChange": 26431661,
           "shareText": "51,826,786 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097175/infotable.xml"
         },
         {
           "ticker": "WM",
           "shares": 26720744,
-          "change": -0.57,
-          "estChange": -15230824,
+          "change": 0.16,
+          "estChange": 4275319,
           "shareText": "26,720,744 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097175/infotable.xml"
         },
         {
           "ticker": "DE",
           "shares": 3557378,
-          "change": -1.7,
-          "estChange": -6047543,
+          "change": 2.36,
+          "estChange": 8395412,
           "shareText": "3,557,378 shares",
+          "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097175/infotable.xml"
+        },
+        {
+          "ticker": "ECL",
+          "shares": 5218044,
+          "change": 0.15,
+          "estChange": 782707,
+          "shareText": "5,218,044 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097175/infotable.xml"
         },
         {
           "ticker": "MXF",
           "shares": 647198,
-          "change": -0.12,
-          "estChange": -77664,
+          "change": 0.09,
+          "estChange": 58248,
           "shareText": "647,198 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097179/xslSCHEDULE_13G_X02/primary_doc.xml"
         }
       ],
-      "coveredValue": 55559867107,
-      "coverage": 0.486
+      "coveredValue": 60456856269,
+      "coverage": 0.529
     },
     "carlos-slim-helu-family": {
-      "estDailyChange": 15044886,
+      "estDailyChange": 55418258,
       "partial": true,
       "holdings": [
         {
           "ticker": "TALO",
           "shares": 39079036,
-          "change": 0.07,
-          "estChange": 2735533,
+          "change": 0.43,
+          "estChange": 16803985,
           "shareText": "39,079,036 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1080910/000114036126037026/xslSCHEDULE_13D_X02/primary_doc.xml"
         },
         {
           "ticker": "PBF",
           "shares": 16862128,
-          "change": 0.73,
-          "estChange": 12309353,
+          "change": 2.29,
+          "estChange": 38614273,
           "shareText": "16,862,128 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1080910/000114036126030249/xslSCHEDULE_13G_X02/primary_doc.xml"
         }
       ],
-      "coveredValue": 1424599198,
-      "coverage": 0.012
+      "coveredValue": 1485306242,
+      "coverage": 0.013
     },
     "changpeng-zhao": {
-      "estDailyChange": 1462462,
+      "estDailyChange": 1364964,
       "partial": true,
       "holdings": [
         {
           "ticker": "BNC",
           "shares": 9749745,
-          "change": 0.15,
-          "estChange": 1462462,
+          "change": 0.14,
+          "estChange": 1364964,
           "shareText": "9,749,745 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/2098271/000092189526002598/xslSCHEDULE_13D_X02/primary_doc.xml"
         }
       ],
-      "coveredValue": 23301891,
+      "coveredValue": 25349337,
       "coverage": 0
     },
     "charles-koch-family": {
-      "estDailyChange": 5054198,
+      "estDailyChange": 23387227,
       "partial": true,
       "holdings": [
         {
           "ticker": "MRVL",
           "shares": 1000000,
-          "change": 9.07,
-          "estChange": 9070000,
+          "change": 12.42,
+          "estChange": 12420000,
           "shareText": "1,000,000 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/2027344/000202734426000005/13F2026Q2KOCH.xml"
         },
         {
           "ticker": "CMP",
           "shares": 7034609,
-          "change": -0.2,
-          "estChange": -1406922,
+          "change": 0.58,
+          "estChange": 4080073,
           "shareText": "7,034,609 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/2027344/000202734426000005/13F2026Q2KOCH.xml"
         },
         {
           "ticker": "IBTA",
           "shares": 4389129,
-          "change": -0.38,
-          "estChange": -1667869,
+          "change": 1.5,
+          "estChange": 6583694,
           "shareText": "4,389,129 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/2027344/000202734426000005/13F2026Q2KOCH.xml"
         },
         {
           "ticker": "KBDC",
           "shares": 10485004,
-          "change": -0.13,
-          "estChange": -1363051,
+          "change": -0.01,
+          "estChange": -104850,
           "shareText": "10,485,004 shares",
+          "source": "https://www.sec.gov/Archives/edgar/data/2027344/000202734426000005/13F2026Q2KOCH.xml"
+        },
+        {
+          "ticker": "GETY",
+          "shares": 115259246,
+          "change": -0.0005,
+          "estChange": -57630,
+          "shareText": "115,259,246 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/2027344/000202734426000005/13F2026Q2KOCH.xml"
         },
         {
           "ticker": "SLI",
           "shares": 13480083,
-          "change": -0.0248,
-          "estChange": -334306,
+          "change": 0.0009,
+          "estChange": 12132,
           "shareText": "13,480,083 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/2027344/000202734426000005/13F2026Q2KOCH.xml"
         },
         {
           "ticker": "CMTG",
           "shares": 15126917,
-          "change": 0.05,
-          "estChange": 756346,
+          "change": 0.03,
+          "estChange": 453808,
           "shareText": "15,126,917 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/2027344/000202734426000005/13F2026Q2KOCH.xml"
         }
       ],
-      "coveredValue": 687254756,
+      "coveredValue": 717621333,
       "coverage": 0.009
     },
     "eduardo-saverin": {
-      "estDailyChange": -1625868,
+      "estDailyChange": 8572761,
       "partial": true,
       "holdings": [
         {
           "ticker": "CARL",
           "shares": 7390311,
-          "change": -0.22,
-          "estChange": -1625868,
+          "change": 1.16,
+          "estChange": 8572761,
           "shareText": "7,390,311 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1997306/000119312525282898/primary_doc.xml"
         }
       ],
-      "coveredValue": 187566093,
-      "coverage": 0.004
+      "coveredValue": 195473726,
+      "coverage": 0.005
     },
     "elon-musk": {
-      "estDailyChange": -7228988409,
+      "estDailyChange": 24433463732,
       "partial": true,
       "holdings": [
         {
           "ticker": "TSLA",
           "shares": 699580882,
-          "change": 0.86,
-          "estChange": 601639559,
+          "change": 11.53,
+          "estChange": 8066167569,
           "shareText": "699,580,882 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926075203/0001104659-26-075203-index.htm"
         },
         {
           "ticker": "SPCX",
           "shares": 6418547515,
-          "change": -1.22,
-          "estChange": -7830627968,
+          "change": 2.55,
+          "estChange": 16367296163,
           "shareText": "6,418,547,515 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926095936/0001104659-26-095936-index.htm"
         }
       ],
-      "coveredValue": 1206911755575,
-      "coverage": 1.301
+      "coveredValue": 1223647468876,
+      "coverage": 1.319
+    },
+    "eric-schmidt": {
+      "estDailyChange": 557882115,
+      "partial": true,
+      "holdings": [
+        {
+          "ticker": "GOOGL",
+          "shares": 48808584,
+          "change": 11.43,
+          "estChange": 557882115,
+          "shareText": "48,808,584 shares",
+          "source": "https://www.sec.gov/Archives/edgar/data/1242463/000095017025109161/primary_doc.xml"
+        }
+      ],
+      "coveredValue": 13540965459,
+      "coverage": 0.355
     },
     "eyal-ofer": {
-      "estDailyChange": -72972,
+      "estDailyChange": -92718,
       "partial": true,
       "holdings": [
         {
           "ticker": "RCL",
           "shares": 42925,
-          "change": -1.7,
-          "estChange": -72972,
+          "change": -2.16,
+          "estChange": -92718,
           "shareText": "42,925 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000017/rcl-20260417.htm"
         }
       ],
-      "coveredValue": 13211027,
+      "coveredValue": 13049629,
       "coverage": 0
     },
     "german-larrea-mota-velasco-family": {
-      "estDailyChange": 494010,
+      "estDailyChange": 1789773,
       "partial": true,
       "holdings": [
         {
           "ticker": "SCCO",
           "shares": 404926,
-          "change": 1.22,
-          "estChange": 494010,
+          "change": 4.42,
+          "estChange": 1789773,
           "shareText": "404,926 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1223260/000122326026000009/form4-07282026_070758.xml"
         }
       ],
-      "coveredValue": 54349168,
+      "coveredValue": 56009364,
       "coverage": 0.001
     },
     "giancarlo-devasini": {
-      "estDailyChange": 26956700,
+      "estDailyChange": 77397478,
       "partial": true,
       "holdings": [
         {
           "ticker": "RUM",
           "shares": 141877369,
-          "change": 0.19,
-          "estChange": 26956700,
+          "change": 0.53,
+          "estChange": 75195006,
           "shareText": "141,877,369 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/2050373/000110465926105551/xslF345X06/tm2624697-1_4seq1.xml"
+        },
+        {
+          "ticker": "GOLD",
+          "shares": 3670787,
+          "change": 0.6,
+          "estChange": 2202472,
+          "shareText": "3,670,787 shares",
+          "source": "https://www.sec.gov/Archives/edgar/data/2050373/000119312526385264/xslF345X06/ownership.xml"
         }
       ],
-      "coveredValue": 607235139,
-      "coverage": 0.007
+      "coveredValue": 824366645,
+      "coverage": 0.009
     },
     "gina-rinehart": {
-      "estDailyChange": -3887368,
+      "estDailyChange": 37430808,
       "partial": true,
       "holdings": [
         {
           "ticker": "MP",
           "shares": 14861212,
-          "change": -0.59,
-          "estChange": -8768115,
+          "change": 0.89,
+          "estChange": 13226479,
           "shareText": "14,861,212 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/2017993/000121390026089481/infotable.xml"
         },
         {
           "ticker": "TECK",
           "shares": 10298293,
-          "change": 0.15,
-          "estChange": 1544744,
+          "change": 1.07,
+          "estChange": 11019174,
           "shareText": "10,298,293 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/2017993/000121390026089481/infotable.xml"
         },
         {
           "ticker": "HBM",
           "shares": 15885729,
-          "change": 0.21,
-          "estChange": 3336003,
+          "change": 0.83,
+          "estChange": 13185155,
           "shareText": "15,885,729 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/2017993/000121390026089481/infotable.xml"
         }
       ],
-      "coveredValue": 1289237142,
-      "coverage": 0.051
+      "coveredValue": 1325142326,
+      "coverage": 0.053
     },
     "henry-samueli": {
-      "estDailyChange": 1009602914,
+      "estDailyChange": 1583707622,
       "partial": true,
       "holdings": [
         {
           "ticker": "AVGO",
           "shares": 85559569,
-          "change": 11.8,
-          "estChange": 1009602914,
+          "change": 18.51,
+          "estChange": 1583707622,
           "shareText": "85,559,569 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm"
         }
       ],
-      "coveredValue": 30951174086,
-      "coverage": 0.932
+      "coveredValue": 32443332969,
+      "coverage": 0.977
     },
     "idan-ofer": {
-      "estDailyChange": 14623906,
+      "estDailyChange": 35747326,
       "partial": true,
       "holdings": [
         {
           "ticker": "KEN",
           "shares": 32497569,
-          "change": 0.45,
-          "estChange": 14623906,
+          "change": 1.1,
+          "estChange": 35747326,
           "shareText": "32,497,569 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1611005/000117891326001842/zk2634883.htm"
         }
       ],
-      "coveredValue": 2131190575,
-      "coverage": 0.067
+      "coveredValue": 2161413314,
+      "coverage": 0.068
     },
     "jeff-bezos": {
-      "estDailyChange": -788860702,
+      "estDailyChange": 8126215668,
       "partial": true,
       "holdings": [
         {
           "ticker": "AMZN",
           "shares": 950434581,
-          "change": -0.83,
-          "estChange": -788860702,
+          "change": 8.55,
+          "estChange": 8126215668,
           "shareText": "950,434,581 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm"
         }
       ],
-      "coveredValue": 237646662633,
-      "coverage": 0.644
+      "coveredValue": 246010486946,
+      "coverage": 0.666
     },
     "jensen-huang": {
-      "estDailyChange": 227126158,
+      "estDailyChange": 760592226,
       "partial": true,
       "holdings": [
         {
           "ticker": "NVDA",
           "shares": 70100666,
-          "change": 3.24,
-          "estChange": 227126158,
+          "change": 10.85,
+          "estChange": 760592226,
           "shareText": "70,100,666 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1197649/000119764926000012/wk-form4_1789765856.xml"
         }
       ],
-      "coveredValue": 8584527558,
-      "coverage": 0.044
+      "coveredValue": 9402602331,
+      "coverage": 0.048
     },
     "lakshmi-mittal": {
-      "estDailyChange": -57825936,
+      "estDailyChange": 156470179,
       "partial": true,
       "holdings": [
         {
           "ticker": "MT",
           "shares": 340152563,
-          "change": -0.17,
-          "estChange": -57825936,
+          "change": 0.46,
+          "estChange": 156470179,
           "shareText": "340,152,563 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1243429/000199937126006457/xslSCHEDULE_13D_X02/primary_doc.xml"
         }
       ],
-      "coveredValue": 19256036591,
-      "coverage": 0.58
+      "coveredValue": 19412506770,
+      "coverage": 0.585
     },
     "larry-ellison": {
-      "estDailyChange": 2513501530,
+      "estDailyChange": 7217669530,
       "partial": true,
       "holdings": [
         {
           "ticker": "ORCL",
           "shares": 1152982353,
-          "change": 2.18,
-          "estChange": 2513501530,
+          "change": 6.26,
+          "estChange": 7217669530,
           "shareText": "1,152,982,353 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/901999/000119312524030128/d751202dsc13ga.htm"
         }
       ],
-      "coveredValue": 127404550007,
-      "coverage": 0.692
+      "coveredValue": 136835945654,
+      "coverage": 0.744
     },
     "len-blavatnik": {
-      "estDailyChange": 127864158,
+      "estDailyChange": 226947271,
       "partial": true,
       "holdings": [
         {
           "ticker": "WMG",
           "shares": 374517252,
-          "change": 0.27,
-          "estChange": 101119658,
+          "change": -0.15,
+          "estChange": -56177588,
           "shareText": "374,517,252 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1319161/000114036126001664/ny20057694x1_def14a.htm"
         },
         {
           "ticker": "LYB",
           "shares": 64435504,
-          "change": -1.5,
-          "estChange": -96653256,
+          "change": 1.38,
+          "estChange": 88920996,
           "shareText": "64,435,504 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1489393/000130817926000250/lyb014791-def14a.htm"
         },
         {
           "ticker": "DOCN",
           "shares": 18653451,
-          "change": 3.22,
-          "estChange": 60064112,
+          "change": 5.02,
+          "estChange": 93640324,
           "shareText": "18,653,451 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1508226/000119312526337970/primary_doc.xml"
         },
         {
           "ticker": "CHYM",
           "shares": 19601430,
-          "change": 0.19,
-          "estChange": 3724272,
+          "change": 0.65,
+          "estChange": 12740930,
           "shareText": "19,601,430 Class A shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1508226/000095017025102972/primary_doc.xml"
         },
         {
           "ticker": "CEG",
           "shares": 6276132,
-          "change": 9.22,
-          "estChange": 57865937,
+          "change": 13.3,
+          "estChange": 83472556,
           "shareText": "6,276,132 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1868275/000110465926001893/tm2531947-1_s3asr.htm"
         },
         {
           "ticker": "COAG",
           "shares": 4876344,
-          "change": 0.375,
-          "estChange": 1828629,
+          "change": 0.45,
+          "estChange": 2194355,
           "shareText": "4,876,344 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526216973/primary_doc.xml"
         },
         {
           "ticker": "TYGO",
           "shares": 3220645,
-          "change": 0.0201,
-          "estChange": 64735,
+          "change": 0.0417,
+          "estChange": 134301,
           "shareText": "3,220,645 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1051856/000119312526245631/primary_doc.xml"
         },
         {
           "ticker": "OPEN",
           "shares": 17638714,
-          "change": -0.0085,
-          "estChange": -149929,
+          "change": 0.1146,
+          "estChange": 2021397,
           "shareText": "17,638,714 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1508226/000119312525213929/primary_doc.xml"
         }
       ],
-      "coveredValue": 19280856455,
-      "coverage": 0.559
+      "coveredValue": 19474735334,
+      "coverage": 0.564
     },
     "li-ka-shing": {
-      "estDailyChange": 38187304,
+      "estDailyChange": 106579437,
       "partial": true,
       "holdings": [
         {
           "ticker": "CVE",
           "shares": 231194699,
-          "change": 0.16,
-          "estChange": 36991152,
+          "change": 0.45,
+          "estChange": 104037615,
           "shareText": "231,194,699 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1686621/000134100423000156/sc13da1.htm"
         },
         {
           "ticker": "NXE",
           "shares": 14951897,
-          "change": 0.08,
-          "estChange": 1196152,
+          "change": 0.17,
+          "estChange": 2541822,
           "shareText": "14,951,897 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1686621/000149315224002511/formsc13da.htm"
         }
       ],
-      "coveredValue": 5852243853,
-      "coverage": 0.12
+      "coveredValue": 5930332331,
+      "coverage": 0.121
+    },
+    "lyndal-stephens-greth-family": {
+      "estDailyChange": 256580336,
+      "partial": true,
+      "holdings": [
+        {
+          "ticker": "FANG",
+          "shares": 64957047,
+          "change": 3.95,
+          "estChange": 256580336,
+          "shareText": "64,957,047 shares",
+          "source": "https://www.sec.gov/Archives/edgar/data/1539838/000114036126037012/primary_doc.xml"
+        }
+      ],
+      "coveredValue": 10817946607,
+      "coverage": 0.37
     },
     "ma-huateng": {
-      "estDailyChange": -248237,
+      "estDailyChange": 31898401,
       "partial": true,
       "holdings": [
         {
           "ticker": "RDDT",
           "shares": 12411829,
-          "change": -0.02,
-          "estChange": -248237,
+          "change": 2.57,
+          "estChange": 31898401,
           "shareText": "12,411,829 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1293451/000114036125003623/primary_doc.xml"
         }
       ],
-      "coveredValue": 1192032057,
-      "coverage": 0.025
+      "coveredValue": 1246271750,
+      "coverage": 0.026
     },
     "mark-zuckerberg": {
-      "estDailyChange": 6788624203,
+      "estDailyChange": 7274014252,
       "partial": true,
       "holdings": [
         {
           "ticker": "META",
           "shares": 341823978,
-          "change": 19.86,
-          "estChange": 6788624203,
+          "change": 21.28,
+          "estChange": 7274014252,
           "shareText": "341,823,978 Class B shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm"
         }
       ],
-      "coveredValue": 231613091013,
-      "coverage": 0.869
+      "coveredValue": 238999907178,
+      "coverage": 0.897
     },
     "masayoshi-son": {
-      "estDailyChange": 205299561,
+      "estDailyChange": 399816167,
       "partial": true,
       "holdings": [
         {
           "ticker": "INTC",
           "shares": 86956522,
-          "change": 2.39,
-          "estChange": 207826088,
+          "change": 3.61,
+          "estChange": 313913044,
           "shareText": "86,956,522 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1065521/000106299326004387/form13fInfoTable.xml"
         },
         {
           "ticker": "TMUS",
           "shares": 10000000,
-          "change": -1.56,
-          "estChange": -15600000,
+          "change": 2.12,
+          "estChange": 21200000,
           "shareText": "10,000,000 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1065521/000106299326004387/form13fInfoTable.xml"
         },
         {
           "ticker": "KLAR",
           "shares": 15400224,
-          "change": 0.05,
-          "estChange": 770011,
+          "change": 0.28,
+          "estChange": 4312063,
           "shareText": "15,400,224 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1065521/000106299326004387/form13fInfoTable.xml"
         },
         {
           "ticker": "WBTN",
           "shares": 31432480,
-          "change": -0.26,
-          "estChange": -8172445,
+          "change": 0.22,
+          "estChange": 6915146,
           "shareText": "31,432,480 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1065521/000106299326004387/form13fInfoTable.xml"
         },
         {
           "ticker": "INTR",
           "shares": 60506636,
-          "change": -0.07,
-          "estChange": -4235465,
+          "change": 0.23,
+          "estChange": 13916526,
           "shareText": "60,506,636 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1065521/000106299326004387/form13fInfoTable.xml"
         },
         {
           "ticker": "TEM",
           "shares": 5405406,
-          "change": 3.01,
-          "estChange": 16270272,
+          "change": 5.39,
+          "estChange": 29135138,
           "shareText": "5,405,406 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1065521/000106299326004387/form13fInfoTable.xml"
         },
         {
           "ticker": "TSM",
           "shares": 565000,
-          "change": 14.94,
-          "estChange": 8441100,
+          "change": 18.45,
+          "estChange": 10424250,
           "shareText": "565,000 ADS",
           "source": "https://www.sec.gov/Archives/edgar/data/1065521/000106299326004387/form13fInfoTable.xml"
         }
       ],
-      "coveredValue": 7434996357,
-      "coverage": 0.102
+      "coveredValue": 7834059414,
+      "coverage": 0.108
     },
     "melinda-french-gates": {
-      "estDailyChange": -35100023,
+      "estDailyChange": 14076150,
       "partial": true,
       "holdings": [
         {
           "ticker": "AN",
           "shares": 2808674,
-          "change": -1.92,
-          "estChange": -5392654,
+          "change": 2.08,
+          "estChange": 5842042,
           "shareText": "2,808,674 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1226523/000095014224002532/xslSCHEDULE_13G_X01/primary_doc.xml"
         },
         {
           "ticker": "CNI",
           "shares": 16145309,
-          "change": -1.84,
-          "estChange": -29707369,
+          "change": 0.51,
+          "estChange": 8234108,
           "shareText": "16,145,309 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1226523/000095014224002531/xslSCHEDULE_13G_X01/primary_doc.xml"
         }
       ],
-      "coveredValue": 2366532089,
+      "coveredValue": 2371103526,
       "coverage": 0.069
     },
     "michael-dell": {
-      "estDailyChange": 6211474229,
+      "estDailyChange": 7013811790,
       "partial": true,
       "holdings": [
         {
           "ticker": "DELL",
           "shares": 265674689,
-          "change": 23.38,
-          "estChange": 6211474229,
+          "change": 26.4,
+          "estChange": 7013811790,
           "shareText": "265,674,689 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/908724/000112329226000125/0001123292-26-000125-index.htm"
         }
       ],
-      "coveredValue": 85462233958,
-      "coverage": 0.322
+      "coveredValue": 92747033930,
+      "coverage": 0.349
     },
     "peter-thiel": {
-      "estDailyChange": 8899911,
+      "estDailyChange": 14579854,
       "partial": true,
       "holdings": [
         {
           "ticker": "PLTR",
           "shares": 1999980,
-          "change": 4.45,
-          "estChange": 8899911,
+          "change": 7.29,
+          "estChange": 14579854,
           "shareText": "1,999,980 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1211060/000121106026000007/form4-03042026_090310.xml"
         }
       ],
-      "coveredValue": 364816352,
+      "coveredValue": 380496195,
       "coverage": 0.01
     },
+    "sergey-brin": {
+      "estDailyChange": 8207881743,
+      "partial": true,
+      "holdings": [
+        {
+          "ticker": "GOOGL",
+          "shares": 358939978,
+          "change": 11.43,
+          "estChange": 4102683949,
+          "shareText": "358,939,978 Class B shares",
+          "source": "https://www.stocktitan.net/sec-filings/GOOG/schedule-13g-a-alphabet-inc-amended-passive-investment-disclosure-04bcd9a665cb.html"
+        },
+        {
+          "ticker": "GOOG",
+          "shares": 359159912,
+          "change": 11.43,
+          "estChange": 4105197794,
+          "shareText": "359,159,912 Class C shares",
+          "source": "https://www.sec.gov/Archives/edgar/data/1295032/000119312526345383/ownership.xml"
+        }
+      ],
+      "coveredValue": 197771446438,
+      "coverage": 0.765
+    },
     "stephen-schwarzman": {
-      "estDailyChange": 11682371,
+      "estDailyChange": 10497425,
       "partial": true,
       "holdings": [
         {
           "ticker": "PJT",
           "shares": 1176706,
-          "change": -0.17,
-          "estChange": -200040,
+          "change": 1.39,
+          "estChange": 1635621,
           "shareText": "1,176,706 Class A shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1626115/000162828026028424/pjt-20260429.htm"
         },
         {
           "ticker": "CRBG",
           "shares": 14500000,
-          "change": 0.82,
-          "estChange": 11890000,
+          "change": 0.61,
+          "estChange": 8845000,
           "shareText": "14,500,000 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1070844/000119312526347014/xslF345X06/ownership.xml"
         },
         {
           "ticker": "BAER",
           "shares": 2710374,
-          "change": -0.0028,
-          "estChange": -7589,
+          "change": 0.0062,
+          "estChange": 16804,
           "shareText": "2,710,374 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1070844/000119312526349583/xslF345X06/ownership.xml"
         }
       ],
-      "coveredValue": 601919135,
-      "coverage": 0.014
+      "coveredValue": 609220758,
+      "coverage": 0.015
     },
     "steve-ballmer": {
-      "estDailyChange": -9283571,
+      "estDailyChange": 5802232,
       "partial": true,
       "holdings": [
         {
           "ticker": "STGW",
           "shares": 116044633,
-          "change": -0.08,
-          "estChange": -9283571,
+          "change": 0.05,
+          "estChange": 5802232,
           "shareText": "116,044,633 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/902015/000095017025058891/primary_doc.xml"
         }
       ],
-      "coveredValue": 1206864183,
+      "coveredValue": 1208024630,
       "coverage": 0.008
     },
     "thomas-peterffy": {
-      "estDailyChange": -7835420,
+      "estDailyChange": 5069977,
       "partial": true,
       "holdings": [
         {
           "ticker": "NMAX",
           "shares": 23045352,
-          "change": -0.34,
-          "estChange": -7835420,
+          "change": 0.22,
+          "estChange": 5069977,
           "shareText": "23,045,352 shares",
           "source": "https://www.sec.gov/Archives/edgar/data/1391405/000089706925000721/xslSCHEDULE_13G_X01/primary_doc.xml"
         }
       ],
-      "coveredValue": 141959368,
+      "coveredValue": 149103427,
       "coverage": 0.001
     },
     "warren-buffett": {
-      "estDailyChange": 976293123,
+      "estDailyChange": 218603655,
       "partial": true,
       "holdings": [
         {
           "ticker": "BRK.A",
           "shares": 188290,
-          "change": 5185.04,
-          "estChange": 976291182,
+          "change": 1160.99,
+          "estChange": 218602807,
           "shareText": "188,290 Class A",
           "source": "https://www.sec.gov/Archives/edgar/data/315090/000119312526304838/primary_doc.xml"
         },
         {
           "ticker": "BRK.B",
           "shares": 1162,
-          "change": 1.67,
-          "estChange": 1941,
+          "change": 0.73,
+          "estChange": 848,
           "shareText": "1,162 Class B shares",
           "source": "https://www.sec.gov/Archives/edgar/data/315090/000119312526304838/primary_doc.xml"
         }
       ],
-      "coveredValue": 157201150161,
-      "coverage": 1.093
+      "coveredValue": 158006272249,
+      "coverage": 1.099
     },
     "alice-walton": {
-      "estDailyChange": -295669800,
+      "estDailyChange": -546153000,
       "partial": true,
       "method": "worth",
       "holdings": [
         {
           "ticker": "WMT",
           "basis": "worth",
-          "change": -0.3,
-          "changePct": -0.2493,
-          "estChange": -295669800,
+          "change": -0.55,
+          "changePct": -0.4605,
+          "estChange": -546153000,
           "shareText": "net worth × Walmart price move",
           "source": "https://www.sec.gov/Archives/edgar/data/1535243/000114036126007628/xslSCHEDULE_13D_X01/primary_doc.xml",
-          "refClose": 120.06,
-          "refDate": "2026-12-16"
+          "refClose": 118.88,
+          "refDate": "2026-12-17"
         }
       ],
       "coveredValue": 118600000000,
       "coverage": 1
     },
     "jim-walton-family": {
-      "estDailyChange": -321098400,
+      "estDailyChange": -593124000,
       "partial": true,
       "method": "worth",
       "holdings": [
         {
           "ticker": "WMT",
           "basis": "worth",
-          "change": -0.3,
-          "changePct": -0.2493,
-          "estChange": -321098400,
+          "change": -0.55,
+          "changePct": -0.4605,
+          "estChange": -593124000,
           "shareText": "net worth × Walmart price move",
           "source": "https://www.sec.gov/Archives/edgar/data/1535243/000114036126007628/xslSCHEDULE_13D_X01/primary_doc.xml",
-          "refClose": 120.06,
-          "refDate": "2026-12-16"
+          "refClose": 118.88,
+          "refDate": "2026-12-17"
         }
       ],
       "coveredValue": 128800000000,
       "coverage": 1
     },
     "rob-walton-family": {
-      "estDailyChange": -329076000,
+      "estDailyChange": -607860000,
       "partial": true,
       "method": "worth",
       "holdings": [
         {
           "ticker": "WMT",
           "basis": "worth",
-          "change": -0.3,
-          "changePct": -0.2493,
-          "estChange": -329076000,
+          "change": -0.55,
+          "changePct": -0.4605,
+          "estChange": -607860000,
           "shareText": "net worth × Walmart price move",
           "source": "https://www.sec.gov/Archives/edgar/data/1535243/000114036126007628/xslSCHEDULE_13D_X01/primary_doc.xml",
-          "refClose": 120.06,
-          "refDate": "2026-12-16"
+          "refClose": 118.88,
+          "refDate": "2026-12-17"
         }
       ],
       "coveredValue": 132000000000,
