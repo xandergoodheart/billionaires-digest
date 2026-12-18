@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "inputs": {
-    "filingsGenerated": "2026-12-17T15:57:14.857Z",
-    "pricesGenerated": "2026-12-17T16:00:56.330Z",
+    "filingsGenerated": "2026-12-18T15:53:53.103Z",
+    "pricesGenerated": "2026-12-18T15:57:43.489Z",
     "peopleAsOf": "2026-09-24T21:15-04:00",
     "editions": 70
   },
-  "note": "Estimated; partial. Dollar values are shares × reported price on Form 4 filings for the tracked people (only the newest 60 of 81 Form 4s in the last 90 days are read in detail). Buys are open-market purchases (code P) and sales are open-market sales (code S). Grants, gifts, option exercises, tax withholding and other codes are counted separately as \"other\". Amendments (4/A) are skipped and identical lines filed by more than one tracked person are counted once in the totals. Weeks use the Form 4 period of report.",
+  "note": "Estimated; partial. Dollar values are shares × reported price on Form 4 filings for the tracked people (only the newest 60 of 85 Form 4s in the last 90 days are read in detail). Buys are open-market purchases (code P) and sales are open-market sales (code S). Grants, gifts, option exercises, tax withholding and other codes are counted separately as \"other\". Amendments (4/A) are skipped and identical lines filed by more than one tracked person are counted once in the totals. Weeks use the Form 4 period of report.",
   "weeks": [
     {
       "week": "2026-W40",
@@ -26,11 +26,11 @@
       "start": "2026-10-05",
       "end": "2026-10-11",
       "buy": 0,
-      "sell": 106840463,
-      "net": -106840463,
+      "sell": 0,
+      "net": 0,
       "other": 0,
       "buyCount": 0,
-      "sellCount": 1,
+      "sellCount": 0,
       "otherCount": 0,
       "unpriced": 0
     },
@@ -38,12 +38,12 @@
       "week": "2026-W42",
       "start": "2026-10-12",
       "end": "2026-10-18",
-      "buy": 2702484,
-      "sell": 108966659,
-      "net": -106264175,
+      "buy": 0,
+      "sell": 0,
+      "net": 0,
       "other": 0,
-      "buyCount": 1,
-      "sellCount": 3,
+      "buyCount": 0,
+      "sellCount": 0,
       "otherCount": 0,
       "unpriced": 0
     },
@@ -156,35 +156,35 @@
       "start": "2026-12-14",
       "end": "2026-12-20",
       "buy": 0,
-      "sell": 250006223,
-      "net": -250006223,
+      "sell": 313126914,
+      "net": -313126914,
       "other": 0,
       "buyCount": 0,
-      "sellCount": 2,
-      "otherCount": 1,
+      "sellCount": 5,
+      "otherCount": 3,
       "unpriced": 0
     }
   ],
   "last7": {
-    "from": "2026-12-11",
-    "to": "2026-12-17",
-    "buy": 10000000,
-    "sell": 251504909,
-    "net": -241504909,
+    "from": "2026-12-12",
+    "to": "2026-12-18",
+    "buy": 0,
+    "sell": 313126914,
+    "net": -313126914,
     "other": 0,
-    "buyCount": 1,
-    "sellCount": 3,
-    "otherCount": 1,
+    "buyCount": 0,
+    "sellCount": 5,
+    "otherCount": 3,
     "unpriced": 0
   },
   "sectors": [
     {
       "sector": "Finance",
-      "buy": 52402204,
-      "sell": 1383460413,
-      "net": -1331058209,
+      "buy": 49699720,
+      "sell": 1378611327,
+      "net": -1328911607,
       "other": 11961,
-      "buyCount": 7,
+      "buyCount": 6,
       "sellCount": 7,
       "otherCount": 9,
       "unpriced": 0
@@ -192,34 +192,45 @@
     {
       "sector": "AI & tech",
       "buy": 122253519,
-      "sell": 498427673,
-      "net": -376174154,
+      "sell": 555831160,
+      "net": -433577641,
       "other": 0,
       "buyCount": 1,
-      "sellCount": 7,
+      "sellCount": 8,
       "otherCount": 4,
       "unpriced": 0
     },
     {
       "sector": "Media",
       "buy": 10000000,
-      "sell": 383297304,
-      "net": -373297304,
+      "sell": 177279363,
+      "net": -167279363,
       "other": 0,
       "buyCount": 1,
-      "sellCount": 8,
+      "sellCount": 5,
       "otherCount": 2,
       "unpriced": 0
     },
     {
       "sector": "Industrials",
       "buy": 0,
-      "sell": 128305798,
-      "net": -128305798,
+      "sell": 129082907,
+      "net": -129082907,
       "other": 0,
       "buyCount": 0,
-      "sellCount": 13,
+      "sellCount": 14,
       "otherCount": 1,
+      "unpriced": 0
+    },
+    {
+      "sector": "Real estate",
+      "buy": 0,
+      "sell": 0,
+      "net": 0,
+      "other": 0,
+      "buyCount": 0,
+      "sellCount": 0,
+      "otherCount": 2,
       "unpriced": 0
     }
   ],
@@ -293,9 +304,17 @@
       "name": "Andreas von Bechtolsheim & family",
       "slug": "andreas-von-bechtolsheim-family",
       "sector": "AI & tech",
-      "value": 115617196,
+      "value": 116910170,
       "count": 2,
       "filings": [
+        {
+          "date": "2026-12-15",
+          "filed": "2026-12-17",
+          "form": "4",
+          "issuer": "Arista Networks, Inc.",
+          "ticker": "ANET",
+          "url": "https://www.sec.gov/Archives/edgar/data/1133206/000159653226000334/xslF345X06/edgardoc.xml"
+        },
         {
           "date": "2026-12-03",
           "filed": "2026-12-07",
@@ -303,14 +322,6 @@
           "issuer": "Arista Networks, Inc.",
           "ticker": "ANET",
           "url": "https://www.sec.gov/Archives/edgar/data/1133206/000159653226000321/xslF345X06/edgardoc.xml"
-        },
-        {
-          "date": "2026-11-18",
-          "filed": "2026-11-20",
-          "form": "4",
-          "issuer": "Arista Networks, Inc.",
-          "ticker": "ANET",
-          "url": "https://www.sec.gov/Archives/edgar/data/1133206/000159653226000269/xslF345X06/edgardoc.xml"
         }
       ]
     },
@@ -351,9 +362,17 @@
       "name": "Charles Koch & family",
       "slug": "charles-koch-family",
       "sector": "Industrials",
-      "value": 46777444,
-      "count": 9,
+      "value": 47554553,
+      "count": 10,
       "filings": [
+        {
+          "date": "2026-12-15",
+          "filed": "2026-12-17",
+          "form": "4",
+          "issuer": "COMPASS MINERALS INTERNATIONAL INC",
+          "ticker": "CMP",
+          "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526501300/xslF345X06/ownership.xml"
+        },
         {
           "date": "2026-12-11",
           "filed": "2026-12-15",
@@ -385,14 +404,23 @@
           "issuer": "COMPASS MINERALS INTERNATIONAL INC",
           "ticker": "CMP",
           "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526492036/xslF345X06/ownership.xml"
-        },
+        }
+      ]
+    },
+    {
+      "name": "Abigail Johnson",
+      "slug": "abigail-johnson",
+      "sector": "Finance",
+      "value": 4940095,
+      "count": 1,
+      "filings": [
         {
-          "date": "2026-12-03",
-          "filed": "2026-12-07",
+          "date": "2026-12-16",
+          "filed": "2026-12-18",
           "form": "4",
-          "issuer": "COMPASS MINERALS INTERNATIONAL INC",
-          "ticker": "CMP",
-          "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526489674/xslF345X06/ownership.xml"
+          "issuer": "Beam Therapeutics Inc.",
+          "ticker": "BEAM",
+          "url": "https://www.sec.gov/Archives/edgar/data/315066/000119312526502178/xslF345X06/ownership.xml"
         }
       ]
     }
@@ -565,7 +593,7 @@
     }
   ],
   "coverage": {
-    "form4Filings": 81,
+    "form4Filings": 85,
     "form4Parsed": 60,
     "windowDays": 90
   }
