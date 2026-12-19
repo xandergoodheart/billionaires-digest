@@ -1,21 +1,21 @@
 {
-  "generated": "2026-12-18T15:57:56.182Z",
+  "generated": "2026-12-19T15:10:25.267Z",
   "method": "Hypothetical. Buys at the insider's reported price on their Form 4 filing, held to today's price. Ignores timing lag, fees, taxes and dividends. Not investment advice.",
   "methodDetail": "Each buy is one Form 4 filing and one security: the share-weighted average of its open-market purchase (code P) lines. The portfolio return is the simple average of every priced buy (equal dollars in each). A filing listed under more than one person counts once in the portfolio and once for each person. Buys without a US ticker or a current quote are listed but not counted. Amended filings (4/A) are not used.",
-  "pricesAsOf": "2026-12-18T15:57:43.489Z",
-  "filingsAsOf": "2026-12-18T15:53:53.103Z",
+  "pricesAsOf": "2026-12-19T15:10:08.530Z",
+  "filingsAsOf": "2026-12-19T15:06:25.649Z",
   "windowDays": 365,
   "coverage": {
     "from": "2026-07-23",
-    "to": "2026-12-11",
+    "to": "2026-12-18",
     "carriedFromEarlierRuns": 28
   },
   "portfolio": {
-    "buys": 37,
-    "priced": 29,
-    "invested": 2233395707,
-    "avgReturnPct": 0.8,
-    "up": 15,
+    "buys": 38,
+    "priced": 30,
+    "invested": 2541812260,
+    "avgReturnPct": 0.26,
+    "up": 16,
     "down": 14
   },
   "people": [
@@ -25,7 +25,7 @@
       "buys": 1,
       "priced": 1,
       "invested": 122253519,
-      "avgReturnPct": 42.41,
+      "avgReturnPct": 42.03,
       "up": 1,
       "down": 0
     },
@@ -35,7 +35,7 @@
       "buys": 12,
       "priced": 12,
       "invested": 1380322193,
-      "avgReturnPct": 11,
+      "avgReturnPct": 10.26,
       "up": 12,
       "down": 0
     },
@@ -45,7 +45,7 @@
       "buys": 5,
       "priced": 5,
       "invested": 17586482,
-      "avgReturnPct": -3.6,
+      "avgReturnPct": -4.06,
       "up": 0,
       "down": 5
     },
@@ -55,7 +55,7 @@
       "buys": 5,
       "priced": 5,
       "invested": 17586482,
-      "avgReturnPct": -3.6,
+      "avgReturnPct": -4.06,
       "up": 0,
       "down": 5
     },
@@ -65,18 +65,18 @@
       "buys": 5,
       "priced": 5,
       "invested": 17586482,
-      "avgReturnPct": -3.6,
+      "avgReturnPct": -4.06,
       "up": 0,
       "down": 5
     },
     {
       "person": "Warren Buffett",
       "personSlug": "warren-buffett",
-      "buys": 11,
-      "priced": 11,
-      "invested": 622689485,
-      "avgReturnPct": -12.1,
-      "up": 2,
+      "buys": 12,
+      "priced": 12,
+      "invested": 931106038,
+      "avgReturnPct": -11.42,
+      "up": 3,
       "down": 9
     },
     {
@@ -111,6 +111,31 @@
     }
   ],
   "buys": [
+    {
+      "key": "0001193125-26-503585|Common Stock",
+      "accession": "0001193125-26-503585",
+      "filed": "2026-12-18",
+      "date": "2026-12-18",
+      "dateFrom": "2026-12-16",
+      "issuer": "DELTA AIR LINES, INC.",
+      "securityTitle": "Common Stock",
+      "ticker": "DAL",
+      "tickerText": "DAL",
+      "shares": 3815762,
+      "pricePaid": 80.827,
+      "value": 308416553,
+      "lines": 6,
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/xslF345X06/ownership.xml",
+      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/0001193125-26-503585-index.htm",
+      "people": [
+        {
+          "person": "Warren Buffett",
+          "personSlug": "warren-buffett"
+        }
+      ],
+      "priceNow": 81.65,
+      "returnPct": 1.02
+    },
     {
       "key": "0001140361-26-048197|Class A Common Shares (as defined in Exhibit 99.1 hereto)",
       "accession": "0001140361-26-048197",
@@ -167,8 +192,8 @@
           "personSlug": "paolo-ardoino"
         }
       ],
-      "priceNow": 37.89,
-      "returnPct": -1.09
+      "priceNow": 37.71,
+      "returnPct": -1.56
     },
     {
       "key": "0001211060-26-000012|Class A Common Stock",
@@ -192,8 +217,8 @@
           "personSlug": "peter-thiel"
         }
       ],
-      "priceNow": 204.8,
-      "returnPct": 42.41
+      "priceNow": 204.26,
+      "returnPct": 42.03
     },
     {
       "key": "0001213900-26-123195|Common Shares of Beneficial Interest",
@@ -243,8 +268,8 @@
           "personSlug": "warren-buffett"
         }
       ],
-      "priceNow": 574.92,
-      "returnPct": -3.26
+      "priceNow": 576.17,
+      "returnPct": -3.05
     },
     {
       "key": "0001193125-26-445930|Common Stock",
@@ -268,8 +293,8 @@
           "personSlug": "warren-buffett"
         }
       ],
-      "priceNow": 31.57,
-      "returnPct": 8.5
+      "priceNow": 31.64,
+      "returnPct": 8.74
     },
     {
       "key": "0001104659-26-119719|Common Stock",
@@ -301,8 +326,8 @@
           "personSlug": "paolo-ardoino"
         }
       ],
-      "priceNow": 37.89,
-      "returnPct": -3.52
+      "priceNow": 37.71,
+      "returnPct": -3.98
     },
     {
       "key": "0001213900-26-112119|Common Shares of Beneficial Interest",
@@ -360,8 +385,8 @@
           "personSlug": "paolo-ardoino"
         }
       ],
-      "priceNow": 37.89,
-      "returnPct": -4.83
+      "priceNow": 37.71,
+      "returnPct": -5.28
     },
     {
       "key": "0001104659-26-115328|Common Stock",
@@ -393,8 +418,8 @@
           "personSlug": "paolo-ardoino"
         }
       ],
-      "priceNow": 37.89,
-      "returnPct": -4.97
+      "priceNow": 37.71,
+      "returnPct": -5.42
     },
     {
       "key": "0001193125-26-414744|Class A Common Stock",
@@ -418,8 +443,8 @@
           "personSlug": "warren-buffett"
         }
       ],
-      "priceNow": 64.55,
-      "returnPct": -18.96
+      "priceNow": 64.02,
+      "returnPct": -19.63
     },
     {
       "key": "0001193125-26-414744|Class B Common Stock",
@@ -443,8 +468,8 @@
           "personSlug": "warren-buffett"
         }
       ],
-      "priceNow": 64.55,
-      "returnPct": -17.59
+      "priceNow": 64.02,
+      "returnPct": -18.27
     },
     {
       "key": "0001193125-26-409451|Class A Common Stock",
@@ -468,8 +493,8 @@
           "personSlug": "warren-buffett"
         }
       ],
-      "priceNow": 64.55,
-      "returnPct": -20.89
+      "priceNow": 64.02,
+      "returnPct": -21.54
     },
     {
       "key": "0001193125-26-409451|Class B Common Stock",
@@ -493,8 +518,8 @@
           "personSlug": "warren-buffett"
         }
       ],
-      "priceNow": 64.55,
-      "returnPct": -19.29
+      "priceNow": 64.02,
+      "returnPct": -19.96
     },
     {
       "key": "0001193125-26-403089|Class A Common Stock",
@@ -518,8 +543,8 @@
           "personSlug": "warren-buffett"
         }
       ],
-      "priceNow": 64.55,
-      "returnPct": -20.52
+      "priceNow": 64.02,
+      "returnPct": -21.17
     },
     {
       "key": "0001193125-26-403089|Class B Common Stock",
@@ -543,8 +568,8 @@
           "personSlug": "warren-buffett"
         }
       ],
-      "priceNow": 64.55,
-      "returnPct": -18.87
+      "priceNow": 64.02,
+      "returnPct": -19.54
     },
     {
       "key": "0001213900-26-103146|Common Shares of Beneficial Interest",
@@ -594,8 +619,8 @@
           "personSlug": "warren-buffett"
         }
       ],
-      "priceNow": 64.55,
-      "returnPct": -16.66
+      "priceNow": 64.02,
+      "returnPct": -17.35
     },
     {
       "key": "0001193125-26-397059|Class B Common Stock",
@@ -619,8 +644,8 @@
           "personSlug": "warren-buffett"
         }
       ],
-      "priceNow": 62.48,
-      "returnPct": -17.74
+      "priceNow": 61.7,
+      "returnPct": -18.77
     },
     {
       "key": "0001193125-26-429152|Common Stock",
@@ -670,8 +695,8 @@
           "personSlug": "bill-gates"
         }
       ],
-      "priceNow": 244.39,
-      "returnPct": 9.77
+      "priceNow": 242.76,
+      "returnPct": 9.04
     },
     {
       "key": "0001104659-26-106713|Common stock",
@@ -695,8 +720,8 @@
           "personSlug": "bill-gates"
         }
       ],
-      "priceNow": 244.39,
-      "returnPct": 10.38
+      "priceNow": 242.76,
+      "returnPct": 9.64
     },
     {
       "key": "0001104659-26-105908|Common stock",
@@ -720,8 +745,8 @@
           "personSlug": "bill-gates"
         }
       ],
-      "priceNow": 244.39,
-      "returnPct": 9.11
+      "priceNow": 242.76,
+      "returnPct": 8.38
     },
     {
       "key": "0001193125-26-385264|Common Stock",
@@ -753,8 +778,8 @@
           "personSlug": "paolo-ardoino"
         }
       ],
-      "priceNow": 37.89,
-      "returnPct": -3.6
+      "priceNow": 37.71,
+      "returnPct": -4.05
     },
     {
       "key": "0001104659-26-105062|Common stock",
@@ -778,8 +803,8 @@
           "personSlug": "bill-gates"
         }
       ],
-      "priceNow": 244.39,
-      "returnPct": 9.57
+      "priceNow": 242.76,
+      "returnPct": 8.84
     },
     {
       "key": "0001104659-26-104314|Common stock",
@@ -803,8 +828,8 @@
           "personSlug": "bill-gates"
         }
       ],
-      "priceNow": 244.39,
-      "returnPct": 10.32
+      "priceNow": 242.76,
+      "returnPct": 9.59
     },
     {
       "key": "0001104659-26-103265|Common stock",
@@ -828,8 +853,8 @@
           "personSlug": "bill-gates"
         }
       ],
-      "priceNow": 244.39,
-      "returnPct": 10.83
+      "priceNow": 242.76,
+      "returnPct": 10.09
     },
     {
       "key": "0001104659-26-101497|Common stock",
@@ -853,8 +878,8 @@
           "personSlug": "bill-gates"
         }
       ],
-      "priceNow": 244.39,
-      "returnPct": 9.88
+      "priceNow": 242.76,
+      "returnPct": 9.14
     },
     {
       "key": "0001104659-26-100306|Common stock",
@@ -878,8 +903,8 @@
           "personSlug": "bill-gates"
         }
       ],
-      "priceNow": 244.39,
-      "returnPct": 10.94
+      "priceNow": 242.76,
+      "returnPct": 10.2
     },
     {
       "key": "0001213900-26-093085|Common Shares of Beneficial Interest",
@@ -929,8 +954,8 @@
           "personSlug": "bill-gates"
         }
       ],
-      "priceNow": 244.39,
-      "returnPct": 11.05
+      "priceNow": 242.76,
+      "returnPct": 10.31
     },
     {
       "key": "0001104659-26-098392|Common stock",
@@ -954,8 +979,8 @@
           "personSlug": "bill-gates"
         }
       ],
-      "priceNow": 244.39,
-      "returnPct": 13.53
+      "priceNow": 242.76,
+      "returnPct": 12.77
     },
     {
       "key": "0001104659-26-097181|Common stock",
@@ -979,8 +1004,8 @@
           "personSlug": "bill-gates"
         }
       ],
-      "priceNow": 244.39,
-      "returnPct": 13.24
+      "priceNow": 242.76,
+      "returnPct": 12.49
     },
     {
       "key": "0001193125-26-349574|Class B Common Stock",
@@ -1004,8 +1029,8 @@
           "personSlug": "warren-buffett"
         }
       ],
-      "priceNow": 574.92,
-      "returnPct": 12.19
+      "priceNow": 576.17,
+      "returnPct": 12.44
     },
     {
       "key": "0001104659-26-094887|Common stock",
@@ -1029,8 +1054,8 @@
           "personSlug": "bill-gates"
         }
       ],
-      "priceNow": 244.39,
-      "returnPct": 13.37
+      "priceNow": 242.76,
+      "returnPct": 12.61
     },
     {
       "key": "0001193125-26-321223|Common Stock",

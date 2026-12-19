@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "inputs": {
-    "filingsGenerated": "2026-12-18T15:53:53.103Z",
-    "pricesGenerated": "2026-12-18T15:57:43.489Z",
+    "filingsGenerated": "2026-12-19T15:06:25.649Z",
+    "pricesGenerated": "2026-12-19T15:10:08.530Z",
     "peopleAsOf": "2026-09-24T21:15-04:00",
     "editions": 70
   },
-  "note": "Estimated; partial. Dollar values are shares × reported price on Form 4 filings for the tracked people (only the newest 60 of 85 Form 4s in the last 90 days are read in detail). Buys are open-market purchases (code P) and sales are open-market sales (code S). Grants, gifts, option exercises, tax withholding and other codes are counted separately as \"other\". Amendments (4/A) are skipped and identical lines filed by more than one tracked person are counted once in the totals. Weeks use the Form 4 period of report.",
+  "note": "Estimated; partial. Dollar values are shares × reported price on Form 4 filings for the tracked people (only the newest 60 of 86 Form 4s in the last 90 days are read in detail). Buys are open-market purchases (code P) and sales are open-market sales (code S). Grants, gifts, option exercises, tax withholding and other codes are counted separately as \"other\". Amendments (4/A) are skipped and identical lines filed by more than one tracked person are counted once in the totals. Weeks use the Form 4 period of report.",
   "weeks": [
     {
       "week": "2026-W40",
@@ -155,24 +155,24 @@
       "week": "2026-W51",
       "start": "2026-12-14",
       "end": "2026-12-20",
-      "buy": 0,
+      "buy": 308416553,
       "sell": 313126914,
-      "net": -313126914,
+      "net": -4710361,
       "other": 0,
-      "buyCount": 0,
+      "buyCount": 1,
       "sellCount": 5,
       "otherCount": 3,
       "unpriced": 0
     }
   ],
   "last7": {
-    "from": "2026-12-12",
-    "to": "2026-12-18",
-    "buy": 0,
+    "from": "2026-12-13",
+    "to": "2026-12-19",
+    "buy": 308416553,
     "sell": 313126914,
-    "net": -313126914,
+    "net": -4710361,
     "other": 0,
-    "buyCount": 0,
+    "buyCount": 1,
     "sellCount": 5,
     "otherCount": 3,
     "unpriced": 0
@@ -180,11 +180,11 @@
   "sectors": [
     {
       "sector": "Finance",
-      "buy": 49699720,
+      "buy": 358116273,
       "sell": 1378611327,
-      "net": -1328911607,
+      "net": -1020495054,
       "other": 11961,
-      "buyCount": 6,
+      "buyCount": 7,
       "sellCount": 7,
       "otherCount": 9,
       "unpriced": 0
@@ -427,6 +427,23 @@
   ],
   "topBuyers30d": [
     {
+      "name": "Warren Buffett",
+      "slug": "warren-buffett",
+      "sector": "Finance",
+      "value": 308416553,
+      "count": 1,
+      "filings": [
+        {
+          "date": "2026-12-16",
+          "filed": "2026-12-18",
+          "form": "4",
+          "issuer": "DELTA AIR LINES, INC.",
+          "ticker": "DAL",
+          "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/xslF345X06/ownership.xml"
+        }
+      ]
+    },
+    {
       "name": "Peter Thiel",
       "slug": "peter-thiel",
       "sector": "AI & tech",
@@ -593,7 +610,7 @@
     }
   ],
   "coverage": {
-    "form4Filings": 85,
+    "form4Filings": 86,
     "form4Parsed": 60,
     "windowDays": 90
   }
