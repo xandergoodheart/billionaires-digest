@@ -1,11 +1,11 @@
 {
-  "date": "Sunday, December 20, 2026",
-  "updated": "Dec 20, 2026 · morning edition",
+  "date": "Monday, December 21, 2026",
+  "updated": "Dec 21, 2026 · morning edition",
   "lede": {
     "kicker": "Lede of the day",
-    "headline": "Oracle's AI cloud powers a 38% revenue jump",
-    "dek": "Oracle's fiscal second-quarter revenue rose 38% to $22.1 billion on surging demand for its AI data centers, even as profit fell on a one-time gain from a year earlier. The company raised its full-year revenue outlook above $90 billion.",
-    "ini": "LE"
+    "headline": "States sue OpenAI, Meta, Google and SpaceX over AI risk",
+    "dek": "Rhode Island, Kentucky, New Hampshire and New Mexico want a court to force independent safety reviews before companies release their most advanced AI models, naming Meta, Alphabet's Google and SpaceX among the defendants.",
+    "ini": "MZ"
   },
   "top10": [
     {
@@ -72,226 +72,122 @@
   "top10AsOf": "List as of Sep 24, 2026 9:15 PM ET",
   "stories": [
     {
-      "who": "Warren Buffett",
-      "sector": "Finance",
-      "via": "Berkshire Hathaway",
+      "who": "Mark Zuckerberg",
+      "sector": "AI & tech",
       "people": [
-        "Warren Buffett"
+        "Mark Zuckerberg",
+        "Sundar Pichai",
+        "Elon Musk"
       ],
-      "type": "Investment",
-      "tickers": "DAL",
-      "read": "Bullish",
-      "direction": "up",
-      "headline": "Berkshire Hathaway buys $308 million more Delta stock",
-      "move": "Berkshire Hathaway bought Delta Air Lines shares on six separate trading days between Dec. 16 and Dec. 18, a Form 4 filed Dec. 18 shows, adding 3,815,762 shares worth about $308.4 million combined at prices between $79.40 and $82.00. Warren Buffett died Dec. 1; Berkshire has been run by CEO Greg Abel, who built the Delta stake from scratch starting in his first months as chief executive in early 2026.",
-      "why": "The purchases extend a buildup that has made Delta one of Berkshire's largest holdings, a reversal after Buffett sold all of Berkshire's airline stocks at a loss during the pandemic.",
-      "bear": "Airlines are capital-intensive and have historically struggled to generate reliable returns through economic cycles, the exact risk Buffett used to cite when avoiding the sector.",
-      "watch": "Whether Berkshire keeps adding to the Delta stake in its next Form 4 filings.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/0001193125-26-503585-index.htm"
+      "type": "Policy",
+      "tickers": "META · GOOGL · Private",
+      "read": "Regulatory overhang",
+      "direction": "down",
+      "headline": "Four states sue OpenAI, Meta, Google, SpaceX over AI risk",
+      "move": "Attorneys general from Rhode Island, Kentucky, New Hampshire and New Mexico sued OpenAI, Meta, Anthropic, Google, SpaceX and four Chinese AI companies on Dec. 16 in federal court in Rhode Island. The suit says the companies are building dangerous \"high-risk AI\" without adequate safeguards and asks the court to require independent safety reviews, outside monitoring of training systems, public reporting of safety incidents, and that at least 10% of each company's computing power go to safety research. The states also filed for a preliminary injunction. They are not seeking money damages and say they are not trying to stop AI work they don't consider high-risk.",
+      "why": "It's one of the first attempts by state governments, rather than federal regulators, to force outside oversight onto frontier AI development through the courts.",
+      "bear": "The suit targets some of the best-funded companies in the world and faces a high bar to win a preliminary injunction against ongoing AI development.",
+      "watch": "The court's ruling on the states' request for a preliminary injunction.",
+      "source": "ABC7 News",
+      "url": "https://abc7news.com/story/ai-companies-sued-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/20168642/"
     },
     {
-      "who": "Andreas von Bechtolsheim & family",
-      "sector": "AI & tech",
-      "via": "Arista Networks",
+      "who": "Miriam Adelson & family",
+      "sector": "Real estate",
+      "via": "Las Vegas Sands",
       "people": [
-        "Andreas von Bechtolsheim & family"
+        "Miriam Adelson & family"
       ],
       "type": "Insider trade",
-      "tickers": "ANET",
-      "read": "Neutral",
-      "direction": "down",
-      "headline": "Bechtolsheim's planned $57 million Arista sale completes",
-      "move": "A Form 4 filed Dec. 17 shows the Bechtolsheim Family Trust completed the sale flagged in a Dec. 15 Form 144 notice: 300,000 Arista Networks shares sold across nine trades on Dec. 15 at prices between $188.32 and $195.85, for about $57.4 million. The trust still held more than 178.8 million shares afterward.",
-      "why": "The sale is part of a recurring series of monthly sales under a Rule 10b5-1 trading plan; Bechtolsheim has sold roughly $668 million of Arista stock since May, according to earlier filings.",
-      "bear": "Routine, pre-arranged stock sales by insiders don't necessarily signal anything about a company's prospects, and Bechtolsheim remains one of Arista's largest shareholders.",
-      "watch": "Further Form 4 filings from the Bechtolsheim Family Trust as the recurring sales continue.",
+      "tickers": "LVS",
+      "read": "Family reshuffle",
+      "direction": "flat",
+      "headline": "Adelson shifts Las Vegas Sands shares between family trusts",
+      "move": "A Form 4 filed Dec. 17 shows Miriam Adelson's family moved Las Vegas Sands shares between trusts on Dec. 15: Trust EEE transferred 43.86 million shares to Trust O, and Trust HH transferred 3.66 million shares, while Trust GGG received 9.21 million shares. Every transfer was coded as a gift, with no cash paid. The filing says the trusts are for the benefit of Adelson family members.",
+      "why": "Moving shares between family trusts without a sale is a common way wealthy families adjust ownership and plan for estate taxes.",
+      "bear": "The filing doesn't say whether the moves change who ultimately controls the family's roughly majority stake in Las Vegas Sands, so outside investors can't tell if voting power shifted.",
+      "watch": "Whether a future 13D amendment shows a change in the family's combined voting stake in Las Vegas Sands.",
       "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1133206/000159653226000334/0001596532-26-000334-index.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1309416/000130051426000126/0001300514-26-000126-index.htm"
     },
     {
-      "who": "Eyal Ofer",
-      "sector": "Other",
-      "via": "Royal Caribbean",
+      "who": "Tim Cook",
+      "sector": "AI & tech",
+      "via": "Apple",
       "people": [
-        "Eyal Ofer"
+        "Tim Cook"
       ],
-      "type": "IPO / Markets",
-      "tickers": "RCL",
-      "read": "Bullish spillover",
+      "type": "Investment",
+      "tickers": "AAPL · MU",
+      "read": "Reshoring bet",
+      "direction": "flat",
+      "headline": "Apple commits $8.5 billion to Micron for US memory chips",
+      "move": "Apple and Micron said Dec. 16 they are expanding their partnership with about $8.5 billion in financial commitments for memory chips, including LPDDR5X memory for Apple's in-house 5G modems, made at Micron's plant in Manassas, Virginia. Micron is also putting more than $1 billion into expanding that plant, bringing its total Virginia investment past $3.5 billion. Production is expected to start in 2028. Micron joins Apple's American Manufacturing Program.",
+      "why": "The deal locks in US-made memory supply for Apple's modem chips and fits a pattern of tech companies paying upfront to secure capacity while AI-driven chip demand runs high.",
+      "bear": "Neither company said how the $8.5 billion breaks down by year, so it's hard to judge how much new spending this adds versus orders already planned.",
+      "watch": "Whether Micron sets a firm completion date or new hiring numbers for the Manassas expansion.",
+      "source": "Virginia Business",
+      "url": "https://virginiabusiness.com/micron-and-apple-expand-us-memory-chip-partnership-with-8-5-billion-deal/"
+    },
+    {
+      "who": "Ma Huateng",
+      "sector": "AI & tech",
+      "via": "Reddit",
+      "people": [
+        "Ma Huateng"
+      ],
+      "type": "Markets",
+      "tickers": "RDDT",
+      "read": "Relief rally",
       "direction": "up",
-      "headline": "Royal Caribbean rises on rival's booking strength",
-      "move": "Royal Caribbean shares rose 5.9% on Dec. 18 after rival Carnival said bookings for 2027 and 2028 are running at record levels and historically high prices. Eyal Ofer, a Royal Caribbean director since 1995 and a shareholder in the company, chairs the Ofer family's Zodiac Maritime shipping group.",
-      "why": "Carnival's CEO called the booking curve \"unprecedented... for this time of year,\" and investors read that as a positive signal for the whole cruise industry, including Royal Caribbean.",
-      "bear": "Carnival's own quarterly guidance came in below analyst estimates and its fuel costs jumped 57% last quarter, a reminder that rising demand hasn't erased cost pressure across the cruise industry.",
-      "watch": "Royal Caribbean's next quarterly earnings report, expected in late January.",
+      "headline": "Reddit jumps 7.3% as Google data-deal worries ease",
+      "move": "Reddit shares rose 7.3% on Dec. 18 after the company said talks over extending its data-licensing deal with Google are entering a final 120-day stretch, with payments continuing on current terms while the two sides negotiate. Tencent, where Ma Huateng is chairman, holds a stake in Reddit through subsidiaries. Citi and B. Riley both kept Buy ratings on Reddit after the update.",
+      "why": "Investors had worried Reddit's lucrative data deal with Google could lapse or get renegotiated on worse terms; the update eased some of that uncertainty, at least for now.",
+      "bear": "Reddit's underlying usage is still soft: Citi's analysis found global site visits down 12% year over year in the first week of December.",
+      "watch": "Whether Reddit and Google agree to a longer-term successor deal; Citi has pointed to the first half of 2027.",
       "source": "TIKR",
-      "url": "https://www.tikr.com/blog/royal-caribbean-soars-7-as-carnival-ceo-sees-bookings-stretch-to-unprecedented-levels"
-    },
-    {
-      "who": "Mary Barra",
-      "sector": "Autos",
-      "via": "General Motors",
-      "people": [
-        "Mary Barra"
-      ],
-      "type": "Leadership",
-      "tickers": "GM",
-      "read": "Succession signal",
-      "direction": "flat",
-      "headline": "GM promotes Reuss to vice chair, Anderson to president",
-      "move": "General Motors named president Mark Reuss as vice chair and promoted chief product officer Sterling Anderson to president, the company said Dec. 15, effective Jan. 11, 2027. Reuss keeps manufacturing, global markets, sales, marketing, motorsports, defense and safety; Anderson adds planning, design, quality, and purchasing and supply chain to his product duties. Both will keep reporting to Chair and CEO Mary Barra.",
-      "why": "GM has called earlier reports about Anderson's future role \"premature,\" but outside coverage has flagged both executives as possible successors to Barra, who told Axios on Dec. 2 she isn't going anywhere.",
-      "bear": "A reshuffle at the top, even a modest one, tends to fuel succession speculation that can be a distraction regardless of GM's intent.",
-      "watch": "Whether the new roles take effect as planned on Jan. 11, 2027.",
-      "source": "dbusiness.com",
-      "url": "https://www.dbusiness.com/daily-news/gm-names-mark-reuss-vice-chair-appoints-sterling-anderson-president/"
-    },
-    {
-      "who": "Len Blavatnik",
-      "sector": "Health",
-      "via": "Access Industries",
-      "people": [
-        "Len Blavatnik"
-      ],
-      "type": "Investment",
-      "tickers": "TRLN · TLWR",
-      "read": "Bullish",
-      "direction": "up",
-      "headline": "Blavatnik holds $386 million in two new biotech stocks",
-      "move": "Len Blavatnik's Access Industries disclosed stakes in two companies that both completed public listings Dec. 8 and began trading Dec. 9: an 11.5% stake in Treeline Biosciences (7,546,968 shares, worth about $234.3 million at Tuesday's close), which went public via a reverse merger with Standard BioTools, and a 37.2% stake in Talawar Tx (15,772,500 shares, worth about $151.9 million), which went public via a SPAC merger with JATT II Acquisition Corp. Forms 3 for both were filed Dec. 18.",
-      "why": "Access Industries, through its AI Life Sciences and Access Biotechnology arms, was an early investor in both companies before their public listings.",
-      "bear": "Both stocks are newly listed and thinly traded; Talawar in particular is still a preclinical-stage company with no approved product.",
-      "watch": "Whether Access Industries' stakes change in future 13D filings as lock-up periods end.",
-      "source": "Billionaires.Africa",
-      "url": "https://www.billionaires.africa/2026/12/16/british-american-billionaire-len-blavatniks-stakes-in-two-new-biotech-stocks-worth-386-million/"
-    },
-    {
-      "who": "Henry Samueli",
-      "sector": "AI & tech",
-      "via": "Broadcom",
-      "people": [
-        "Henry Samueli"
-      ],
-      "type": "Insider trade",
-      "tickers": "AVGO",
-      "read": "Neutral",
-      "direction": "down",
-      "headline": "Broadcom's Samueli sells $250 million more stock",
-      "move": "Henry Samueli, Broadcom's co-founder, sold a combined 701,806 shares on Dec. 14 across 33 trades at prices between $349.35 and $365.77, worth about $250 million, two Form 4s filed Dec. 16 show. He also gave away 75,313 shares the same day. His remaining stake across the two filings was about 65 million shares.",
-      "why": "The sales come as Broadcom shares trade near record highs after the company's AI semiconductor revenue jumped 245% in its most recent quarter.",
-      "bear": "Large, repeated insider sales can unsettle some investors even when driven by estate planning or diversification rather than a view on the company.",
-      "watch": "Whether further Form 4 filings show Samueli continuing to sell into Broadcom's AI-driven rally.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1201633/000110465926137886/0001104659-26-137886-index.htm"
-    },
-    {
-      "who": "Larry Ellison",
-      "sector": "AI & tech",
-      "via": "Oracle",
-      "people": [
-        "Larry Ellison"
-      ],
-      "type": "Earnings",
-      "tickers": "ORCL",
-      "read": "Bullish on demand, cautious on cash",
-      "direction": "up",
-      "headline": "Oracle's AI cloud powers 38% revenue growth",
-      "move": "Oracle reported fiscal second-quarter revenue of $22.1 billion, up 38% year over year, for the quarter ended Nov. 30, the company said Dec. 14. Cloud revenue rose 80% to $14.3 billion, with cloud infrastructure revenue up 146% to $10 billion. Net income fell 19% to $4.96 billion because last year's quarter included a one-time $2.7 billion gain from selling its Ampere stake; adjusted earnings of $2.04 a share beat the $1.89 analysts expected. Oracle's backlog of signed cloud contracts reached $638 billion, and free cash flow was negative $24.4 billion for the quarter.",
-      "why": "Oracle said the growth came from demand for its AI data centers, where it rents computing power to AI developers including OpenAI; the company guided to full-year revenue above $90 billion and kept its capital spending forecast at $90 billion to $95 billion.",
-      "bear": "Oracle's stock has lost nearly half its value this year and remains far below its September 2025 peak of $319, as investors weigh the scale of AI spending against free cash flow that isn't expected to turn positive until the second half of fiscal 2028.",
-      "watch": "Whether Oracle's free cash flow gap narrows to about $5 billion in the second half of the fiscal year, as guided.",
-      "source": "Billionaires.Africa",
-      "url": "https://www.billionaires.africa/2026/12/15/american-billionaire-larry-ellisons-oracle-posts-4-96-billion-second-quarter-profit/"
-    },
-    {
-      "who": "MacKenzie Scott",
-      "sector": "Other",
-      "via": "Yield Giving",
-      "people": [
-        "MacKenzie Scott"
-      ],
-      "type": "Other",
-      "tickers": "Private",
-      "read": "No strings attached",
-      "direction": "flat",
-      "headline": "MacKenzie Scott gives $1.075 billion to Feeding America",
-      "move": "MacKenzie Scott gave $1.075 billion to Feeding America, the hunger-relief network announced Dec. 15 -- the largest gift in the charity's history. Of that, $1 billion is unrestricted funding split among its more than 250 member food banks (examples include $8.5 million each to City Harvest in New York and the Los Angeles Regional Food Bank), and $75 million goes to Feeding America's own operations.",
-      "why": "Feeding America CEO Denis McDonough said the gift's size \"recognizes the magnitude\" of the hunger challenges the network is trying to address; Scott's gifts are typically unrestricted, letting recipients decide how to spend the money.",
-      "bear": "A one-time gift doesn't address the underlying causes of food insecurity, and Feeding America hasn't said how it will sustain funding once this money is spent.",
-      "watch": "How individual food banks report using their share of the gift in the coming months.",
-      "source": "Billionaires.Africa",
-      "url": "https://www.billionaires.africa/2026/12/16/american-billionaire-mackenzie-scott-gives-1-075-billion-to-us-food-bank-network/"
+      "url": "https://www.tikr.com/blog/reddit-soars-6-as-analysts-cheer-google-talks-update-our-conversations-are-ongoing"
     }
   ],
-  "consensus": {
-    "headline": "Two chip-industry co-founders cash out the same week",
-    "body": "Arista Networks co-founder Andreas von Bechtolsheim and Broadcom co-founder Henry Samueli each sold tens of millions of dollars of their own companies' stock this week under pre-arranged trading plans, as both AI-linked chip stocks traded near record levels.",
-    "tags": [
-      "AI & tech",
-      "Insider trade"
-    ]
-  },
-  "movers": [
-    {
-      "ticker": "RDDT",
-      "date": "2026-12-18",
-      "changePct": 7.2715,
-      "why": "Reddit rose 7.3% after easing worries over licensing terms in its Google data deal.",
-      "sourceName": "TradingKey",
-      "sourceUrl": "https://www.tradingkey.com/news/market-movers/262354842-market-movers-rddt-20261218"
-    },
-    {
-      "ticker": "RCL",
-      "date": "2026-12-18",
-      "changePct": 5.9105,
-      "why": "Royal Caribbean rose 5.9% after Carnival reported record future cruise bookings and pricing.",
-      "sourceName": "TIKR",
-      "sourceUrl": "https://www.tikr.com/blog/royal-caribbean-soars-7-as-carnival-ceo-sees-bookings-stretch-to-unprecedented-levels"
-    }
-  ],
+  "consensus": null,
   "filings": [
     {
-      "filer": "Warren Buffett (Berkshire Hathaway)",
-      "form": "Form 4",
-      "change": "Bought $308.4 million of Delta Air Lines stock over Dec. 16-18",
+      "filer": "Millennium Management (Israel Englander)",
+      "form": "13G",
+      "change": "New 5.1% stake in Spruce Biosciences",
       "direction": "up"
     },
     {
-      "filer": "Andreas von Bechtolsheim & family",
-      "form": "Form 4",
-      "change": "Completed a $57.4 million sale of Arista Networks shares",
-      "direction": "down"
-    },
-    {
-      "filer": "Len Blavatnik (Access Industries)",
-      "form": "Form 3",
-      "change": "Disclosed $386 million combined stakes in Treeline Biosciences and Talawar Tx",
+      "filer": "Millennium Management (Israel Englander)",
+      "form": "13G",
+      "change": "New 5.4% stake in DS Smith plc ADSs",
       "direction": "up"
-    },
-    {
-      "filer": "Henry Samueli",
-      "form": "Form 4",
-      "change": "Sold $250 million of Broadcom stock",
-      "direction": "down"
     }
   ],
   "watch": [
-    "Dec. 30: Christian Dior shareholders vote on the Agache merger that could lead to a tender offer for the shares Bernard Arnault's family doesn't already own.",
-    "SpaceX's next Starship flight, which the company is targeting for this weekend, aiming to catch the booster for the first time this year.",
-    "Whether GM's leadership changes take effect as planned on Jan. 11, 2027.",
-    "Oracle's free cash flow trend, which the company says should turn positive in the second half of fiscal 2028."
+    "Dec. 23: the cash tender-offer price for Christian Dior's Agache merger is set after market close.",
+    "Dec. 30: Christian Dior shareholders vote on folding Agache into the company, part of the Arnault family's holding-structure overhaul.",
+    "January 2027: Pemex payments begin on Carlos Slim's Grupo Carso's Ixachi drilling deal; Carso expects 12 of 32 wells producing by then.",
+    "Around January 2027: China's nine-month freeze on new vendors for PDD's discount-shopping unit, imposed in April 2026, is due to lift."
   ],
   "quickHits": [
-    "Koch, Inc. sold another $777,000 of Compass Minerals shares over Dec. 15-16, continuing its recent selling in the stock.",
-    "Miriam Adelson's family trusts restructured their Las Vegas Sands holdings in a no-cost share transfer disclosed Dec. 17; the family's combined stake was unchanged at 64.3%.",
-    "Fidelity's Abigail Johnson disclosed a $4.9 million sale of Beam Therapeutics shares in a Form 4 filed Dec. 18.",
-    "Israel Englander's Millennium Management disclosed a new 5.1% stake in Spruce Biosciences in a Schedule 13G filed Dec. 18."
+    "Fidelity's Abigail Johnson sold about $4.9 million of Beam Therapeutics stock on Dec. 16, an SEC filing shows.",
+    "Celsius Holdings, in which Li Ka-shing's family holds a stake, rose 3.5% on Dec. 18 after BTIG initiated coverage with a Buy rating and Citi raised its price target to $48."
   ],
   "memo": [
-    "Berkshire's steady buildup in Delta shows even out-of-favor sectors can look attractive if the price and balance sheet are right -- Abel is doing it in the open, in public filings, a few million dollars at a time.",
-    "Pre-set trading plans (Rule 10b5-1) let founders and executives sell large stakes on a predictable schedule rather than in one-off headline-making blocks -- worth building into any founder liquidity plan.",
-    "Oracle's quarter is a reminder that AI infrastructure demand is still concentrated in a handful of customers; betting the balance sheet on that demand continuing is a real risk, not just an opportunity."
+    "Moving ownership between family trusts, as the Adelsons did this week, still leaves a public paper trail through SEC filings — plan for that visibility, not just the tax result.",
+    "A big supply-chain commitment, like Apple's $8.5 billion with Micron, is often a growth story for whoever's on the other end of the deal well before it shows up in the buyer's own numbers.",
+    "State attorneys general, not just federal regulators, are now pushing AI safety rules through the courts — worth watching if your business builds on top of a third-party AI model."
+  ],
+  "movers": [
+    {
+      "ticker": "CELH",
+      "date": "2026-12-18",
+      "changePct": 3.5281,
+      "why": "Celsius Holdings rose 3.5% after BTIG started positive coverage of the stock and Citi raised its price target to $48.",
+      "sourceName": "Finviz",
+      "sourceUrl": "https://finviz.com/news/435188/why-is-celsius-holdings-stock-rising-today"
+    }
   ],
   "ledger": null
 }
