@@ -1,26 +1,13 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "inputs": {
-    "filingsGenerated": "2026-12-20T15:23:03.422Z",
-    "pricesGenerated": "2026-12-20T15:26:43.975Z",
+    "filingsGenerated": "2026-12-21T19:18:47.982Z",
+    "pricesGenerated": "2026-12-21T19:23:10.627Z",
     "peopleAsOf": "2026-09-24T21:15-04:00",
-    "editions": 71
+    "editions": 72
   },
-  "note": "Estimated; partial. Dollar values are shares × reported price on Form 4 filings for the tracked people (only the newest 60 of 86 Form 4s in the last 90 days are read in detail). Buys are open-market purchases (code P) and sales are open-market sales (code S). Grants, gifts, option exercises, tax withholding and other codes are counted separately as \"other\". Amendments (4/A) are skipped and identical lines filed by more than one tracked person are counted once in the totals. Weeks use the Form 4 period of report.",
+  "note": "Estimated; partial. Dollar values are shares × reported price on Form 4 filings for the tracked people (only the newest 60 of 83 Form 4s in the last 90 days are read in detail). Buys are open-market purchases (code P) and sales are open-market sales (code S). Grants, gifts, option exercises, tax withholding and other codes are counted separately as \"other\". Amendments (4/A) are skipped and identical lines filed by more than one tracked person are counted once in the totals. Weeks use the Form 4 period of report.",
   "weeks": [
-    {
-      "week": "2026-W40",
-      "start": "2026-09-28",
-      "end": "2026-10-04",
-      "buy": 0,
-      "sell": 0,
-      "net": 0,
-      "other": 0,
-      "buyCount": 0,
-      "sellCount": 0,
-      "otherCount": 0,
-      "unpriced": 0
-    },
     {
       "week": "2026-W41",
       "start": "2026-10-05",
@@ -163,18 +150,31 @@
       "sellCount": 5,
       "otherCount": 3,
       "unpriced": 0
+    },
+    {
+      "week": "2026-W52",
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "buy": 0,
+      "sell": 0,
+      "net": 0,
+      "other": 0,
+      "buyCount": 0,
+      "sellCount": 0,
+      "otherCount": 0,
+      "unpriced": 0
     }
   ],
   "last7": {
-    "from": "2026-12-14",
-    "to": "2026-12-20",
+    "from": "2026-12-15",
+    "to": "2026-12-21",
     "buy": 308416553,
-    "sell": 313126914,
-    "net": -4710361,
+    "sell": 63120691,
+    "net": 245295862,
     "other": 0,
     "buyCount": 1,
-    "sellCount": 5,
-    "otherCount": 3,
+    "sellCount": 3,
+    "otherCount": 2,
     "unpriced": 0
   },
   "sectors": [
@@ -546,7 +546,7 @@
     }
   ],
   "coverage": {
-    "form4Filings": 86,
+    "form4Filings": 83,
     "form4Parsed": 60,
     "windowDays": 90
   }
