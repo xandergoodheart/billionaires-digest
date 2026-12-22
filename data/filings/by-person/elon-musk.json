@@ -1,7 +1,51 @@
 {
-  "generated": "2026-12-21T19:18:47.982Z",
+  "generated": "2026-12-22T17:04:21.453Z",
   "windowDays": 90,
   "person": "Elon Musk",
   "personSlug": "elon-musk",
-  "filings": []
+  "filings": [
+    {
+      "cik": "0001494730",
+      "filer": "Musk Elon",
+      "form": "4",
+      "filed": "2026-12-21",
+      "reportDate": "2026-12-18",
+      "accession": "0001104659-26-139807",
+      "url": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926139807/xslF345X06/tm2632362-1_4seq1.xml",
+      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926139807/0001104659-26-139807-index.htm",
+      "description": "OWNERSHIP DOCUMENT",
+      "person": "Elon Musk",
+      "personSlug": "elon-musk",
+      "form4": {
+        "issuer": "SPACE EXPLORATION TECHNOLOGIES CORP",
+        "ticker": "SPCX",
+        "summary": [
+          {
+            "issuer": "SPACE EXPLORATION TECHNOLOGIES CORP",
+            "ticker": "SPCX",
+            "securityTitle": "Class A Common Stock",
+            "code": "G",
+            "codeLabel": "Gift",
+            "shares": 10000000,
+            "direction": "flat",
+            "transactions": 1
+          }
+        ],
+        "transactionCount": 1,
+        "transactions": [
+          {
+            "securityTitle": "Class A Common Stock",
+            "date": "2026-12-18",
+            "code": "G",
+            "codeLabel": "Gift",
+            "shares": 10000000,
+            "price": 0,
+            "acquiredDisposed": "D",
+            "sharesOwnedFollowing": 832091670,
+            "direction": "flat"
+          }
+        ]
+      }
+    }
+  ]
 }

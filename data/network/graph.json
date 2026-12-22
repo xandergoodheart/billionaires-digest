@@ -1,6 +1,6 @@
 {
   "asOf": "2026-09-24T21:15-04:00",
-  "stakeAsOf": "2026-12-21",
+  "stakeAsOf": "2026-12-22",
   "source": "Built from each person's profile (data/people): companies they control or hold stakes in, plus private deals that name a company another person holds.",
   "rule": "Two people are linked when they currently hold the same company (holdings described as sold, exited or historical, and note rows, are left out). Companies match by ticker (exchange prefix removed; GOOG counted as GOOGL, BRK.A as BRK.B), otherwise by company name without corporate suffixes and notes. A private deal links two people only when its text names, word for word, a company the other person holds.",
   "viewBox": [
@@ -15,242 +15,242 @@
       "name": "Elon Musk",
       "rank": 1,
       "sector": "Aerospace",
-      "worth": 1251.66,
-      "worthText": "$1.3T",
+      "worth": 1219.53,
+      "worthText": "$1.2T",
       "r": 26,
-      "x": 627.4,
-      "y": 286
+      "x": 519.3,
+      "y": 419.9
     },
     {
       "slug": "jeff-bezos",
       "name": "Jeff Bezos",
       "rank": 2,
       "sector": "AI & tech",
-      "worth": 255.89,
-      "worthText": "$255.9B",
-      "r": 16.7,
-      "x": 494.1,
-      "y": 319.3
+      "worth": 257.23,
+      "worthText": "$257.2B",
+      "r": 16.8,
+      "x": 442.9,
+      "y": 474.4
     },
     {
       "slug": "mark-zuckerberg",
       "name": "Mark Zuckerberg",
       "rank": 3,
       "sector": "AI & tech",
-      "worth": 247.18,
-      "worthText": "$247.2B",
-      "r": 16.6,
-      "x": 399.6,
-      "y": 590.2
+      "worth": 249.84,
+      "worthText": "$249.8B",
+      "r": 16.7,
+      "x": 394.8,
+      "y": 407.3
     },
     {
       "slug": "sergey-brin",
       "name": "Sergey Brin",
       "rank": 4,
       "sector": "AI & tech",
-      "worth": 206.36,
-      "worthText": "$206.4B",
-      "r": 15.9,
-      "x": 208.9,
-      "y": 356.4
+      "worth": 204.99,
+      "worthText": "$205B",
+      "r": 16,
+      "x": 207.2,
+      "y": 310
     },
     {
       "slug": "warren-buffett",
       "name": "Warren Buffett",
       "rank": 5,
       "sector": "Finance",
-      "worth": 162.69,
-      "worthText": "$162.7B",
-      "r": 15.1,
-      "x": 463.3,
-      "y": 503.1
+      "worth": 164.51,
+      "worthText": "$164.5B",
+      "r": 15.2,
+      "x": 364.1,
+      "y": 481.9
     },
     {
       "slug": "larry-ellison",
       "name": "Larry Ellison",
       "rank": 6,
       "sector": "AI & tech",
-      "worth": 140.11,
-      "worthText": "$140.1B",
-      "r": 14.7,
-      "x": 632.9,
-      "y": 509.7
+      "worth": 134.13,
+      "worthText": "$134.1B",
+      "r": 14.6,
+      "x": 668.9,
+      "y": 499.6
     },
     {
       "slug": "bill-gates",
       "name": "Bill Gates",
       "rank": 8,
       "sector": "AI & tech",
-      "worth": 61.23,
-      "worthText": "$61.2B",
+      "worth": 61.78,
+      "worthText": "$61.8B",
       "r": 12.8,
-      "x": 583.5,
-      "y": 363.7
+      "x": 580.6,
+      "y": 573.1
     },
     {
       "slug": "andreas-von-bechtolsheim-family",
       "name": "Andreas von Bechtolsheim & family",
       "rank": 9,
       "sector": "AI & tech",
-      "worth": 42.35,
-      "worthText": "$42.3B",
+      "worth": 41.1,
+      "worthText": "$41.1B",
       "r": 12.1,
-      "x": 280.3,
-      "y": 534.8
+      "x": 249.1,
+      "y": 474.2
     },
     {
       "slug": "henry-samueli",
       "name": "Henry Samueli",
       "rank": 10,
       "sector": "AI & tech",
-      "worth": 33.82,
-      "worthText": "$33.8B",
+      "worth": 32.79,
+      "worthText": "$32.8B",
       "r": 11.8,
-      "x": 278.4,
-      "y": 278
+      "x": 304.9,
+      "y": 403.9
     },
     {
       "slug": "eric-schmidt",
       "name": "Eric Schmidt",
       "rank": 13,
       "sector": "AI & tech",
-      "worth": 14.13,
-      "worthText": "$14.1B",
+      "worth": 14.03,
+      "worthText": "$14B",
       "r": 10.8,
-      "x": 312.9,
-      "y": 451.1
+      "x": 284.3,
+      "y": 234.5
     },
     {
       "slug": "jensen-huang",
       "name": "Jensen Huang",
       "rank": 15,
       "sector": "AI & tech",
-      "worth": 9.9,
-      "worthText": "$9.9B",
+      "worth": 9.42,
+      "worthText": "$9.4B",
       "r": 10.5,
-      "x": 414.6,
-      "y": 230.2
+      "x": 389.5,
+      "y": 83.3
     },
     {
       "slug": "masayoshi-son",
       "name": "Masayoshi Son",
       "rank": 16,
       "sector": "AI & tech",
-      "worth": 8.11,
-      "worthText": "$8.1B",
+      "worth": 7.83,
+      "worthText": "$7.8B",
       "r": 10.4,
-      "x": 452.1,
-      "y": 125.7
+      "x": 522.5,
+      "y": 56
     },
     {
       "slug": "li-ka-shing",
       "name": "Li Ka-shing",
       "rank": 17,
       "sector": "Other",
-      "worth": 6.16,
+      "worth": 6.23,
       "worthText": "$6.2B",
       "r": 10.2,
-      "x": 713.9,
-      "y": 330.7
+      "x": 725.7,
+      "y": 252
     },
     {
       "slug": "melinda-french-gates",
       "name": "Melinda French Gates",
       "rank": 18,
       "sector": "AI & tech",
-      "worth": 2.43,
+      "worth": 2.44,
       "worthText": "$2.4B",
-      "r": 9.7,
-      "x": 598.7,
-      "y": 176.4
+      "r": 9.8,
+      "x": 481.2,
+      "y": 665.2
     },
     {
       "slug": "idan-ofer",
       "name": "Idan Ofer",
       "rank": 19,
       "sector": "Industrials",
-      "worth": 2.15,
-      "worthText": "$2.1B",
+      "worth": 2.17,
+      "worthText": "$2.2B",
       "r": 9.7,
-      "x": 801.6,
-      "y": 232.5
+      "x": 830.9,
+      "y": 281.7
     },
     {
       "slug": "ma-huateng",
       "name": "Ma Huateng",
       "rank": 21,
       "sector": "AI & tech",
-      "worth": 1.4,
+      "worth": 1.39,
       "worthText": "$1.4B",
       "r": 9.6,
-      "x": 804.1,
-      "y": 331.9
+      "x": 683.2,
+      "y": 320.9
     },
     {
       "slug": "gina-rinehart",
       "name": "Gina Rinehart",
       "rank": 22,
       "sector": "Industrials",
-      "worth": 1.35,
+      "worth": 1.37,
       "worthText": "$1.4B",
       "r": 9.6,
-      "x": 573,
-      "y": 447.1
+      "x": 554.7,
+      "y": 212.8
     },
     {
       "slug": "steve-ballmer",
       "name": "Steve Ballmer",
       "rank": 23,
       "sector": "AI & tech",
-      "worth": 1.29,
+      "worth": 1.26,
       "worthText": "$1.3B",
       "r": 9.5,
-      "x": 714.5,
-      "y": 497.3
+      "x": 392,
+      "y": 610.8
     },
     {
       "slug": "giancarlo-devasini",
       "name": "Giancarlo Devasini",
       "rank": 24,
       "sector": "Finance",
-      "worth": 0.77,
-      "worthText": "$769M",
+      "worth": 0.74,
+      "worthText": "$737.9M",
       "r": 9.4,
-      "x": 945.3,
-      "y": 352.4
+      "x": 896.8,
+      "y": 451.3
     },
     {
       "slug": "charles-koch-family",
       "name": "Charles Koch & family",
       "rank": 25,
       "sector": "Industrials",
-      "worth": 0.72,
-      "worthText": "$722.3M",
+      "worth": 0.71,
+      "worthText": "$705.5M",
       "r": 9.4,
-      "x": 202.1,
-      "y": 443.1
+      "x": 200,
+      "y": 398.4
     },
     {
       "slug": "peter-thiel",
       "name": "Peter Thiel",
       "rank": 27,
       "sector": "AI & tech",
-      "worth": 0.42,
-      "worthText": "$417.4M",
+      "worth": 0.41,
+      "worthText": "$408.2M",
       "r": 9.3,
-      "x": 484.4,
-      "y": 413
+      "x": 593.3,
+      "y": 325.1
     },
     {
       "slug": "eduardo-saverin",
       "name": "Eduardo Saverin",
       "rank": 28,
       "sector": "AI & tech",
-      "worth": 0.2,
-      "worthText": "$198.3M",
+      "worth": 0.19,
+      "worthText": "$192.7M",
       "r": 9.2,
-      "x": 542.7,
-      "y": 537.4
+      "x": 597.2,
+      "y": 434.3
     },
     {
       "slug": "alain-wertheimer",
@@ -260,8 +260,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 503.9,
-      "y": 187.5
+      "x": 671.9,
+      "y": 152.8
     },
     {
       "slug": "alice-walton",
@@ -271,8 +271,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 184.5,
-      "y": 541.4
+      "x": 317.1,
+      "y": 551.3
     },
     {
       "slug": "bernard-arnault-family",
@@ -282,8 +282,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 137.2,
-      "y": 168.7
+      "x": 213.2,
+      "y": 150.1
     },
     {
       "slug": "david-sun",
@@ -293,8 +293,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 81,
-      "y": 287.4
+      "x": 108.3,
+      "y": 317.9
     },
     {
       "slug": "david-tepper",
@@ -304,8 +304,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 403.7,
-      "y": 385.7
+      "x": 430.3,
+      "y": 274.9
     },
     {
       "slug": "elaine-marshall-family",
@@ -315,8 +315,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 178.1,
-      "y": 268.8
+      "x": 145.6,
+      "y": 230
     },
     {
       "slug": "francois-pinault-family",
@@ -326,8 +326,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 243.2,
-      "y": 174.6
+      "x": 308.4,
+      "y": 118.4
     },
     {
       "slug": "francoise-bettencourt-meyers-family",
@@ -337,8 +337,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 382.5,
-      "y": 72.8
+      "x": 481.1,
+      "y": 129.2
     },
     {
       "slug": "gautam-adani",
@@ -348,8 +348,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 664.4,
-      "y": 84.7
+      "x": 788.5,
+      "y": 167.8
     },
     {
       "slug": "gerard-wertheimer",
@@ -359,8 +359,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 546.8,
-      "y": 71.2
+      "x": 629.6,
+      "y": 238
     },
     {
       "slug": "gianluigi-aponte",
@@ -370,8 +370,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 883,
-      "y": 243.4
+      "x": 884.9,
+      "y": 345.5
     },
     {
       "slug": "greg-brockman",
@@ -381,8 +381,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 548.7,
-      "y": 262.1
+      "x": 476.5,
+      "y": 205.6
     },
     {
       "slug": "he-xiangjian-family",
@@ -392,8 +392,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 870,
-      "y": 396.4
+      "x": 804.3,
+      "y": 429.6
     },
     {
       "slug": "jack-ma",
@@ -403,8 +403,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 673.9,
-      "y": 403.4
+      "x": 671.4,
+      "y": 402.5
     },
     {
       "slug": "jacqueline-mars",
@@ -414,8 +414,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 597.9,
-      "y": 621.3
+      "x": 707.8,
+      "y": 70.4
     },
     {
       "slug": "jean-louis-van-der-velde",
@@ -425,8 +425,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 900.4,
-      "y": 495.8
+      "x": 751.9,
+      "y": 498.2
     },
     {
       "slug": "jeff-yass",
@@ -436,8 +436,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 697.4,
-      "y": 636.3
+      "x": 682,
+      "y": 622.6
     },
     {
       "slug": "jim-walton-family",
@@ -447,8 +447,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 305.5,
-      "y": 621
+      "x": 464.8,
+      "y": 564.9
     },
     {
       "slug": "john-mars",
@@ -458,8 +458,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 475.8,
-      "y": 648.8
+      "x": 590.1,
+      "y": 117.8
     },
     {
       "slug": "john-tu",
@@ -469,8 +469,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 101.1,
-      "y": 462.6
+      "x": 146.1,
+      "y": 488.2
     },
     {
       "slug": "julia-koch-family",
@@ -480,8 +480,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 53.9,
-      "y": 378.7
+      "x": 65.3,
+      "y": 394.7
     },
     {
       "slug": "larry-page",
@@ -491,8 +491,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 389.7,
-      "y": 309.9
+      "x": 372.3,
+      "y": 318
     },
     {
       "slug": "liang-wenfeng",
@@ -502,8 +502,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 682.5,
-      "y": 225.8
+      "x": 522.2,
+      "y": 309.6
     },
     {
       "slug": "lukas-walton",
@@ -513,8 +513,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 297.4,
-      "y": 377.8
+      "x": 457.1,
+      "y": 371.4
     },
     {
       "slug": "mackenzie-scott",
@@ -524,8 +524,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 338.2,
-      "y": 207.9
+      "x": 291.7,
+      "y": 324.4
     },
     {
       "slug": "mark-mateschitz",
@@ -535,8 +535,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 286.9,
-      "y": 92.9
+      "x": 370.7,
+      "y": 193.7
     },
     {
       "slug": "paolo-ardoino",
@@ -546,8 +546,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 788.6,
-      "y": 435.6
+      "x": 766.2,
+      "y": 362.5
     },
     {
       "slug": "rafaela-aponte-diamant",
@@ -557,8 +557,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 743.9,
-      "y": 161.9
+      "x": 873.4,
+      "y": 196
     },
     {
       "slug": "rob-walton-family",
@@ -568,8 +568,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 382.8,
-      "y": 496.2
+      "x": 541.5,
+      "y": 503.8
     },
     {
       "slug": "vinod-adani",
@@ -579,8 +579,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 825.5,
-      "y": 120.7
+      "x": 934.7,
+      "y": 263.7
     },
     {
       "slug": "zhang-yiming",
@@ -590,8 +590,8 @@
       "worth": 0,
       "worthText": "",
       "r": 9,
-      "x": 802.9,
-      "y": 552.5
+      "x": 822.2,
+      "y": 556.5
     }
   ],
   "edges": [
