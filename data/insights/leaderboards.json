@@ -1,25 +1,48 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "inputs": {
-    "filingsGenerated": "2026-12-22T17:04:21.453Z",
-    "pricesGenerated": "2026-12-22T17:08:07.805Z",
+    "filingsGenerated": "2026-12-23T16:48:06.792Z",
+    "pricesGenerated": "2026-12-23T16:51:50.375Z",
     "peopleAsOf": "2026-09-24T21:15-04:00",
-    "editions": 73
+    "editions": 74
   },
   "gainers": [
     {
-      "name": "Mark Zuckerberg",
-      "slug": "mark-zuckerberg",
-      "sector": "AI & tech",
-      "estDailyChange": 2878157895,
-      "coverage": 0.938,
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "sector": "Aerospace",
+      "estDailyChange": 47200101419,
+      "coverage": 1.387,
       "holdings": [
         {
-          "ticker": "META",
-          "shares": 341823978,
-          "change": 8.42,
-          "estChange": 2878157895,
-          "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm"
+          "ticker": "TSLA",
+          "shares": 699580882,
+          "change": -0.7,
+          "estChange": -489706617,
+          "source": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926075203/0001104659-26-075203-index.htm"
+        },
+        {
+          "ticker": "SPCX",
+          "shares": 6418547515,
+          "change": 7.43,
+          "estChange": 47689808036,
+          "source": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926095936/0001104659-26-095936-index.htm"
+        }
+      ]
+    },
+    {
+      "name": "Michael Dell",
+      "slug": "michael-dell",
+      "sector": "AI & tech",
+      "estDailyChange": 876726474,
+      "coverage": 0.352,
+      "holdings": [
+        {
+          "ticker": "DELL",
+          "shares": 265674689,
+          "change": 3.3,
+          "estChange": 876726474,
+          "source": "https://www.sec.gov/Archives/edgar/data/908724/000112329226000125/0001123292-26-000125-index.htm"
         }
       ]
     },
@@ -27,38 +50,133 @@
       "name": "Warren Buffett",
       "slug": "warren-buffett",
       "sector": "Finance",
-      "estDailyChange": 975360714,
-      "coverage": 1.144,
+      "estDailyChange": 785177179,
+      "coverage": 1.155,
       "holdings": [
         {
           "ticker": "BRK.A",
           "shares": 188290,
-          "change": 5180.07,
-          "estChange": 975355380,
+          "change": 4170.02,
+          "estChange": 785173066,
           "source": "https://www.sec.gov/Archives/edgar/data/315090/000119312526304838/primary_doc.xml"
         },
         {
           "ticker": "BRK.B",
           "shares": 1162,
-          "change": 4.59,
-          "estChange": 5334,
+          "change": 3.54,
+          "estChange": 4113,
           "source": "https://www.sec.gov/Archives/edgar/data/315090/000119312526304838/primary_doc.xml"
         }
       ]
     },
     {
-      "name": "Jeff Bezos",
-      "slug": "jeff-bezos",
+      "name": "Andreas von Bechtolsheim & family",
+      "slug": "andreas-von-bechtolsheim-family",
       "sector": "AI & tech",
-      "estDailyChange": 969443273,
-      "coverage": 0.697,
+      "estDailyChange": 588159667,
+      "coverage": 1.021,
       "holdings": [
         {
-          "ticker": "AMZN",
-          "shares": 950434581,
-          "change": 1.02,
-          "estChange": 969443273,
-          "source": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm"
+          "ticker": "ANET",
+          "shares": 183799896,
+          "change": 3.2,
+          "estChange": 588159667,
+          "source": "https://www.sec.gov/Archives/edgar/data/1596532/000119312526158942/d66465ddef14a.htm"
+        }
+      ]
+    },
+    {
+      "name": "Henry Samueli",
+      "slug": "henry-samueli",
+      "sector": "AI & tech",
+      "estDailyChange": 545014455,
+      "coverage": 1.019,
+      "holdings": [
+        {
+          "ticker": "AVGO",
+          "shares": 85559569,
+          "change": 6.37,
+          "estChange": 545014455,
+          "source": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm"
+        }
+      ]
+    },
+    {
+      "name": "Bill Gates",
+      "slug": "bill-gates",
+      "sector": "AI & tech",
+      "estDailyChange": 399247963,
+      "coverage": 0.544,
+      "holdings": [
+        {
+          "ticker": "RSG",
+          "shares": 116166330,
+          "change": 1.67,
+          "estChange": 193997771,
+          "source": "https://www.sec.gov/Archives/edgar/data/1052192/000110465926106327/primary_doc.xml"
+        },
+        {
+          "ticker": "AN",
+          "shares": 7062629,
+          "change": 0.95,
+          "estChange": 6709498,
+          "source": "https://www.sec.gov/Archives/edgar/data/1052192/000110465926055650/primary_doc.xml"
+        },
+        {
+          "ticker": "FMX",
+          "shares": 27887350,
+          "change": 0.45,
+          "estChange": 12549308,
+          "source": "https://www.sec.gov/Archives/edgar/data/1052192/000110465926039230/primary_doc.xml"
+        },
+        {
+          "ticker": "BRK.B",
+          "shares": 14689844,
+          "change": 3.54,
+          "estChange": 52002048,
+          "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097175/infotable.xml"
+        },
+        {
+          "ticker": "CAT",
+          "shares": 6353614,
+          "change": 2.12,
+          "estChange": 13469662,
+          "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097175/infotable.xml"
+        },
+        {
+          "ticker": "CNI",
+          "shares": 51826786,
+          "change": 1.32,
+          "estChange": 68411358,
+          "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097175/infotable.xml"
+        },
+        {
+          "ticker": "WM",
+          "shares": 26720744,
+          "change": 1.51,
+          "estChange": 40348323,
+          "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097175/infotable.xml"
+        },
+        {
+          "ticker": "DE",
+          "shares": 3557378,
+          "change": 2.38,
+          "estChange": 8466560,
+          "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097175/infotable.xml"
+        },
+        {
+          "ticker": "ECL",
+          "shares": 5218044,
+          "change": 0.62,
+          "estChange": 3235187,
+          "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097175/infotable.xml"
+        },
+        {
+          "ticker": "MXF",
+          "shares": 647198,
+          "change": 0.09,
+          "estChange": 58248,
+          "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097179/xslSCHEDULE_13G_X02/primary_doc.xml"
         }
       ]
     },
@@ -66,13 +184,13 @@
       "name": "Rob Walton & family",
       "slug": "rob-walton-family",
       "sector": "Luxury & retail",
-      "estDailyChange": 607596000,
+      "estDailyChange": 354288000,
       "coverage": 1,
       "holdings": [
         {
           "ticker": "WMT",
-          "change": 0.56,
-          "estChange": 607596000,
+          "change": 0.33,
+          "estChange": 354288000,
           "source": "https://www.sec.gov/Archives/edgar/data/1535243/000114036126007628/xslSCHEDULE_13D_X01/primary_doc.xml"
         }
       ]
@@ -81,13 +199,13 @@
       "name": "Jim Walton & family",
       "slug": "jim-walton-family",
       "sector": "Luxury & retail",
-      "estDailyChange": 592866400,
+      "estDailyChange": 345699200,
       "coverage": 1,
       "holdings": [
         {
           "ticker": "WMT",
-          "change": 0.56,
-          "estChange": 592866400,
+          "change": 0.33,
+          "estChange": 345699200,
           "source": "https://www.sec.gov/Archives/edgar/data/1535243/000114036126007628/xslSCHEDULE_13D_X01/primary_doc.xml"
         }
       ]
@@ -96,253 +214,14 @@
       "name": "Alice Walton",
       "slug": "alice-walton",
       "sector": "Luxury & retail",
-      "estDailyChange": 545915800,
+      "estDailyChange": 318322400,
       "coverage": 1,
       "holdings": [
         {
           "ticker": "WMT",
-          "change": 0.56,
-          "estChange": 545915800,
+          "change": 0.33,
+          "estChange": 318322400,
           "source": "https://www.sec.gov/Archives/edgar/data/1535243/000114036126007628/xslSCHEDULE_13D_X01/primary_doc.xml"
-        }
-      ]
-    },
-    {
-      "name": "Bill Gates",
-      "slug": "bill-gates",
-      "sector": "AI & tech",
-      "estDailyChange": 445942749,
-      "coverage": 0.541,
-      "holdings": [
-        {
-          "ticker": "RSG",
-          "shares": 116166330,
-          "change": 2.97,
-          "estChange": 345014000,
-          "source": "https://www.sec.gov/Archives/edgar/data/1052192/000110465926106327/primary_doc.xml"
-        },
-        {
-          "ticker": "AN",
-          "shares": 7062629,
-          "change": 0.26,
-          "estChange": 1836284,
-          "source": "https://www.sec.gov/Archives/edgar/data/1052192/000110465926055650/primary_doc.xml"
-        },
-        {
-          "ticker": "FMX",
-          "shares": 27887350,
-          "change": 0.61,
-          "estChange": 17011284,
-          "source": "https://www.sec.gov/Archives/edgar/data/1052192/000110465926039230/primary_doc.xml"
-        },
-        {
-          "ticker": "BRK.B",
-          "shares": 14689844,
-          "change": 4.59,
-          "estChange": 67426384,
-          "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097175/infotable.xml"
-        },
-        {
-          "ticker": "CAT",
-          "shares": 6353614,
-          "change": -12.31,
-          "estChange": -78212988,
-          "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097175/infotable.xml"
-        },
-        {
-          "ticker": "CNI",
-          "shares": 51826786,
-          "change": 0.15,
-          "estChange": 7774018,
-          "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097175/infotable.xml"
-        },
-        {
-          "ticker": "WM",
-          "shares": 26720744,
-          "change": 3,
-          "estChange": 80162232,
-          "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097175/infotable.xml"
-        },
-        {
-          "ticker": "DE",
-          "shares": 3557378,
-          "change": 1.15,
-          "estChange": 4090985,
-          "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097175/infotable.xml"
-        },
-        {
-          "ticker": "ECL",
-          "shares": 5218044,
-          "change": 0.14,
-          "estChange": 730526,
-          "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097175/infotable.xml"
-        },
-        {
-          "ticker": "MXF",
-          "shares": 647198,
-          "change": 0.17,
-          "estChange": 110024,
-          "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926097179/xslSCHEDULE_13G_X02/primary_doc.xml"
-        }
-      ]
-    },
-    {
-      "name": "Lyndal Stephens Greth & family",
-      "slug": "lyndal-stephens-greth-family",
-      "sector": "Energy",
-      "estDailyChange": 164990899,
-      "coverage": 0.386,
-      "holdings": [
-        {
-          "ticker": "FANG",
-          "shares": 64957047,
-          "change": 2.54,
-          "estChange": 164990899,
-          "source": "https://www.sec.gov/Archives/edgar/data/1539838/000114036126037012/primary_doc.xml"
-        }
-      ]
-    },
-    {
-      "name": "Lakshmi Mittal",
-      "slug": "lakshmi-mittal",
-      "sector": "Industrials",
-      "estDailyChange": 17007628,
-      "coverage": 0.616,
-      "holdings": [
-        {
-          "ticker": "MT",
-          "shares": 340152563,
-          "change": 0.05,
-          "estChange": 17007628,
-          "source": "https://www.sec.gov/Archives/edgar/data/1243429/000199937126006457/xslSCHEDULE_13D_X02/primary_doc.xml"
-        }
-      ]
-    }
-  ],
-  "losers": [
-    {
-      "name": "Elon Musk",
-      "slug": "elon-musk",
-      "sector": "Aerospace",
-      "estDailyChange": -28530389986,
-      "coverage": 1.314,
-      "holdings": [
-        {
-          "ticker": "TSLA",
-          "shares": 699580882,
-          "change": -2.89,
-          "estChange": -2021788749,
-          "source": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926075203/0001104659-26-075203-index.htm"
-        },
-        {
-          "ticker": "SPCX",
-          "shares": 6418547515,
-          "change": -4.13,
-          "estChange": -26508601237,
-          "source": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926095936/0001104659-26-095936-index.htm"
-        }
-      ]
-    },
-    {
-      "name": "Larry Ellison",
-      "slug": "larry-ellison",
-      "sector": "AI & tech",
-      "estDailyChange": -5361367941,
-      "coverage": 0.729,
-      "holdings": [
-        {
-          "ticker": "ORCL",
-          "shares": 1152982353,
-          "change": -4.65,
-          "estChange": -5361367941,
-          "source": "https://www.sec.gov/Archives/edgar/data/901999/000119312524030128/d751202dsc13ga.htm"
-        }
-      ]
-    },
-    {
-      "name": "Michael Dell",
-      "slug": "michael-dell",
-      "sector": "AI & tech",
-      "estDailyChange": -3583951555,
-      "coverage": 0.343,
-      "holdings": [
-        {
-          "ticker": "DELL",
-          "shares": 265674689,
-          "change": -13.49,
-          "estChange": -3583951555,
-          "source": "https://www.sec.gov/Archives/edgar/data/908724/000112329226000125/0001123292-26-000125-index.htm"
-        }
-      ]
-    },
-    {
-      "name": "Sergey Brin",
-      "slug": "sergey-brin",
-      "sector": "AI & tech",
-      "estDailyChange": -1831115131,
-      "coverage": 0.793,
-      "holdings": [
-        {
-          "ticker": "GOOGL",
-          "shares": 358939978,
-          "change": -2.73,
-          "estChange": -979906140,
-          "source": "https://www.stocktitan.net/sec-filings/GOOG/schedule-13g-a-alphabet-inc-amended-passive-investment-disclosure-04bcd9a665cb.html"
-        },
-        {
-          "ticker": "GOOG",
-          "shares": 359159912,
-          "change": -2.37,
-          "estChange": -851208991,
-          "source": "https://www.sec.gov/Archives/edgar/data/1295032/000119312526345383/ownership.xml"
-        }
-      ]
-    },
-    {
-      "name": "Henry Samueli",
-      "slug": "henry-samueli",
-      "sector": "AI & tech",
-      "estDailyChange": -1416010867,
-      "coverage": 0.988,
-      "holdings": [
-        {
-          "ticker": "AVGO",
-          "shares": 85559569,
-          "change": -16.55,
-          "estChange": -1416010867,
-          "source": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm"
-        }
-      ]
-    },
-    {
-      "name": "Andreas von Bechtolsheim & family",
-      "slug": "andreas-von-bechtolsheim-family",
-      "sector": "AI & tech",
-      "estDailyChange": -1299465265,
-      "coverage": 0.995,
-      "holdings": [
-        {
-          "ticker": "ANET",
-          "shares": 183799896,
-          "change": -7.07,
-          "estChange": -1299465265,
-          "source": "https://www.sec.gov/Archives/edgar/data/1596532/000119312526158942/d66465ddef14a.htm"
-        }
-      ]
-    },
-    {
-      "name": "Eric Schmidt",
-      "slug": "eric-schmidt",
-      "sector": "AI & tech",
-      "estDailyChange": -133247434,
-      "coverage": 0.368,
-      "holdings": [
-        {
-          "ticker": "GOOGL",
-          "shares": 48808584,
-          "change": -2.73,
-          "estChange": -133247434,
-          "source": "https://www.sec.gov/Archives/edgar/data/1242463/000095017025109161/primary_doc.xml"
         }
       ]
     },
@@ -350,64 +229,169 @@
       "name": "Len Blavatnik",
       "slug": "len-blavatnik",
       "sector": "Media",
-      "estDailyChange": -38602408,
-      "coverage": 0.572,
+      "estDailyChange": 63626542,
+      "coverage": 0.577,
       "holdings": [
         {
           "ticker": "WMG",
           "shares": 374517252,
-          "change": 0.06,
-          "estChange": 22471035,
+          "change": 0.29,
+          "estChange": 108610003,
           "source": "https://www.sec.gov/Archives/edgar/data/1319161/000114036126001664/ny20057694x1_def14a.htm"
         },
         {
           "ticker": "LYB",
           "shares": 64435504,
-          "change": 0.32,
-          "estChange": 20619361,
+          "change": -0.45,
+          "estChange": -28995977,
           "source": "https://www.sec.gov/Archives/edgar/data/1489393/000130817926000250/lyb014791-def14a.htm"
         },
         {
           "ticker": "DOCN",
           "shares": 18653451,
-          "change": -3.25,
-          "estChange": -60623716,
+          "change": -0.86,
+          "estChange": -16041968,
           "source": "https://www.sec.gov/Archives/edgar/data/1508226/000119312526337970/primary_doc.xml"
         },
         {
           "ticker": "CHYM",
           "shares": 19601430,
-          "change": -0.31,
-          "estChange": -6076443,
+          "change": 0.55,
+          "estChange": 10780787,
           "source": "https://www.sec.gov/Archives/edgar/data/1508226/000095017025102972/primary_doc.xml"
         },
         {
           "ticker": "CEG",
           "shares": 6276132,
-          "change": -1.75,
-          "estChange": -10983231,
+          "change": -0.84,
+          "estChange": -5271951,
           "source": "https://www.sec.gov/Archives/edgar/data/1868275/000110465926001893/tm2531947-1_s3asr.htm"
         },
         {
           "ticker": "COAG",
           "shares": 4876344,
-          "change": -0.67,
-          "estChange": -3267150,
+          "change": -1.23,
+          "estChange": -5997903,
           "source": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526216973/primary_doc.xml"
         },
         {
           "ticker": "TYGO",
           "shares": 3220645,
-          "change": -0.0114,
-          "estChange": -36715,
+          "change": -0.0503,
+          "estChange": -161998,
           "source": "https://www.sec.gov/Archives/edgar/data/1051856/000119312526245631/primary_doc.xml"
         },
         {
           "ticker": "OPEN",
           "shares": 17638714,
-          "change": -0.04,
-          "estChange": -705549,
+          "change": 0.04,
+          "estChange": 705549,
           "source": "https://www.sec.gov/Archives/edgar/data/1508226/000119312525213929/primary_doc.xml"
+        }
+      ]
+    }
+  ],
+  "losers": [
+    {
+      "name": "Jeff Bezos",
+      "slug": "jeff-bezos",
+      "sector": "AI & tech",
+      "estDailyChange": -1919877854,
+      "coverage": 0.697,
+      "holdings": [
+        {
+          "ticker": "AMZN",
+          "shares": 950434581,
+          "change": -2.02,
+          "estChange": -1919877854,
+          "source": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm"
+        }
+      ]
+    },
+    {
+      "name": "Mark Zuckerberg",
+      "slug": "mark-zuckerberg",
+      "sector": "AI & tech",
+      "estDailyChange": -1849267721,
+      "coverage": 0.932,
+      "holdings": [
+        {
+          "ticker": "META",
+          "shares": 341823978,
+          "change": -5.41,
+          "estChange": -1849267721,
+          "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm"
+        }
+      ]
+    },
+    {
+      "name": "Sergey Brin",
+      "slug": "sergey-brin",
+      "sector": "AI & tech",
+      "estDailyChange": -1335659197,
+      "coverage": 0.795,
+      "holdings": [
+        {
+          "ticker": "GOOGL",
+          "shares": 358939978,
+          "change": -1.89,
+          "estChange": -678396558,
+          "source": "https://www.stocktitan.net/sec-filings/GOOG/schedule-13g-a-alphabet-inc-amended-passive-investment-disclosure-04bcd9a665cb.html"
+        },
+        {
+          "ticker": "GOOG",
+          "shares": 359159912,
+          "change": -1.83,
+          "estChange": -657262639,
+          "source": "https://www.sec.gov/Archives/edgar/data/1295032/000119312526345383/ownership.xml"
+        }
+      ]
+    },
+    {
+      "name": "Larry Ellison",
+      "slug": "larry-ellison",
+      "sector": "AI & tech",
+      "estDailyChange": -1014624471,
+      "coverage": 0.734,
+      "holdings": [
+        {
+          "ticker": "ORCL",
+          "shares": 1152982353,
+          "change": -0.88,
+          "estChange": -1014624471,
+          "source": "https://www.sec.gov/Archives/edgar/data/901999/000119312524030128/d751202dsc13ga.htm"
+        }
+      ]
+    },
+    {
+      "name": "Eric Schmidt",
+      "slug": "eric-schmidt",
+      "sector": "AI & tech",
+      "estDailyChange": -92248224,
+      "coverage": 0.369,
+      "holdings": [
+        {
+          "ticker": "GOOGL",
+          "shares": 48808584,
+          "change": -1.89,
+          "estChange": -92248224,
+          "source": "https://www.sec.gov/Archives/edgar/data/1242463/000095017025109161/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "name": "Lyndal Stephens Greth & family",
+      "slug": "lyndal-stephens-greth-family",
+      "sector": "Energy",
+      "estDailyChange": -4546993,
+      "coverage": 0.385,
+      "holdings": [
+        {
+          "ticker": "FANG",
+          "shares": 64957047,
+          "change": -0.07,
+          "estChange": -4546993,
+          "source": "https://www.sec.gov/Archives/edgar/data/1539838/000114036126037012/primary_doc.xml"
         }
       ]
     }
@@ -489,8 +473,8 @@
       "name": "Stephen Schwarzman",
       "slug": "stephen-schwarzman",
       "sector": "Finance",
-      "transactions": 11,
-      "filingsCount": 4,
+      "transactions": 9,
+      "filingsCount": 3,
       "filings": [
         {
           "filed": "2026-12-09",
@@ -506,11 +490,6 @@
           "filed": "2026-11-25",
           "form": "4",
           "url": "https://www.sec.gov/Archives/edgar/data/1070844/000119312526478553/xslF345X06/ownership.xml"
-        },
-        {
-          "filed": "2026-11-23",
-          "form": "4",
-          "url": "https://www.sec.gov/Archives/edgar/data/1070844/000121390026123195/xslF345X06/ownership.xml"
         }
       ]
     },
@@ -936,8 +915,15 @@
       "name": "Elon Musk",
       "slug": "elon-musk",
       "sector": "Aerospace",
-      "count": 59,
+      "count": 60,
       "stories": [
+        {
+          "edition": "2026-12-23",
+          "editionUrl": "editions/2026-12-23/",
+          "headline": "Musk and SpaceX send 9.2 million kids free stock",
+          "url": "https://stockanalysis.com/news/spacex-shares-reach-trump-accounts/",
+          "source": "StockAnalysis.com"
+        },
         {
           "edition": "2026-12-22",
           "editionUrl": "editions/2026-12-22/",
@@ -965,13 +951,6 @@
           "headline": "Tesla and SpaceX call off their merger talks",
           "url": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/",
           "source": "Teslarati"
-        },
-        {
-          "edition": "2026-12-06",
-          "editionUrl": "editions/2026-12-06/",
-          "headline": "Tesla chair says no SpaceX merger deal yet",
-          "url": "https://www.timeslive.co.za/motoring/2026-12-04-tesla-spacex-yet-to-agree-on-mega-merger/",
-          "source": "TimesLIVE"
         }
       ]
     },
@@ -1194,8 +1173,15 @@
       "name": "Warren Buffett",
       "slug": "warren-buffett",
       "sector": "Finance",
-      "count": 21,
+      "count": 22,
       "stories": [
+        {
+          "edition": "2026-12-23",
+          "editionUrl": "editions/2026-12-23/",
+          "headline": "Buffett's estate files its first Berkshire ownership report",
+          "url": "https://www.sec.gov/Archives/edgar/data/315090/000119312526505727/0001193125-26-505727-index.htm",
+          "source": "SEC EDGAR"
+        },
         {
           "edition": "2026-12-20",
           "editionUrl": "editions/2026-12-20/",
@@ -1223,13 +1209,6 @@
           "headline": "Berkshire raises ¥182 billion in new yen bonds",
           "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526468549/d197844d8k.htm",
           "source": "SEC Form 8-K"
-        },
-        {
-          "edition": "2026-11-18",
-          "editionUrl": "editions/2026-11-18/",
-          "headline": "Buffett gives away $5.5B in Berkshire stock to family foundations",
-          "url": "https://www.stocktitan.net/articles/warren-buffett-donation-2026-berkshire-shares-left",
-          "source": "StockTitan"
         }
       ]
     },
@@ -1237,8 +1216,15 @@
       "name": "Michael Dell",
       "slug": "michael-dell",
       "sector": "AI & tech",
-      "count": 16,
+      "count": 17,
       "stories": [
+        {
+          "edition": "2026-12-23",
+          "editionUrl": "editions/2026-12-23/",
+          "headline": "Michael Dell's family office adds $23.9 million to a private lender",
+          "url": "https://www.sec.gov/Archives/edgar/data/1105497/000119312526505332/0001193125-26-505332-index.htm",
+          "source": "SEC EDGAR"
+        },
         {
           "edition": "2026-12-14",
           "editionUrl": "editions/2026-12-14/",
@@ -1266,13 +1252,6 @@
           "headline": "Citi names Dell a preferred AI-hardware stock",
           "url": "https://finviz.com/news/424515/why-is-dell-technologies-stock-surging-today",
           "source": "Finviz News"
-        },
-        {
-          "edition": "2026-11-17",
-          "editionUrl": "editions/2026-11-17/",
-          "headline": "Dell falls on report of AI server smuggling probe",
-          "url": "https://www.money365.market/news/latest/dell-technologies-falls-7-6-as-federal-smuggling-inquiry-pressures-1300bade",
-          "source": "Money365"
         }
       ]
     },
@@ -1320,45 +1299,45 @@
       ]
     },
     {
-      "name": "Sergey Brin",
-      "slug": "sergey-brin",
-      "sector": "AI & tech",
+      "name": "Charles Koch & family",
+      "slug": "charles-koch-family",
+      "sector": "Industrials",
       "count": 14,
       "stories": [
         {
-          "edition": "2026-12-01",
-          "editionUrl": "editions/2026-12-01/",
-          "headline": "Alphabet jumps 7.4% as Gemini usage sets records",
-          "url": "https://finance.biggo.com/news/c926c53f-afd7-4044-9e77-9ffd46bb82a4",
-          "source": "BigGo Finance"
+          "edition": "2026-12-23",
+          "editionUrl": "editions/2026-12-23/",
+          "headline": "Koch's KDT Ibotta Holdings sells $8.9 million in stock",
+          "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526505245/0001193125-26-505245-index.htm",
+          "source": "SEC EDGAR"
         },
         {
-          "edition": "2026-11-14",
-          "editionUrl": "editions/2026-11-14/",
-          "headline": "California voters reject billionaire wealth tax",
-          "url": "https://www.inquirer.com/politics/nation/california-voters-reject-billionaire-tax-20261110.html",
-          "source": "The Philadelphia Inquirer (New York Times)"
+          "edition": "2026-12-22",
+          "editionUrl": "editions/2026-12-22/",
+          "headline": "Koch's Compass Minerals selldown hits a 7th sale this month",
+          "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526501300/0001193125-26-501300-index.htm",
+          "source": "SEC EDGAR"
         },
         {
-          "edition": "2026-11-13",
-          "editionUrl": "editions/2026-11-13/",
-          "headline": "Alphabet discloses new $548 million Qualcomm stake",
-          "url": "https://www.itiger.com/news/1113338385",
-          "source": "iTiger"
+          "edition": "2026-12-16",
+          "editionUrl": "editions/2026-12-16/",
+          "headline": "Koch's firm sells $1.5 million more Compass Minerals",
+          "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526497460/xslF345X06/ownership.xml",
+          "source": "SEC EDGAR"
         },
         {
-          "edition": "2026-11-05",
-          "editionUrl": "editions/2026-11-05/",
-          "headline": "Billionaire tax trails as Brin-backed rival leads",
-          "url": "https://calmatters.org/health/2026/11/california-election-2026-prop-40-41-42/",
-          "source": "CalMatters"
+          "edition": "2026-12-14",
+          "editionUrl": "editions/2026-12-14/",
+          "headline": "Koch's firm sells another $1.5 million of Compass Minerals",
+          "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526494451/0001193125-26-494451-index.htm",
+          "source": "SEC filing"
         },
         {
-          "edition": "2026-11-04",
-          "editionUrl": "editions/2026-11-04/",
-          "headline": "California's billionaire wealth tax trails after Brin-led opposition",
-          "url": "https://calmatters.org/health/2026/11/california-election-2026-prop-40-41-42/",
-          "source": "CalMatters"
+          "edition": "2026-12-13",
+          "editionUrl": "editions/2026-12-13/",
+          "headline": "Koch's firm sells $9.6 million more in two stocks",
+          "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526493170/0001193125-26-493170-index.htm",
+          "source": "SEC EDGAR"
         }
       ]
     }
@@ -1366,7 +1345,7 @@
   "notes": {
     "movers": "Estimated; partial. Estimated from disclosed share counts × today's price change in US-listed holdings. Not a full net worth. Covers only disclosed share counts in US-listed holdings; may undercount. Shown only when these holdings are a large part of the person's wealth. For people whose holdings are shared and not split in filings (config/wealth-overrides.json, e.g. the Walton family's Walmart stake), the estimate is the published net worth × that stock's daily % change.",
     "mostDeals": "Counts profile deal entries dated within the last 12 months (month-only dates count if any part of the month falls in the window). 21 entries without a month-level date were not counted.",
-    "mostMoves": "Stories across 73 archived editions. 73 stories named nobody in the top-100 index."
+    "mostMoves": "Stories across 74 archived editions. 74 stories named nobody in the top-100 index."
   },
   "minCoverage": 0.25
 }
