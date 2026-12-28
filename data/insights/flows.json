@@ -1,26 +1,13 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "inputs": {
-    "filingsGenerated": "2026-12-27T16:28:07.749Z",
-    "pricesGenerated": "2026-12-27T16:31:45.816Z",
+    "filingsGenerated": "2026-12-28T20:14:52.429Z",
+    "pricesGenerated": "2026-12-28T20:19:04.403Z",
     "peopleAsOf": "2026-09-24T21:15-04:00",
-    "editions": 77
+    "editions": 78
   },
-  "note": "Estimated; partial. Dollar values are shares × reported price on Form 4 filings for the tracked people (only the newest 60 of 85 Form 4s in the last 90 days are read in detail). Buys are open-market purchases (code P) and sales are open-market sales (code S). Grants, gifts, option exercises, tax withholding and other codes are counted separately as \"other\". Amendments (4/A) are skipped and identical lines filed by more than one tracked person are counted once in the totals. Weeks use the Form 4 period of report.",
+  "note": "Estimated; partial. Dollar values are shares × reported price on Form 4 filings for the tracked people (only the newest 60 of 83 Form 4s in the last 90 days are read in detail). Buys are open-market purchases (code P) and sales are open-market sales (code S). Grants, gifts, option exercises, tax withholding and other codes are counted separately as \"other\". Amendments (4/A) are skipped and identical lines filed by more than one tracked person are counted once in the totals. Weeks use the Form 4 period of report.",
   "weeks": [
-    {
-      "week": "2026-W41",
-      "start": "2026-10-05",
-      "end": "2026-10-11",
-      "buy": 0,
-      "sell": 0,
-      "net": 0,
-      "other": 0,
-      "buyCount": 0,
-      "sellCount": 0,
-      "otherCount": 0,
-      "unpriced": 0
-    },
     {
       "week": "2026-W42",
       "start": "2026-10-12",
@@ -52,11 +39,11 @@
       "start": "2026-10-26",
       "end": "2026-11-01",
       "buy": 26894245,
-      "sell": 142586937,
-      "net": -115692692,
+      "sell": 114885377,
+      "net": -87991132,
       "other": 0,
       "buyCount": 1,
-      "sellCount": 3,
+      "sellCount": 2,
       "otherCount": 1,
       "unpriced": 0
     },
@@ -155,36 +142,49 @@
       "week": "2026-W52",
       "start": "2026-12-21",
       "end": "2026-12-27",
-      "buy": 6817956,
+      "buy": 8223440,
       "sell": 1025249,
-      "net": 5792707,
+      "net": 7198191,
       "other": 0,
-      "buyCount": 1,
+      "buyCount": 2,
       "sellCount": 1,
+      "otherCount": 0,
+      "unpriced": 0
+    },
+    {
+      "week": "2026-W53",
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "buy": 0,
+      "sell": 0,
+      "net": 0,
+      "other": 0,
+      "buyCount": 0,
+      "sellCount": 0,
       "otherCount": 0,
       "unpriced": 0
     }
   ],
   "last7": {
-    "from": "2026-12-21",
-    "to": "2026-12-27",
-    "buy": 6817956,
-    "sell": 1025249,
-    "net": 5792707,
+    "from": "2026-12-22",
+    "to": "2026-12-28",
+    "buy": 8223440,
+    "sell": 0,
+    "net": 8223440,
     "other": 0,
-    "buyCount": 1,
-    "sellCount": 1,
+    "buyCount": 2,
+    "sellCount": 0,
     "otherCount": 0,
     "unpriced": 0
   },
   "sectors": [
     {
       "sector": "Finance",
-      "buy": 358280744,
+      "buy": 359686228,
       "sell": 1378611327,
-      "net": -1020330583,
+      "net": -1018925099,
       "other": 11961,
-      "buyCount": 6,
+      "buyCount": 7,
       "sellCount": 7,
       "otherCount": 8,
       "unpriced": 0
@@ -214,11 +214,11 @@
     {
       "sector": "Media",
       "buy": 10000000,
-      "sell": 92893109,
-      "net": -82893109,
+      "sell": 65191549,
+      "net": -55191549,
       "other": 0,
       "buyCount": 1,
-      "sellCount": 3,
+      "sellCount": 2,
       "otherCount": 2,
       "unpriced": 0
     },
@@ -526,10 +526,27 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1070844/000119312526492114/xslF345X06/ownership.xml"
         }
       ]
+    },
+    {
+      "name": "Changpeng Zhao",
+      "slug": "changpeng-zhao",
+      "sector": "Finance",
+      "value": 1405484,
+      "count": 1,
+      "filings": [
+        {
+          "date": "2026-12-22",
+          "filed": "2026-12-28",
+          "form": "4",
+          "issuer": "BNB Standard Corp",
+          "ticker": "BNC",
+          "url": "https://www.sec.gov/Archives/edgar/data/2098271/000092189526003399/xslF345X06/form414678002_12282026.xml"
+        }
+      ]
     }
   ],
   "coverage": {
-    "form4Filings": 85,
+    "form4Filings": 83,
     "form4Parsed": 60,
     "windowDays": 90
   }
