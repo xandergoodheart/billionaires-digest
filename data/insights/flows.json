@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "inputs": {
-    "filingsGenerated": "2026-12-28T20:14:52.429Z",
-    "pricesGenerated": "2026-12-28T20:19:04.403Z",
+    "filingsGenerated": "2026-12-29T17:28:21.922Z",
+    "pricesGenerated": "2026-12-29T17:32:13.787Z",
     "peopleAsOf": "2026-09-24T21:15-04:00",
-    "editions": 78
+    "editions": 79
   },
-  "note": "Estimated; partial. Dollar values are shares × reported price on Form 4 filings for the tracked people (only the newest 60 of 83 Form 4s in the last 90 days are read in detail). Buys are open-market purchases (code P) and sales are open-market sales (code S). Grants, gifts, option exercises, tax withholding and other codes are counted separately as \"other\". Amendments (4/A) are skipped and identical lines filed by more than one tracked person are counted once in the totals. Weeks use the Form 4 period of report.",
+  "note": "Estimated; partial. Dollar values are shares × reported price on Form 4 filings for the tracked people (only the newest 59 of 85 Form 4s in the last 90 days are read in detail). Buys are open-market purchases (code P) and sales are open-market sales (code S). Grants, gifts, option exercises, tax withholding and other codes are counted separately as \"other\". Amendments (4/A) are skipped and identical lines filed by more than one tracked person are counted once in the totals. Weeks use the Form 4 period of report.",
   "weeks": [
     {
       "week": "2026-W42",
@@ -38,13 +38,13 @@
       "week": "2026-W44",
       "start": "2026-10-26",
       "end": "2026-11-01",
-      "buy": 26894245,
-      "sell": 114885377,
-      "net": -87991132,
+      "buy": 0,
+      "sell": 0,
+      "net": 0,
       "other": 0,
-      "buyCount": 1,
-      "sellCount": 2,
-      "otherCount": 1,
+      "buyCount": 0,
+      "sellCount": 0,
+      "otherCount": 0,
       "unpriced": 0
     },
     {
@@ -143,13 +143,13 @@
       "start": "2026-12-21",
       "end": "2026-12-27",
       "buy": 8223440,
-      "sell": 1025249,
-      "net": 7198191,
+      "sell": 1890506,
+      "net": 6332934,
       "other": 0,
-      "buyCount": 2,
-      "sellCount": 1,
-      "otherCount": 0,
-      "unpriced": 0
+      "buyCount": 3,
+      "sellCount": 3,
+      "otherCount": 2,
+      "unpriced": 2
     },
     {
       "week": "2026-W53",
@@ -166,49 +166,49 @@
     }
   ],
   "last7": {
-    "from": "2026-12-22",
-    "to": "2026-12-28",
-    "buy": 8223440,
-    "sell": 0,
-    "net": 8223440,
+    "from": "2026-12-23",
+    "to": "2026-12-29",
+    "buy": 0,
+    "sell": 865257,
+    "net": -865257,
     "other": 0,
-    "buyCount": 2,
-    "sellCount": 0,
-    "otherCount": 0,
-    "unpriced": 0
+    "buyCount": 1,
+    "sellCount": 2,
+    "otherCount": 1,
+    "unpriced": 2
   },
   "sectors": [
     {
       "sector": "Finance",
-      "buy": 359686228,
-      "sell": 1378611327,
-      "net": -1018925099,
+      "buy": 332791983,
+      "sell": 1309585294,
+      "net": -976793311,
       "other": 11961,
-      "buyCount": 7,
-      "sellCount": 7,
+      "buyCount": 6,
+      "sellCount": 6,
       "otherCount": 8,
       "unpriced": 0
     },
     {
       "sector": "AI & tech",
       "buy": 146173998,
-      "sell": 555831160,
-      "net": -409657162,
+      "sell": 509971816,
+      "net": -363797818,
       "other": 0,
       "buyCount": 2,
-      "sellCount": 8,
-      "otherCount": 4,
+      "sellCount": 7,
+      "otherCount": 5,
       "unpriced": 0
     },
     {
       "sector": "Industrials",
       "buy": 0,
-      "sell": 140495012,
-      "net": -140495012,
+      "sell": 141360269,
+      "net": -141360269,
       "other": 0,
       "buyCount": 0,
-      "sellCount": 17,
-      "otherCount": 1,
+      "sellCount": 18,
+      "otherCount": 0,
       "unpriced": 0
     },
     {
@@ -232,6 +232,17 @@
       "sellCount": 0,
       "otherCount": 1,
       "unpriced": 0
+    },
+    {
+      "sector": "Other",
+      "buy": 0,
+      "sell": 0,
+      "net": 0,
+      "other": 0,
+      "buyCount": 1,
+      "sellCount": 1,
+      "otherCount": 1,
+      "unpriced": 2
     },
     {
       "sector": "Real estate",
@@ -365,9 +376,17 @@
       "name": "Charles Koch & family",
       "slug": "charles-koch-family",
       "sector": "Industrials",
-      "value": 57708530,
-      "count": 12,
+      "value": 58573787,
+      "count": 13,
       "filings": [
+        {
+          "date": "2026-12-23",
+          "filed": "2026-12-28",
+          "form": "4",
+          "issuer": "COMPASS MINERALS INTERNATIONAL INC",
+          "ticker": "CMP",
+          "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526510704/xslF345X06/ownership.xml"
+        },
         {
           "date": "2026-12-21",
           "filed": "2026-12-23",
@@ -399,14 +418,6 @@
           "issuer": "COMPASS MINERALS INTERNATIONAL INC",
           "ticker": "CMP",
           "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526501300/xslF345X06/ownership.xml"
-        },
-        {
-          "date": "2026-12-11",
-          "filed": "2026-12-15",
-          "form": "4",
-          "issuer": "COMPASS MINERALS INTERNATIONAL INC",
-          "ticker": "CMP",
-          "url": "https://www.sec.gov/Archives/edgar/data/2027344/000119312526497460/xslF345X06/ownership.xml"
         }
       ]
     },
@@ -546,8 +557,8 @@
     }
   ],
   "coverage": {
-    "form4Filings": 83,
-    "form4Parsed": 60,
+    "form4Filings": 85,
+    "form4Parsed": 59,
     "windowDays": 90
   }
 }

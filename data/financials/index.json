@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T16:52:03.648Z",
+  "generated": "2026-12-29T17:32:26.522Z",
   "source": "SEC XBRL company facts",
   "tickers": {
     "1038": {
@@ -1142,38 +1142,8 @@
       "reason": "Not a US listing; no SEC 10-Q/10-K data."
     },
     "OGN": {
-      "available": true,
-      "name": "Organon & Co.",
-      "cik": "0001821825",
-      "currency": "USD",
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1821825&type=10-&dateb=&owner=include&count=40",
-      "revenueConcept": "Revenues",
-      "netIncomeConcept": "NetIncomeLoss",
-      "quarter": {
-        "start": "2026-07-01",
-        "end": "2026-09-30",
-        "form": "10-Q",
-        "filed": "2026-10-30",
-        "accn": "0001821825-26-000004",
-        "revenue": 1574000000,
-        "netIncome": 164000000,
-        "epsDiluted": 0.6
-      },
-      "ttm": {
-        "start": "2025-10-01",
-        "end": "2026-09-30",
-        "revenue": 6099000000,
-        "netIncome": 213000000,
-        "epsDiluted": null
-      },
-      "revenueGrowthQ": -1.7,
-      "revenueGrowthTTM": -3.2,
-      "netMarginQ": 10.4,
-      "netMarginTTM": 3.5,
-      "sharesOutstanding": {
-        "value": 262621584,
-        "asOf": "2026-10-23"
-      }
+      "available": false,
+      "reason": "Ticker not found in SEC company_tickers.json."
     },
     "OR": {
       "available": false,
