@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "inputs": {
-    "filingsGenerated": "2026-12-29T17:28:21.922Z",
-    "pricesGenerated": "2026-12-29T17:32:13.787Z",
+    "filingsGenerated": "2026-12-30T17:12:48.241Z",
+    "pricesGenerated": "2026-12-30T17:16:29.556Z",
     "peopleAsOf": "2026-09-24T21:15-04:00",
-    "editions": 79
+    "editions": 80
   },
-  "note": "Estimated; partial. Dollar values are shares × reported price on Form 4 filings for the tracked people (only the newest 59 of 85 Form 4s in the last 90 days are read in detail). Buys are open-market purchases (code P) and sales are open-market sales (code S). Grants, gifts, option exercises, tax withholding and other codes are counted separately as \"other\". Amendments (4/A) are skipped and identical lines filed by more than one tracked person are counted once in the totals. Weeks use the Form 4 period of report.",
+  "note": "Estimated; partial. Dollar values are shares × reported price on Form 4 filings for the tracked people (only the newest 59 of 84 Form 4s in the last 90 days are read in detail). Buys are open-market purchases (code P) and sales are open-market sales (code S). Grants, gifts, option exercises, tax withholding and other codes are counted separately as \"other\". Amendments (4/A) are skipped and identical lines filed by more than one tracked person are counted once in the totals. Weeks use the Form 4 period of report.",
   "weeks": [
     {
       "week": "2026-W42",
@@ -57,7 +57,7 @@
       "other": 0,
       "buyCount": 0,
       "sellCount": 5,
-      "otherCount": 2,
+      "otherCount": 0,
       "unpriced": 0
     },
     {
@@ -148,7 +148,7 @@
       "other": 0,
       "buyCount": 3,
       "sellCount": 3,
-      "otherCount": 2,
+      "otherCount": 3,
       "unpriced": 2
     },
     {
@@ -166,14 +166,14 @@
     }
   ],
   "last7": {
-    "from": "2026-12-23",
-    "to": "2026-12-29",
+    "from": "2026-12-24",
+    "to": "2026-12-30",
     "buy": 0,
-    "sell": 865257,
-    "net": -865257,
+    "sell": 0,
+    "net": 0,
     "other": 0,
     "buyCount": 1,
-    "sellCount": 2,
+    "sellCount": 1,
     "otherCount": 1,
     "unpriced": 2
   },
@@ -186,7 +186,7 @@
       "other": 11961,
       "buyCount": 6,
       "sellCount": 6,
-      "otherCount": 8,
+      "otherCount": 9,
       "unpriced": 0
     },
     {
@@ -219,7 +219,7 @@
       "other": 0,
       "buyCount": 1,
       "sellCount": 2,
-      "otherCount": 2,
+      "otherCount": 0,
       "unpriced": 0
     },
     {
@@ -264,6 +264,14 @@
       "value": 366313735,
       "count": 2,
       "filings": [
+        {
+          "date": "2026-12-23",
+          "filed": "2026-12-29",
+          "form": "4",
+          "issuer": "Liftoff Mobile, Inc.",
+          "ticker": "LFTO",
+          "url": "https://www.sec.gov/Archives/edgar/data/1070844/000119312526513502/xslF345X06/ownership.xml"
+        },
         {
           "date": "2026-12-22",
           "filed": "2026-12-23",
@@ -514,6 +522,14 @@
       "count": 1,
       "filings": [
         {
+          "date": "2026-12-23",
+          "filed": "2026-12-29",
+          "form": "4",
+          "issuer": "Liftoff Mobile, Inc.",
+          "ticker": "LFTO",
+          "url": "https://www.sec.gov/Archives/edgar/data/1070844/000119312526513502/xslF345X06/ownership.xml"
+        },
+        {
           "date": "2026-12-22",
           "filed": "2026-12-23",
           "form": "4",
@@ -557,7 +573,7 @@
     }
   ],
   "coverage": {
-    "form4Filings": 85,
+    "form4Filings": 84,
     "form4Parsed": 59,
     "windowDays": 90
   }
